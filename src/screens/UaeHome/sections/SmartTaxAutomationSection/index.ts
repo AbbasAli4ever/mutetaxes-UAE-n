@@ -1,0 +1,1 @@
+export { SmartTaxAutomationSection } from "./SmartTaxAutomationSection";

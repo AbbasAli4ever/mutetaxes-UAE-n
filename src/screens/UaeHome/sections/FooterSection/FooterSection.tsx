@@ -1,0 +1,207 @@
+import { Button } from "../../../../components/ui/button";
+import { Card, CardContent } from "../../../../components/ui/card";
+
+const pricingTiers = [
+  {
+    id: "basic",
+    icon: "/frame-121-2.svg",
+    title: "Basic Compliance",
+    subtitle: "Perfect for small\nbusinesses",
+    price: "2,999",
+    buttonText: "Get Started",
+    buttonVariant: "disabled" as const,
+    borderGradient:
+      "before:[background:linear-gradient(221deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
+    headerBg: "bg-white",
+    featuresTextColor: "text-black",
+    features: [
+      { icon: "/frame-107-4.svg", text: "VAT Registration" },
+      { icon: "/frame-107-9.svg", text: "Quarterly VAT Filing" },
+      { icon: "/frame-107-5.svg", text: "Basic Tax Consultation" },
+      { icon: "/frame-107-11.svg", text: "Email Support" },
+    ],
+  },
+  {
+    id: "full",
+    icon: "/frame-121-1.svg",
+    title: "Full Protection",
+    subtitle: "Complete tax compliance for growing businesses",
+    price: "6,999",
+    buttonText: "Add To Cart",
+    buttonVariant: "primary" as const,
+    borderGradient:
+      "before:[background:linear-gradient(49deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
+    headerBg:
+      "[background:radial-gradient(50%_50%_at_100%_-18%,rgba(0,255,255,1)_11%,rgba(22,53,255,1)_25%,rgba(255,255,255,1)_49%)]",
+    featuresTextColor: "text-white",
+    mostPopular: true,
+    features: [
+      { icon: "/frame-107-13.svg", text: "Everything in Basic" },
+      { icon: "/frame-107-7.svg", text: "Corporate Tax Registration & Filing" },
+      { icon: "/frame-107-1.svg", text: "Monthly VAT Filing" },
+      { icon: "/frame-107.svg", text: "FTA Audit Support (up to 10 hours)" },
+      { icon: "/frame-107-3.svg", text: "Dedicated Tax Advisor" },
+    ],
+  },
+  {
+    id: "premium",
+    icon: "/frame-121.svg",
+    title: "Premium Advisory",
+    subtitle: "Maximum support for complex businesses Starting at",
+    price: "14,999",
+    buttonText: "For AED 10M+ Revenue",
+    buttonVariant: "disabled-alt" as const,
+    borderGradient:
+      "before:[background:linear-gradient(235deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
+    headerBg: "bg-white",
+    featuresTextColor: "text-[#100d3c]",
+    features: [
+      { icon: "/frame-107-10.svg", text: "Everything in Full Protection" },
+      { icon: "/frame-107-2.svg", text: "Unlimited FTA Audit Defense" },
+      { icon: "/frame-107-6.svg", text: "Advanced Tax Optimization" },
+      { icon: "/frame-107-12.svg", text: "Freezone Tax Structuring" },
+      { icon: "/frame-107-8.svg", text: "Senior Tax Partner Access" },
+    ],
+  },
+];
+
+export const FooterSection = (): JSX.Element => {
+  return (
+    <section className="relative w-full bg-[#004eff] overflow-hidden py-[75px]">
+      <img
+        className="absolute right-[-120px] bottom-[-152px] w-[1767px] h-[709px]"
+        alt="Ellipse"
+        src="/ellipse-2-1.svg"
+      />
+
+      <img
+        className="absolute top-0 left-0 w-full h-full"
+        alt="Group"
+        src="/group-691314581-1.png"
+      />
+
+      <div className="relative z-10 flex flex-col items-center gap-[18px] max-w-[1152px] mx-auto px-4">
+        <div className="flex justify-center mb-[39px]">
+          <div className="flex justify-center items-center h-[38px] bg-[#ffc2c2] rounded-[33554400px] border border-solid border-[#ff000080] px-4">
+            <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ff2d2d] text-sm text-center tracking-[0] leading-5 whitespace-nowrap">
+              🔥 Prices Increase January 15 • Lock in current pricing
+            </div>
+          </div>
+        </div>
+
+        <div className="flex flex-col items-center gap-[18px] w-full">
+          <div className="w-full">
+            <div className="flex justify-center">
+              <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-5xl text-center tracking-[0] leading-9 whitespace-nowrap">
+                Choose Your Tax Service Level
+              </h2>
+            </div>
+          </div>
+
+          <p className="[font-family:'Poppins',Helvetica] font-normal text-[#100d3cb2] text-lg text-center tracking-[0] leading-6">
+            Professional tax compliance packages for every business size
+          </p>
+        </div>
+
+        <div className="flex gap-6 w-full max-w-[1016px] mt-[93px]">
+          {pricingTiers.map((tier) => (
+            <div key={tier.id} className="flex flex-col gap-5 flex-1 relative">
+              {tier.mostPopular && (
+                <div className="absolute top-[-13px] left-1/2 -translate-x-1/2 z-20">
+                  <div className="inline-flex items-center justify-center gap-1 px-3 py-1 rounded-[99px] overflow-hidden border-[3px] border-solid border-white rotate-[1.44deg] relative">
+                    <div className="relative z-[1] [font-family:'Poppins',Helvetica] font-medium text-black text-base tracking-[0] leading-[normal]">
+                      Most Popular
+                    </div>
+                    <div className="absolute w-[calc(100%_-_6px)] h-[calc(100%_-_6px)] top-0 left-0 z-0 bg-[#00ffff]" />
+                  </div>
+                </div>
+              )}
+
+              <div
+                className={`flex items-start gap-2.5 p-4 rounded-2xl ${tier.headerBg}`}
+              >
+                <img className="flex-shrink-0" alt="Frame" src={tier.icon} />
+                <div className="flex flex-col gap-2.5 flex-1">
+                  <div className="[font-family:'Bricolage_Grotesque',Helvetica] font-semibold text-black text-xl tracking-[0] leading-[normal]">
+                    {tier.title}
+                  </div>
+                  <div className="opacity-60 [font-family:'Poppins',Helvetica] font-normal text-black text-base tracking-[0] leading-[normal] whitespace-pre-line">
+                    {tier.subtitle}
+                  </div>
+                </div>
+              </div>
+
+              <Card
+                className={`flex-1 bg-white rounded-2xl border-[none] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-2xl ${tier.borderGradient} before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none`}
+              >
+                <CardContent className="flex flex-col gap-[30px] p-5">
+                  <div className="flex flex-col gap-2.5">
+                    <div className="relative h-11">
+                      <div className="absolute top-[7px] left-0 [font-family:'Poppins',Helvetica] font-semibold text-[#100d3c] text-base tracking-[0] leading-[normal]">
+                        AED
+                      </div>
+                      <div
+                        className={`absolute top-[7px] ${tier.id === "basic" ? "left-36" : tier.id === "full" ? "left-[143px]" : "left-[163px]"} ${tier.id === "basic" ? "text-[#4d4d4d]" : "text-[#100d3c]"} opacity-60 [font-family:'Poppins',Helvetica] font-normal text-base tracking-[0] leading-[normal]`}
+                      >
+                        /Year
+                      </div>
+                      <div className="absolute top-0 left-[35px] [font-family:'Poppins',Helvetica] font-bold text-[#100d3c] text-4xl tracking-[0] leading-[normal]">
+                        {tier.price}
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="flex flex-col gap-5">
+                    <Button
+                      className={`w-full rounded-xl ${
+                        tier.buttonVariant === "primary"
+                          ? "bg-[#1635ff] text-white hover:bg-[#1635ff]/90 font-semibold"
+                          : tier.buttonVariant === "disabled"
+                            ? "bg-[#00000033] text-black hover:bg-[#00000033] font-medium"
+                            : "bg-[#cccccc] text-[#100d3c] hover:bg-[#cccccc] font-medium"
+                      } [font-family:'Poppins',Helvetica] text-sm tracking-[0] leading-[normal]`}
+                    >
+                      {tier.buttonText}
+                    </Button>
+
+                    <div className="flex flex-col gap-3.5">
+                      <div
+                        className={`[font-family:'Inter',Helvetica] font-semibold ${tier.featuresTextColor} text-base tracking-[0] leading-[25.6px]`}
+                      >
+                        Features
+                      </div>
+
+                      <div className="flex flex-col gap-4">
+                        {tier.features.map((feature, index) => (
+                          <div key={index} className="flex items-start gap-2.5">
+                            <img
+                              className="flex-shrink-0"
+                              alt="Frame"
+                              src={feature.icon}
+                            />
+                            <div className="flex-1 [font-family:'Poppins',Helvetica] font-medium text-[#100d3c] text-sm tracking-[0] leading-[22.4px]">
+                              {feature.text}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          ))}
+        </div>
+
+        <div className="flex justify-center mt-[15px]">
+          <div className="flex justify-center items-center h-[38px] bg-[#ffefd7] rounded-[33554400px] border border-solid border-[#ffa827] px-4">
+            <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ffa827] text-sm text-center tracking-[0] leading-5 whitespace-nowrap">
+              🎁 BONUS: Book Today, Get Free Tax Health Assessment (AED 1,500
+              Value)
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};

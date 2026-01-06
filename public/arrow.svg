@@ -1,0 +1,33 @@
+<svg width="224" height="48" viewBox="0 0 224 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="2" y="2" width="44" height="44" rx="22" fill="url(#paint0_linear_80_258)"/>
+<rect x="2" y="2" width="44" height="44" rx="22" stroke="#F8F7FC" stroke-width="4"/>
+<g clip-path="url(#clip0_80_258)">
+<path d="M32.25 24H15.75" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.5 17.25L15.75 24L22.5 30.75" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="80" y="21" width="6" height="6" rx="3" fill="#EDEEF7"/>
+<rect x="94" y="21" width="36" height="6" rx="3" fill="#1635FF"/>
+<rect x="138" y="21" width="6" height="6" rx="3" fill="#EDEEF7"/>
+<rect x="178" y="2" width="44" height="44" rx="22" fill="url(#paint1_linear_80_258)"/>
+<rect x="178" y="2" width="44" height="44" rx="22" stroke="#F8F7FC" stroke-width="4"/>
+<g clip-path="url(#clip1_80_258)">
+<path d="M191.75 24H208.25" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M201.5 17.25L208.25 24L201.5 30.75" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_80_258" x1="5.67273" y1="-1.14435e-06" x2="44.7584" y2="50.7494" gradientUnits="userSpaceOnUse">
+<stop stop-color="#97B7FF"/>
+<stop offset="1" stop-color="#1635FF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_80_258" x1="181.673" y1="-1.14435e-06" x2="220.758" y2="50.7494" gradientUnits="userSpaceOnUse">
+<stop stop-color="#97B7FF"/>
+<stop offset="1" stop-color="#1635FF"/>
+</linearGradient>
+<clipPath id="clip0_80_258">
+<rect width="24" height="24" fill="white" transform="translate(12 12)"/>
+</clipPath>
+<clipPath id="clip1_80_258">
+<rect width="24" height="24" fill="white" transform="translate(188 12)"/>
+</clipPath>
+</defs>
+</svg>
