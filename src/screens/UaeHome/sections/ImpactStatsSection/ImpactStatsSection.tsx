@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Badge } from "../../../../components/ui/badge";
 
 export const ImpactStatsSection = (): JSX.Element => {
@@ -19,10 +20,11 @@ export const ImpactStatsSection = (): JSX.Element => {
       </div>
 
       <div className="relative w-full max-w-[1170px] h-[65px]">
-        <img
-          className="w-full h-full object-contain"
+        <Image
+          className="object-contain"
           alt="Group"
           src="/group-691314580.png"
+          fill
         />
       </div>
     </section>

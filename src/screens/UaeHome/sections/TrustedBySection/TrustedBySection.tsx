@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
@@ -64,7 +65,9 @@ export const TrustedBySection = (): JSX.Element => {
               className="bg-[#ffffff99] border-[#6e6eff33] rounded-2xl"
             >
               <CardContent className="flex flex-col gap-4 pt-[25px] pb-px px-[25px]">
-                <img className="w-full h-10" alt={card.title} src={card.icon} />
+                <div className="relative w-full h-10">
+                  <Image className="object-contain" alt={card.title} src={card.icon} fill style={{ objectFit: 'contain', objectPosition: 'left' }} />
+                </div>
 
                 <h3 className="[font-family:'Bricolage_Grotesque',Helvetica] font-semibold text-[#100d3c] text-lg tracking-[0] leading-[27px]">
                   {card.title}
@@ -78,10 +81,11 @@ export const TrustedBySection = (): JSX.Element => {
           ))}
         </div>
 
-        <img
-          className="w-[452px] h-[606px]"
+        <Image
           alt="Tax professional working"
           src="/rectangle-40028.png"
+          width={452}
+          height={606}
         />
 
         <div className="flex flex-col w-[306px] gap-3">
@@ -91,7 +95,9 @@ export const TrustedBySection = (): JSX.Element => {
               className="bg-[#ffffff99] border-[#6e6eff33] rounded-2xl"
             >
               <CardContent className="flex flex-col gap-4 pt-[25px] pb-px px-[25px]">
-                <img className="w-full h-10" alt={card.title} src={card.icon} />
+                <div className="relative w-full h-10">
+                  <Image className="object-contain" alt={card.title} src={card.icon} fill style={{ objectFit: 'contain', objectPosition: 'left' }} />
+                </div>
 
                 <h3 className="[font-family:'Bricolage_Grotesque',Helvetica] font-semibold text-[#100d3c] text-lg tracking-[0] leading-[27px]">
                   {card.title}
@@ -109,10 +115,12 @@ export const TrustedBySection = (): JSX.Element => {
       <div className="flex items-center gap-4">
         <Button className="relative overflow-hidden rounded-lg border border-[#ffffff47] bg-[linear-gradient(148deg,rgba(151,183,255,1)_0%,rgba(22,53,255,1)_100%),linear-gradient(139deg,rgba(69,125,255,1)_0%,rgba(10,34,190,1)_100%)] px-[11px] py-2 gap-2.5">
           <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]" />
-          <img
-            className="relative w-[37px] h-[37px]"
+          <Image
+            className="relative"
             alt="Book meeting icon"
             src="/rectangle-5-7.png"
+            width={37}
+            height={37}
           />
           <span className="relative [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
             Book a Meeting
@@ -123,10 +131,11 @@ export const TrustedBySection = (): JSX.Element => {
           variant="outline"
           className="border-[#1635ff] bg-[linear-gradient(150deg,rgba(151,183,255,0.3)_0%,rgba(22,53,255,0.3)_100%)] px-[11px] py-2 gap-2.5 rounded-lg"
         >
-          <img
-            className="w-[37px] h-[37px]"
+          <Image
             alt="Chat icon"
             src="/rectangle-5-8.png"
+            width={37}
+            height={37}
           />
           <span className="[font-family:'Poppins',Helvetica] font-semibold text-[#1635ff] text-xl tracking-[0] leading-[normal]">
             Chat with Expert

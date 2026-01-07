@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Avatar, AvatarImage } from "../../../../components/ui/avatar";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
@@ -57,10 +58,12 @@ export const HeaderSection = (): JSX.Element => {
                   Compliance to the Experts
                 </span>
               </h1>
-              <img
-                className="absolute top-[63px] left-[286px] w-[120px] h-[82px]"
+              <Image
+                className="absolute top-[63px] left-[286px]"
                 alt="Decorative arrow"
                 src="/group-691314585.png"
+                width={120}
+                height={82}
               />
             </div>
 
@@ -73,10 +76,12 @@ export const HeaderSection = (): JSX.Element => {
           <div className="inline-flex items-center gap-4 flex-wrap justify-center">
             <Button className="inline-flex items-center justify-center gap-2.5 px-[11px] py-2 relative rounded-lg overflow-hidden border border-solid border-[#ffffff47] bg-[linear-gradient(148deg,rgba(151,183,255,1)_0%,rgba(22,53,255,1)_100%),linear-gradient(139deg,rgba(69,125,255,1)_0%,rgba(10,34,190,1)_100%)] hover:opacity-90">
               <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]" />
-              <img
-                className="relative w-[37px] h-[37px]"
+              <Image
+                className="relative"
                 alt="Calendar icon"
                 src="/rectangle-5.png"
+                width={37}
+                height={37}
               />
               <span className="relative [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
                 Book a Meeting
@@ -84,10 +89,11 @@ export const HeaderSection = (): JSX.Element => {
             </Button>
 
             <Button className="px-[11px] py-2 border border-solid border-[#ffffff47] bg-[linear-gradient(150deg,rgba(151,183,255,0.3)_0%,rgba(22,53,255,0.3)_100%)] inline-flex items-center justify-center gap-2.5 rounded-lg hover:opacity-90">
-              <img
-                className="w-[37px] h-[37px]"
+              <Image
                 alt="Chat icon"
                 src="/rectangle-5-1.png"
+                width={37}
+                height={37}
               />
               <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
                 Chat with Expert

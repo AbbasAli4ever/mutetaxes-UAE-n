@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
@@ -47,16 +48,20 @@ const benefits = [
 export const ClientTestimonialsSection = (): JSX.Element => {
   return (
     <section className="relative w-full bg-[#004eff] overflow-hidden py-[132px]">
-      <img
-        className="absolute right-[-657px] bottom-[-270px] w-[2946px] h-[945px]"
+      <Image
+        className="absolute right-[-657px] bottom-[-270px]"
         alt="Ellipse"
         src="/ellipse-2.svg"
+        width={2946}
+        height={945}
       />
 
-      <img
-        className="absolute top-0 left-0 w-full h-full"
+      <Image
+        className="absolute top-0 left-0"
         alt="Group"
         src="/group-691314581.png"
+        fill
+        style={{ objectFit: 'cover' }}
       />
 
       <div className="relative flex flex-col w-full max-w-[1152px] mx-auto items-center gap-[18px] px-4">
@@ -78,10 +83,12 @@ export const ClientTestimonialsSection = (): JSX.Element => {
 
         <div className="relative w-full max-w-[1356px] mt-[44px]">
           <div className="relative flex items-center justify-between w-full">
-            <img
-              className="absolute top-[364px] left-1/2 -translate-x-1/2 w-[1142px] h-px object-cover"
+            <Image
+              className="absolute top-[364px] left-1/2 -translate-x-1/2 object-cover"
               alt="Line"
               src="/line.svg"
+              width={1142}
+              height={1}
             />
 
             <div className="relative flex items-end justify-between w-full px-[102px]">
@@ -95,8 +102,8 @@ export const ClientTestimonialsSection = (): JSX.Element => {
                   {step.position === "bottom" && (
                     <div className="flex flex-col items-center gap-2.5">
                       <div className="relative w-20 h-[35.26px]">
-                        <img
-                          className="absolute top-0 left-0 w-[78px] h-[35px]"
+                        <Image
+                          className="absolute top-0 left-0"
                           alt="Union"
                           src={
                             index === 0
@@ -105,6 +112,8 @@ export const ClientTestimonialsSection = (): JSX.Element => {
                                 ? "/union-2.svg"
                                 : "/union.svg"
                           }
+                          width={78}
+                          height={35}
                         />
                         <div className="absolute top-[5px] left-[11px] h-5 flex items-center justify-center [font-family:'Figtree',Helvetica] font-semibold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
                           {step.duration}
@@ -135,10 +144,12 @@ export const ClientTestimonialsSection = (): JSX.Element => {
                         </div>
                       </div>
                       <div className="relative w-20 h-[35.26px]">
-                        <img
-                          className="absolute top-0 left-0 w-[78px] h-[35px]"
+                        <Image
+                          className="absolute top-0 left-0"
                           alt="Union"
                           src={index === 1 ? "/union-1.svg" : "/union.svg"}
+                          width={78}
+                          height={35}
                         />
                         <div className="absolute top-2.5 left-[11px] h-5 flex items-center justify-center [font-family:'Figtree',Helvetica] font-bold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
                           {step.duration}
@@ -153,16 +164,20 @@ export const ClientTestimonialsSection = (): JSX.Element => {
                 <Card className="w-[238px] rounded-[10px] overflow-hidden shadow-[0px_4px_66px_#6c04fd6e] border-0">
                   <CardContent className="relative p-0">
                     <div className="flex flex-col items-center gap-4 px-[11px] py-2 bg-[#00ffff] rounded-[10px] shadow-[0px_4px_44px_#6c04fd]">
-                      <img
-                        className="absolute top-20 left-[-454px] w-[880px] h-[583px]"
+                      <Image
+                        className="absolute top-20 left-[-454px]"
                         alt="Rectangle"
                         src="/rectangle-1.svg"
+                        width={880}
+                        height={583}
                       />
 
-                      <img
-                        className="relative w-[70px] h-[70px] z-10"
+                      <Image
+                        className="relative z-10"
                         alt="Freepik two"
                         src="/freepik--two-overlapping-luxury-security-shields-front-shie--566.png"
+                        width={70}
+                        height={70}
                       />
 
                       <h3 className="relative z-10 w-[214px] [font-family:'Figtree',Helvetica] font-bold text-[#100d3c] text-lg text-center tracking-[-0.72px] leading-6">
@@ -191,10 +206,12 @@ export const ClientTestimonialsSection = (): JSX.Element => {
                         </div>
                       </div>
 
-                      <img
-                        className="absolute top-[-3083px] left-[-1156px] w-[297px] h-[829px]"
+                      <Image
+                        className="absolute top-[-3083px] left-[-1156px]"
                         alt="Rectangle"
                         src="/rectangle.svg"
+                        width={297}
+                        height={829}
                       />
                     </div>
                   </CardContent>
@@ -213,10 +230,12 @@ export const ClientTestimonialsSection = (): JSX.Element => {
         <div className="flex items-center gap-4 mt-[118px]">
           <Button className="relative flex items-center justify-center gap-2.5 px-[11px] py-2 rounded-lg overflow-hidden border border-solid border-[#ffffff47] bg-[linear-gradient(148deg,rgba(151,183,255,1)_0%,rgba(22,53,255,1)_100%),linear-gradient(139deg,rgba(69,125,255,1)_0%,rgba(10,34,190,1)_100%)] hover:opacity-90">
             <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]" />
-            <img
-              className="relative w-[37px] h-[37px] z-10"
+            <Image
+              className="relative z-10"
               alt="Rectangle"
               src="/rectangle-5-3.png"
+              width={37}
+              height={37}
             />
             <span className="relative z-10 [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
               Book a Meeting
@@ -224,10 +243,11 @@ export const ClientTestimonialsSection = (): JSX.Element => {
           </Button>
 
           <Button className="px-[11px] py-2 border border-solid border-[#ffffff47] bg-[linear-gradient(150deg,rgba(151,183,255,0.3)_0%,rgba(22,53,255,0.3)_100%)] flex items-center justify-center gap-2.5 rounded-lg hover:opacity-90">
-            <img
-              className="w-[37px] h-[37px]"
+            <Image
               alt="Rectangle"
               src="/rectangle-5-4.png"
+              width={37}
+              height={37}
             />
             <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
               Chat with Expert

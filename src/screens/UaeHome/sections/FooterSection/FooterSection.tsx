@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 
@@ -68,16 +69,20 @@ const pricingTiers = [
 export const FooterSection = (): JSX.Element => {
   return (
     <section className="relative w-full bg-[#004eff] overflow-hidden py-[75px]">
-      <img
-        className="absolute right-[-120px] bottom-[-152px] w-[1767px] h-[709px]"
+      <Image
+        className="absolute right-[-120px] bottom-[-152px]"
         alt="Ellipse"
         src="/ellipse-2-1.svg"
+        width={1767}
+        height={709}
       />
 
-      <img
-        className="absolute top-0 left-0 w-full h-full"
+      <Image
+        className="absolute top-0 left-0"
         alt="Group"
         src="/group-691314581-1.png"
+        fill
+        style={{ objectFit: 'cover' }}
       />
 
       <div className="relative z-10 flex flex-col items-center gap-[18px] max-w-[1152px] mx-auto px-4">
@@ -120,7 +125,7 @@ export const FooterSection = (): JSX.Element => {
               <div
                 className={`flex items-start gap-2.5 p-4 rounded-2xl ${tier.headerBg}`}
               >
-                <img className="flex-shrink-0" alt="Frame" src={tier.icon} />
+                <Image className="flex-shrink-0" alt="Frame" src={tier.icon} width={48} height={48} />
                 <div className="flex flex-col gap-2.5 flex-1">
                   <div className="[font-family:'Bricolage_Grotesque',Helvetica] font-semibold text-black text-xl tracking-[0] leading-[normal]">
                     {tier.title}
@@ -174,10 +179,12 @@ export const FooterSection = (): JSX.Element => {
                       <div className="flex flex-col gap-4">
                         {tier.features.map((feature, index) => (
                           <div key={index} className="flex items-start gap-2.5">
-                            <img
+                            <Image
                               className="flex-shrink-0"
                               alt="Frame"
                               src={feature.icon}
+                              width={20}
+                              height={20}
                             />
                             <div className="flex-1 [font-family:'Poppins',Helvetica] font-medium text-[#100d3c] text-sm tracking-[0] leading-[22.4px]">
                               {feature.text}

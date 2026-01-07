@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Card, CardContent } from "../../../../components/ui/card";
 
 const formationFeatures = [
@@ -92,17 +93,20 @@ const additionalServices = [
 export const CallToActionSection = (): JSX.Element => {
   return (
     <section className="relative w-full h-[1024px] bg-[#004eff] overflow-hidden">
-      <img
-        className="absolute top-0 left-0 w-full h-full object-cover"
+      <Image
+        className="object-cover"
         alt="Background"
         src="/bg.png"
+        fill
+        priority
       />
 
       <div className="absolute top-[410px] left-0 w-full h-[635px]">
-        <img
-          className="absolute w-full h-full top-0 left-0 object-cover"
+        <Image
+          className="object-cover"
           alt="Skyline"
           src="/skyline.png"
+          fill
         />
 
         <div className="absolute left-1/2 -translate-x-1/2 top-[304px] w-full max-w-[1106px] px-4">
@@ -119,10 +123,12 @@ export const CallToActionSection = (): JSX.Element => {
                   </div>
 
                   <div className="flex w-[116px] h-[33px] items-center gap-[8.29px] mt-[17px]">
-                    <img
-                      className="relative w-[27.57px] h-[27.57px] rotate-[6.65deg]"
+                    <Image
+                      className="relative rotate-[6.65deg]"
                       alt="Icon"
                       src="/icon.svg"
+                      width={27.57}
+                      height={27.57}
                     />
 
                     <div className="flex flex-col h-[32.94px] items-start gap-[4.14px] flex-1">
@@ -146,10 +152,12 @@ export const CallToActionSection = (): JSX.Element => {
                         key={index}
                         className="flex w-[130.1px] items-center gap-[6.22px]"
                       >
-                        <img
-                          className="relative w-[11.49px] h-[11.49px] rotate-[6.65deg]"
+                        <Image
+                          className="relative rotate-[6.65deg]"
                           alt="Icon"
                           src={feature.icon}
+                          width={11.49}
+                          height={11.49}
                         />
 
                         <div className="relative flex-1">
@@ -251,10 +259,12 @@ export const CallToActionSection = (): JSX.Element => {
 
                     <div className="w-[67.55px] h-[18.17px] flex bg-[#bd454133] rounded-[2.27px] mt-[1.8px]">
                       <div className="inline-flex mt-[4.5px] w-[53.52px] h-[9.08px] ml-[9.1px] items-center gap-[4.14px]">
-                        <img
-                          className="relative w-[10.38px] h-[10.38px] rotate-[-8.90deg]"
+                        <Image
+                          className="relative rotate-[-8.90deg]"
                           alt="Icon"
                           src="/icon-7.svg"
+                          width={10.38}
+                          height={10.38}
                         />
 
                         <div className="relative w-[40.3px] h-[7.27px]">
@@ -308,10 +318,12 @@ export const CallToActionSection = (): JSX.Element => {
                         className={`flex w-[174.99px] ${index === 0 ? "h-[30.47px]" : "h-[38.23px]"} flex-col items-start pt-[5.54px] ${index === 0 ? "pb-0" : "pb-[0.37px]"} px-[5.54px] ${index === 0 ? "bg-[#ffffff1a]" : ""} rounded-[3.69px] ${index === 1 ? "mt-[7.4px] border-b-[0.37px] [border-bottom-style:solid] border-[#98989866]" : ""}`}
                       >
                         <div className="relative self-stretch w-full h-[19.39px]">
-                          <img
-                            className="absolute -top-0.5 -left-0.5 w-[23px] h-[23px] rotate-[18.76deg]"
+                          <Image
+                            className="absolute -top-0.5 -left-0.5 rotate-[18.76deg]"
                             alt="Container"
                             src={service.icon}
+                            width={23}
+                            height={23}
                           />
 
                           <div className="absolute top-px left-6 h-[19px] flex flex-col">
@@ -352,10 +364,12 @@ export const CallToActionSection = (): JSX.Element => {
                           </div>
                         </div>
 
-                        <img
-                          className="absolute top-[-13px] left-1 w-[166px] h-[58px] rotate-[18.76deg]"
+                        <Image
+                          className="absolute top-[-13px] left-1 rotate-[18.76deg]"
                           alt="Wrapper"
                           src={service.wrapper}
+                          width={166}
+                          height={58}
                         />
                       </div>
                     ))}

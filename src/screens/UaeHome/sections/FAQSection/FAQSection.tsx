@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 
@@ -55,11 +56,14 @@ export const FAQSection = (): JSX.Element => {
             >
               <CardContent className="flex flex-col items-start justify-center gap-6 p-8">
                 <div className="flex flex-col gap-4 w-full">
-                  <img
-                    className="flex-[0_0_auto]"
-                    alt="Star icon"
-                    src="/star-icon.svg"
-                  />
+                  <div className="flex-[0_0_auto]">
+                    <Image
+                      alt="Star icon"
+                      src="/star-icon.svg"
+                      width={100}
+                      height={20}
+                    />
+                  </div>
 
                   <p className="[font-family:'Poppins',Helvetica] font-light text-[#100d3c] text-xl leading-[30px] whitespace-pre-line">
                     {testimonial.quote}
@@ -81,7 +85,7 @@ export const FAQSection = (): JSX.Element => {
         </div>
 
         <div className="flex gap-4">
-          <img className="flex-[0_0_auto]" alt="Arrow" src="/arrow.svg" />
+          <Image className="flex-[0_0_auto]" alt="Arrow" src="/arrow.svg" width={48} height={48} />
         </div>
       </div>
     </section>

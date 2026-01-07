@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
@@ -52,7 +53,9 @@ export const SmartTaxAutomationSection = (): JSX.Element => {
               <div className="absolute top-[237px] left-[268px] w-[98px] h-[98px] bg-white rounded-[49px] blur-[82px]" />
 
               <CardContent className="flex flex-col items-start gap-6 pt-[33px] pb-px px-[33px] relative z-10">
-                <img className="h-12 w-auto" alt={card.title} src={card.icon} />
+                <div className="h-12 relative w-full">
+                  <Image className="object-contain" alt={card.title} src={card.icon} fill style={{ objectFit: 'contain', objectPosition: 'left' }} />
+                </div>
 
                 <div className="flex flex-col items-start gap-3 w-full">
                   <h4 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-lg tracking-[0] leading-[27px]">
@@ -68,15 +71,19 @@ export const SmartTaxAutomationSection = (): JSX.Element => {
         </div>
 
         <Card className="w-full bg-[#54ffff] rounded-3xl border-[#ffffffa3] overflow-hidden relative">
-          <img
-            className="absolute top-[-124px] left-[-347px] w-[855px] h-[881px]"
+          <Image
+            className="absolute top-[-124px] left-[-347px]"
             alt="Background decoration"
             src="/rectangle-9.svg"
+            width={855}
+            height={881}
           />
-          <img
-            className="absolute top-[-141px] left-[568px] w-[855px] h-[881px]"
+          <Image
+            className="absolute top-[-141px] left-[568px]"
             alt="Background decoration"
             src="/rectangle-10.svg"
+            width={855}
+            height={881}
           />
 
           <CardContent className="flex flex-col items-center gap-4 py-11 px-4 relative z-10">
@@ -106,10 +113,12 @@ export const SmartTaxAutomationSection = (): JSX.Element => {
 
               <Button className="px-[11px] py-2 shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
                 <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]" />
-                <img
-                  className="w-[37px] h-[37px] relative z-10"
+                <Image
+                  className="relative z-10"
                   alt="Meeting icon"
                   src="/rectangle-5-2.png"
+                  width={37}
+                  height={37}
                 />
                 <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
                   Book a Meeting

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
@@ -54,10 +55,13 @@ export const HeroSection = (): JSX.Element => {
   return (
     <section className="flex flex-col items-center gap-20 pt-20 pb-0 px-4 md:px-28 w-full bg-black">
       <div className="flex flex-col w-full max-w-[1216px] items-start gap-2.5 px-8 py-14 relative bg-[#1635ff] rounded-3xl">
-        <img
-          className="absolute top-0 left-0 w-full h-[364px] object-cover rounded-3xl"
+        <Image
+          className="absolute top-0 left-0 object-cover rounded-3xl"
           alt="Element turbine"
           src="/25347817-turbine-1.png"
+          fill
+          sizes="100vw"
+          style={{ maxHeight: '364px' }}
         />
 
         <div className="inline-flex flex-col items-start gap-8 relative z-10">
@@ -87,10 +91,12 @@ export const HeroSection = (): JSX.Element => {
             <div className="flex flex-wrap items-center gap-4">
               <Button className="px-[11px] py-2 overflow-hidden shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] inline-flex items-center justify-center gap-2.5 relative rounded-lg border-0 h-auto hover:bg-[linear-gradient(0deg,rgba(26,19,8,0.9)_0%,rgba(26,19,8,0.9)_100%)]">
                 <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#54ffff] rounded-[124px/37px] blur-[17px]" />
-                <img
-                  className="relative w-[37px] h-[37px]"
+                <Image
+                  className="relative"
                   alt="Rectangle"
                   src="/rectangle-5-5.png"
+                  width={37}
+                  height={37}
                 />
                 <span className="relative [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
                   Book a Meeting
@@ -98,10 +104,12 @@ export const HeroSection = (): JSX.Element => {
               </Button>
 
               <Button className="px-[11px] py-2 border border-solid border-[#ffffff80] shadow-[0px_4px_4px_#00000040] bg-[linear-gradient(0deg,rgba(0,0,0,0.1)_0%,rgba(0,0,0,0.1)_100%)] inline-flex items-center justify-center gap-2.5 relative rounded-lg h-auto hover:bg-[linear-gradient(0deg,rgba(0,0,0,0.2)_0%,rgba(0,0,0,0.2)_100%)]">
-                <img
-                  className="relative w-[37px] h-[37px]"
+                <Image
+                  className="relative"
                   alt="Rectangle"
                   src="/rectangle-5-6.png"
+                  width={37}
+                  height={37}
                 />
                 <span className="relative [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
                   Chat with Expert
@@ -133,24 +141,29 @@ export const HeroSection = (): JSX.Element => {
                 <div className="inline-flex items-start gap-3">
                   {card.isImage ? (
                     <div className="relative w-12 h-12">
-                      <img
-                        className="absolute top-0 left-0 w-12 h-12 rounded-[100px] object-cover"
+                      <Image
+                        className="rounded-[100px] object-cover"
                         alt="Expert avatar"
                         src={card.logo}
+                        fill
                       />
                     </div>
                   ) : card.isBackground ? (
-                    <div
-                      className="relative w-12 h-12 rounded-[50px]"
-                      style={{
-                        background: `url(${card.logo}) 50% 50% / cover`,
-                      }}
-                    />
+                    <div className="relative w-12 h-12 rounded-[50px]">
+                      <Image
+                        className="rounded-[50px] object-cover"
+                        alt="Company logo"
+                        src={card.logo}
+                        fill
+                      />
+                    </div>
                   ) : (
-                    <img
-                      className="relative w-[49.65px] h-[49.65px] rotate-2"
+                    <Image
+                      className="relative rotate-2"
                       alt="Company logo"
                       src={card.logo}
+                      width={49.65}
+                      height={49.65}
                     />
                   )}
 
@@ -162,10 +175,12 @@ export const HeroSection = (): JSX.Element => {
                       <div className="[font-family:'Poppins',Helvetica] font-normal text-base tracking-[-0.16px] leading-[19.2px] text-[#9e9e9e] whitespace-nowrap">
                         Expert
                       </div>
-                      <img
-                        className={`relative w-[16.55px] h-[16.55px] ${card.rotation === "-rotate-2" ? "rotate-2" : "-rotate-2"}`}
+                      <Image
+                        className={`relative ${card.rotation === "-rotate-2" ? "rotate-2" : "-rotate-2"}`}
                         alt="Verified icon"
                         src={card.icon}
+                        width={16.55}
+                        height={16.55}
                       />
                     </div>
                   </div>
@@ -194,10 +209,11 @@ export const HeroSection = (): JSX.Element => {
       <footer className="inline-flex flex-col items-start gap-14 w-full max-w-[1216px]">
         <div className="flex flex-col lg:flex-row w-full items-start justify-between gap-8">
           <div className="inline-flex flex-col items-start gap-4">
-            <img
-              className="w-[162.05px] h-[29.43px]"
+            <Image
               alt="MuteTaxes logo"
               src="/group-101.png"
+              width={162.05}
+              height={29.43}
             />
             <div className="inline-flex flex-col items-start gap-3">
               <div className="w-40 [font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-[#878787] text-base tracking-[0] leading-6">
