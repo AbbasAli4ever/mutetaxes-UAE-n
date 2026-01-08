@@ -1,300 +1,110 @@
-import Image from "next/image";
-import { Badge } from "../../../../components/ui/badge";
-import { Button } from "../../../../components/ui/button";
-import { Card, CardContent } from "../../../../components/ui/card";
+import Image from 'next/image';
+import { NavBarSection} from '../NavBarSection/NavbarSection';
+import { Button } from '@/components/ui/button';
 
-const expertCards = [
-  {
-    top: "top-[5px]",
-    left: "left-[133px]",
-    rotation: "-rotate-2",
-    logo: "/company-s-logo.png",
-    title: "Tax Advisor",
-    icon: "/icon-3.svg",
-    tags: ["FTA", "VAT", "Tax Support"],
-    tagBg: ["bg-[#d8ddff]", "bg-[#d8ddff]", "bg-[#1635ff2b]"],
-  },
-  {
-    top: "top-[157px]",
-    left: "left-0.5",
-    rotation: "rotate-2",
-    logo: "/rectangle-37.png",
-    isImage: true,
-    title: "VAT Advisor",
-    icon: "/icon-1.svg",
-    tags: ["FTA", "VAT", "Tax Support"],
-    tagBg: ["bg-[#d8ddff]", "bg-[#d8ddff]", "bg-[#d8ddff]"],
-  },
-  {
-    top: "top-[308px]",
-    left: "left-[111px]",
-    rotation: "-rotate-2",
-    logo: "/tech-logos---mailchimp.png",
-    isBackground: true,
-    title: "FTA Advisor",
-    icon: "/icon-3.svg",
-    tags: ["Corporate Tax", "Tax Planning", "FTA"],
-    tagBg: ["bg-[#d8ddff]", "bg-[#d8ddff]", "bg-[#d8ddff]"],
-  },
-];
+export const HeroSection = () => {
+    return (
+        <section className="flex flex-col justify-between relative overflow-hidden bg-blue-700 ">
+            <div className="absolute inset-0 h-screen bg-[linear-gradient(to_right,#FFFFFFCC_0%,#004EFF_40%,#004EFF_60%,#FFFFFFCC_100%)]" />
+            <div className="absolute inset-0 h-screen bg-[linear-gradient(to_top,#110E3C_0%,#004EFF_60%,#FFFFFFCC_100%)]" />
+          
+            <NavBarSection/>
 
-const servicesLinks = [
-  "VAT Registration & Filing",
-  "Corporate Tax Services",
-  "FTA Audit Defense",
-  "Tax Planning",
-];
-
-const companyLinks = ["About Us", "Pricing", "Contact", "Partners"];
-
-const contactInfo = ["hello@mutetaxes.ae", "+971 50 123 4567"];
-
-const socialLinks = ["Instagram", "Twitter", "Facebook", "LinkeInd"];
-
-export const HeroSection = (): JSX.Element => {
-  return (
-    <section className="flex flex-col items-center gap-20 pt-20 pb-0 px-4 md:px-28 w-full bg-black">
-      <div className="flex flex-col w-full max-w-[1216px] items-start gap-2.5 px-8 py-14 relative bg-[#1635ff] rounded-3xl">
-        <Image
-          className="absolute top-0 left-0 object-cover rounded-3xl"
-          alt="Element turbine"
-          src="/25347817-turbine-1.png"
-          fill
-          sizes="100vw"
-          style={{ maxHeight: '364px' }}
-        />
-
-        <div className="inline-flex flex-col items-start gap-8 relative z-10">
-          <div className="inline-flex flex-col items-start gap-4">
-            <h1 className="w-full max-w-[770px] [font-family:'Bricolage_Grotesque',Helvetica] font-bold text-5xl tracking-[0] leading-[48px]">
-              <span className="text-white leading-[50.9px]">
-                Don&#39;t Let Tax Complexity{" "}
-              </span>
-              <span className="text-[#54ffff] leading-[50.9px]">
-                Destroy Your Business
-              </span>
-            </h1>
-
-            <p className="w-full max-w-[561px] [font-family:'Poppins',Helvetica] font-normal text-lg tracking-[0] leading-[27px]">
-              <span className="[font-family:'Poppins',Helvetica] font-normal text-white text-lg tracking-[0] leading-[27px]">
-                One partnership with MuteTaxes prevents all tax headaches. Join{" "}
-              </span>
-              <span className="font-medium text-white">2,000+</span>
-              <span className="[font-family:'Poppins',Helvetica] font-normal text-white text-lg tracking-[0] leading-[27px]">
-                {" "}
-                successful UAE businesses who chose expertise.
-              </span>
-            </p>
-          </div>
-
-          <div className="inline-flex flex-col items-start gap-4">
-            <div className="flex flex-wrap items-center gap-4">
-              <Button className="px-[11px] py-2 overflow-hidden shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] inline-flex items-center justify-center gap-2.5 relative rounded-lg border-0 h-auto hover:bg-[linear-gradient(0deg,rgba(26,19,8,0.9)_0%,rgba(26,19,8,0.9)_100%)]">
-                <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#54ffff] rounded-[124px/37px] blur-[17px]" />
-                <Image
-                  className="relative"
-                  alt="Rectangle"
-                  src="/rectangle-5-5.png"
-                  width={37}
-                  height={37}
-                />
-                <span className="relative [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
-                  Book a Meeting
-                </span>
-              </Button>
-
-              <Button className="px-[11px] py-2 border border-solid border-[#ffffff80] shadow-[0px_4px_4px_#00000040] bg-[linear-gradient(0deg,rgba(0,0,0,0.1)_0%,rgba(0,0,0,0.1)_100%)] inline-flex items-center justify-center gap-2.5 relative rounded-lg h-auto hover:bg-[linear-gradient(0deg,rgba(0,0,0,0.2)_0%,rgba(0,0,0,0.2)_100%)]">
-                <Image
-                  className="relative"
-                  alt="Rectangle"
-                  src="/rectangle-5-6.png"
-                  width={37}
-                  height={37}
-                />
-                <span className="relative [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
-                  Chat with Expert
-                </span>
-              </Button>
-            </div>
-
-            <div className="flex flex-wrap items-start gap-2">
-              <div className="[font-family:'Inter',Helvetica] font-medium text-[#54ffff] text-[13px] text-center tracking-[0] leading-[15px] whitespace-nowrap">
-                ⚡ 100% Money-Back Guarantee
-              </div>
-              <div className="w-px h-4 bg-[#00bc7d] rounded-[30px]" />
-              <div className="[font-family:'Inter',Helvetica] font-medium text-[#54ffff] text-[13px] text-center tracking-[0] leading-[15px] whitespace-nowrap">
-                ⚡ Fast Processing
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="hidden lg:block absolute top-[63px] right-[calc(50%-720px+917px)] w-[399px] h-[438px]">
-        {expertCards.map((card, index) => (
-          <Card
-            key={index}
-            className={`flex flex-col w-[264px] items-start gap-4 p-4 absolute ${card.top} ${card.left} bg-neutral-10 rounded-3xl border border-solid border-[#ededed] ${card.rotation} shadow-[8px_8px_56px_#0000004c]`}
-          >
-            <CardContent className="p-0 w-full">
-              <div className="flex items-center gap-[157px] w-full">
-                <div className="inline-flex items-start gap-3">
-                  {card.isImage ? (
-                    <div className="relative w-12 h-12">
-                      <Image
-                        className="rounded-[100px] object-cover"
-                        alt="Expert avatar"
-                        src={card.logo}
+            {/* Hero Content */}
+            <div  className="relative z-10 flex flex-col items-center pt-36 md:pt-50 px-4 sm:px-16 md:px-64 pb-30 lg:pb-72 ">
+                <div className="flex flex-wrap justify-center items-center px-3 py-2 gap-2 rounded-[40px] border border-[#FFFFFF2B] bg-[#FFFFFF3B]">
+                    <div className="w-10 h-10 sm:w-[34px] sm:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative">
+                        <Image
+                        src="/Ellipse 3.svg"
+                        alt="Avatar"
                         fill
-                      />
+                        style={{ objectFit: 'cover', objectPosition: 'center' }}
+                        />
                     </div>
-                  ) : card.isBackground ? (
-                    <div className="relative w-12 h-12 rounded-[50px]">
-                      <Image
-                        className="rounded-[50px] object-cover"
-                        alt="Company logo"
-                        src={card.logo}
+                    <div className="w-10 h-10 sm:w-[34px] sm:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[10px]">
+                        <Image
+                        src="/Ellipse 4.svg"
+                        alt="Avatar"
                         fill
-                      />
+                        style={{ objectFit: 'cover', objectPosition: 'center' }}
+                        />
                     </div>
-                  ) : (
-                    <Image
-                      className="relative rotate-2"
-                      alt="Company logo"
-                      src={card.logo}
-                      width={49.65}
-                      height={49.65}
-                    />
-                  )}
-
-                  <div className="inline-flex flex-col items-start gap-2">
-                    <div className="[font-family:'BDO_Grotesk-Medium',Helvetica] font-medium text-[#212427] text-base tracking-[-0.16px] leading-[19.2px] whitespace-nowrap">
-                      {card.title}
+                    <div className="w-10 h-10 sm:w-[34px] sm:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[10px]">
+                        <Image
+                        src="/Ellipse 5.svg"
+                        alt="Avatar"
+                        fill
+                        style={{ objectFit: 'cover', objectPosition: 'center' }}
+                        />
                     </div>
-                    <div className="inline-flex items-start gap-2.5">
-                      <div className="[font-family:'Poppins',Helvetica] font-normal text-base tracking-[-0.16px] leading-[19.2px] text-[#9e9e9e] whitespace-nowrap">
-                        Expert
-                      </div>
-                      <Image
-                        className={`relative ${card.rotation === "-rotate-2" ? "rotate-2" : "-rotate-2"}`}
-                        alt="Verified icon"
-                        src={card.icon}
-                        width={16.55}
-                        height={16.55}
-                      />
-                    </div>
-                  </div>
+                    <div className="text-white font-poppins text-[14px] sm:text-[16px] font-semibold leading-snug mt-2 sm:mt-0">5,000+ Founders Trust Us</div>
                 </div>
-              </div>
-
-              <div className="flex flex-col items-start gap-4 w-full mt-4">
-                <div className="inline-flex items-start gap-2 flex-wrap">
-                  {card.tags.map((tag, tagIndex) => (
-                    <Badge
-                      key={tagIndex}
-                      className={`inline-flex items-center justify-center gap-2.5 p-1.5 ${card.tagBg[tagIndex]} rounded-lg border-0 hover:${card.tagBg[tagIndex]}`}
-                    >
-                      <span className="[font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-[#1635ff] text-xs tracking-[0] leading-[18px] whitespace-nowrap">
-                        {tag}
-                      </span>
-                    </Badge>
-                  ))}
+                <div className="mt-[32px] ">
+                    <h1 className="text-center text-[28px] sm:text-[36px] md:text-[48px] lg:text-[63px] leading-snug sm:leading-[36px] md:leading-[46px] lg:leading-[66.996px] font-extrabold font-bricolag">
+                        <span className="text-[#FFFFFF]">Focus on Your </span>
+                        <span className="text-[#5FF]">Company&apos;s<br className="hidden sm:block" /> Growth</span>
+                        <span className="inline-block align-middle mx-2">
+                            <Image
+                                src="/Group 691314585.png"
+                                alt="Icon and Flag"
+                                width= {108.745}
+                                height={61.469}
+                                className="sm:w-[108.745px] sm:h-[61.469px]"
+                            />
+                        </span>
+                        <span className="text-[#FFFFFF]">Leave UAE Tax<br className="hidden sm:block" /> Compliance to the Experts</span>
+                    </h1>
+                    <p className="text-[#EBF2FF] text-center font-poppins text-[16px] sm:text-[20px] md:text-[22.77px] font-medium leading-snug sm:leading-normal mt-4 sm:mt-6">
+                        UAE&apos;s Premier Tax Compliance Service - Expert VAT, Corporate<br className="hidden sm:block" /> Tax filing, and strategic tax planning for businesses
+                    </p>
                 </div>
-              </div>
-            </CardContent>
-          </Card>
-        ))}
-      </div>
-
-      <footer className="inline-flex flex-col items-start gap-14 w-full max-w-[1216px]">
-        <div className="flex flex-col lg:flex-row w-full items-start justify-between gap-8">
-          <div className="inline-flex flex-col items-start gap-4">
-            <Image
-              alt="MuteTaxes logo"
-              src="/group-101.png"
-              width={162.05}
-              height={29.43}
-            />
-            <div className="inline-flex flex-col items-start gap-3">
-              <div className="w-40 [font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-[#878787] text-base tracking-[0] leading-6">
-                Communities
-              </div>
-              <div className="w-20 h-6" />
+                <div className="flex flex-col md:flex-row items-center gap-4 mt-6 sm:mt-10 w-full md:w-auto">
+                    <Button className="px-[11px] py-[25px] shadow-[0px_7px_14px_#0000005e] rounded-[8px] border border-[rgba(255,255,255,0.28)] bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
+                        <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
+                        <Image
+                            className="relative z-10"
+                            alt="Meeting icon"
+                            src="/rectangle-5-2.png"
+                            width={37}
+                            height={37}
+                        />
+                        <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
+                            Book a Meeting
+                        </span>
+                    </Button>
+                    <div className="flex items-center gap-2 p-2 md:px-4 md:py-2 rounded-lg  bg-[linear-gradient(148deg,rgba(151,183,255,0.30)_4.55%,rgba(22,53,255,0.30)_136.08%)] cursor-pointer w-max">
+                        <div className="w-[37px] h-[37px] rounded-lg overflow-hidden bg-lightgray">
+                            <Image
+                                src="/Chat_gif.gif"
+                                alt="Chat icon"
+                                width={37}
+                                height={37}
+                                className="w-full h-full object-cover"
+                            />
+                        </div>
+                        <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
+                    </div>
+                </div>
+                <div className="mt-[22px]">
+                    <div className="mt-4 sm:mt-6 text-center text-[#5FF] font-inter text-[12px] sm:text-[13px] font-medium leading-[14px] sm:leading-[15px]">
+                        <span>💳 Flexible Payment Options</span>
+                        <span>⚡ Fast Processing</span><br className="hidden sm:block"/>
+                        <span className="block mt-1 sm:mt-2">🔒 UAE&apos;s Most Trusted Tax Compliance Service</span>
+                    </div>
+                </div>
             </div>
-          </div>
 
-          <nav className="inline-flex flex-col items-start gap-4">
-            <h3 className="w-40 [font-family:'BDO_Grotesk-DemiBold',Helvetica] font-bold text-white text-lg tracking-[0] leading-[27px]">
-              Services
-            </h3>
-            <ul className="inline-flex flex-col items-start gap-3 list-none p-0">
-              {servicesLinks.map((link, index) => (
-                <li key={index}>
-                  <a
-                    href="#"
-                    className="w-40 [font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-[#878787] text-base tracking-[0] leading-6 hover:text-white transition-colors"
-                  >
-                    {link}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
+            <div className="absolute bottom-0 left-0 w-full flex justify-center">
+                <Image
+                    src="/Group 691314579.png"
+                    alt="Floating cards with services information"
+                    width={1440}
+                    height={635}
+                     className="object-contain sm:w-[1440px] sm:h-[635px]"
+                    priority
+                />
+            </div>
 
-          <nav className="inline-flex flex-col items-start gap-4">
-            <h3 className="w-40 [font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-white text-lg tracking-[0] leading-[27px]">
-              Company
-            </h3>
-            <ul className="inline-flex flex-col items-start gap-3 list-none p-0">
-              {companyLinks.map((link, index) => (
-                <li key={index}>
-                  <a
-                    href="#"
-                    className="w-40 [font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-[#878787] text-base tracking-[0] leading-6 hover:text-white transition-colors"
-                  >
-                    {link}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          <div className="inline-flex flex-col items-start gap-4">
-            <h3 className="w-40 [font-family:'BDO_Grotesk-DemiBold',Helvetica] font-bold text-white text-lg tracking-[0] leading-[27px]">
-              Get In Touch
-            </h3>
-            <address className="inline-flex flex-col items-start gap-3 not-italic">
-              {contactInfo.map((info, index) => (
-                <a
-                  key={index}
-                  href={index === 0 ? `mailto:${info}` : `tel:${info}`}
-                  className="w-40 [font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-[#878787] text-base tracking-[0] leading-6 hover:text-white transition-colors"
-                >
-                  {info}
-                </a>
-              ))}
-            </address>
-          </div>
-        </div>
-
-        <div className="flex flex-col lg:flex-row w-full items-start justify-between gap-4 px-0 py-8 border-t border-solid border-[#ffffff26]">
-          <nav className="flex flex-wrap w-full lg:w-[592px] items-start justify-between gap-4">
-            {socialLinks.map((link, index) => (
-              <a
-                key={index}
-                href="#"
-                className="[font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-neutral-60 text-lg tracking-[0] leading-[27px] whitespace-nowrap hover:text-white transition-colors"
-              >
-                {link}
-              </a>
-            ))}
-          </nav>
-
-          <p className="[font-family:'BDO_Grotesk-Regular',Helvetica] font-normal text-neutral-60 text-lg tracking-[0] leading-[27px] whitespace-nowrap">
-            MuteTaxes 2026. all Rights Reserved
-          </p>
-        </div>
-      </footer>
-    </section>
-  );
-};
+        </section>
+    );
+}

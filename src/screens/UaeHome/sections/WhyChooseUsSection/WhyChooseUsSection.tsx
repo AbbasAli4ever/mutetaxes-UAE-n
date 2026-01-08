@@ -15,11 +15,11 @@ const impactStats = [
   },
 ];
 
-export const WhyChooseUsSection = (): JSX.Element => {
+export const WhyChooseUsSection = ()=> {
   return (
-    <section className="flex w-full items-start gap-7 relative">
-      <div className="flex flex-col w-[354px] items-start gap-3 flex-shrink-0">
-        <h2 className="text-[#100d3c] text-[44px] leading-9 [font-family:'Bricolage_Grotesque',Helvetica] font-extrabold tracking-[0] whitespace-nowrap">
+    <section className="flex gap-[24px] relative lg:mt-[136px] lg:max-w-[1152px] mx-auto lg:mb-[147px]">
+      <div className="flex flex-col gap-3 flex-shrink-0">
+        <h2 className=" lg:mt-[33.5px] text-[#100d3c] text-[44px] lg:pr-[99px] leading-[36px] [font-family:'Bricolage_Grotesque',Helvetica] font-extrabold tracking-[0] whitespace-nowrap">
           Our Impacts
         </h2>
 
@@ -35,13 +35,13 @@ export const WhyChooseUsSection = (): JSX.Element => {
         </p>
       </div>
 
-      <div className="flex flex-1 items-center gap-6">
+      <div className="flex justify-center gap-6 flex-wrap">
         {impactStats.map((stat, index) => (
           <Card
             key={index}
-            className="flex-1 bg-[#ffffff66] rounded-[14px] border border-solid border-[#ffffff4c] shadow-[0px_14px_14px_#7588ff1a] overflow-hidden"
+            className="lg:w-[241px] shrink-0 bg-[#ffffff66] rounded-[14px] border border-solid border-[#ffffff4c] shadow-[0px_14px_14px_#7588ff1a] overflow-hidden"
           >
-            <CardContent className="relative flex flex-col items-start gap-2 pt-[50px] pb-px px-[33px] h-[143px]">
+            <CardContent className="relative flex flex-col items-start gap-2 pt-[50px] px-[33px]">
               <div className="absolute top-[82px] left-[93px] w-[168px] h-[168px] bg-[#1635ff] rounded-[84px] blur-[82px]" />
               <div className="absolute top-[117px] left-32 w-[98px] h-[98px] bg-white rounded-[49px] blur-[82px]" />
 

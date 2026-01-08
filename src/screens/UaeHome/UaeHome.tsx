@@ -3,7 +3,7 @@ import { ClientTestimonialsSection } from "./sections/ClientTestimonialsSection"
 import { FAQSection } from "./sections/FAQSection";
 import { FooterSection } from "./sections/FooterSection";
 import { HeaderSection } from "./sections/HeaderSection";
-import { HeroSection } from "./sections/HeroSection";
+import { HeroSection } from "./sections/HeroSection/HeroSection";
 import { ImpactStatsSection } from "./sections/ImpactStatsSection";
 import { PricingPlansSection } from "./sections/PricingPlansSection";
 import { SmartTaxAutomationSection } from "./sections/SmartTaxAutomationSection";
@@ -13,8 +13,9 @@ import { WhyChooseUsSection } from "./sections/WhyChooseUsSection";
 export const UaeHome = (): JSX.Element => {
   return (
     <div className="bg-[#d5daff] w-full min-h-screen relative">
-      <CallToActionSection />
-      <HeaderSection />
+      <HeroSection />
+      {/* <CallToActionSection /> */}
+      {/* <HeaderSection /> */}
       <ImpactStatsSection />
       <SmartTaxAutomationSection />
       <WhyChooseUsSection />
@@ -23,7 +24,6 @@ export const UaeHome = (): JSX.Element => {
       <FooterSection />
       <FAQSection />
       <PricingPlansSection />
-      <HeroSection />
     </div>
   );
 };

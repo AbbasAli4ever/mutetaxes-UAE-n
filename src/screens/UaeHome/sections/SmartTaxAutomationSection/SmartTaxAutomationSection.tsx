@@ -24,9 +24,9 @@ const riskCards = [
   },
 ];
 
-export const SmartTaxAutomationSection = (): JSX.Element => {
+export const SmartTaxAutomationSection = ()=> {
   return (
-    <section className="flex flex-col w-full items-center gap-[37px] px-4">
+    <section className="flex flex-col w-full items-center gap-[37px] px-4 lg:mt-[130px]">
       <header className="flex flex-col items-center gap-[32px] w-full max-w-[1152px]">
         <Badge className="bg-[#ff3500] text-white border-[#ffffff80] rounded-full px-4 py-2 font-medium text-sm [font-family:'Poppins',Helvetica]">
           ! Critical Business Risk
@@ -111,8 +111,8 @@ export const SmartTaxAutomationSection = (): JSX.Element => {
                 </p>
               </div>
 
-              <Button className="px-[11px] py-2 shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
-                <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]" />
+              <Button className="px-[11px] py-[25px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
+                <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
                 <Image
                   className="relative z-10"
                   alt="Meeting icon"

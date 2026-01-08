@@ -112,7 +112,7 @@ export const FooterSection = (): JSX.Element => {
           {pricingTiers.map((tier) => (
             <div key={tier.id} className="flex flex-col gap-5 flex-1 relative">
               {tier.mostPopular && (
-                <div className="absolute top-[-13px] left-1/2 -translate-x-1/2 z-20">
+                <div className="absolute top-[-13px] left-1/2 translate-x-[10%] z-20">
                   <div className="inline-flex items-center justify-center gap-1 px-3 py-1 rounded-[99px] overflow-hidden border-[3px] border-solid border-white rotate-[1.44deg] relative">
                     <div className="relative z-[1] [font-family:'Poppins',Helvetica] font-medium text-black text-base tracking-[0] leading-[normal]">
                       Most Popular
@@ -122,9 +122,7 @@ export const FooterSection = (): JSX.Element => {
                 </div>
               )}
 
-              <div
-                className={`flex items-start gap-2.5 p-4 rounded-2xl ${tier.headerBg}`}
-              >
+              <div className={`flex items-start gap-2.5 p-4 rounded-[16px] bg-[radial-gradient(178.37%_57.49%_at_99.9%_-17.79%,#00FFFF_10.85%,#1635FF_25.21%,#FFFFFF_49.25%)] ${tier.headerBg}`}>
                 <Image className="flex-shrink-0" alt="Frame" src={tier.icon} width={48} height={48} />
                 <div className="flex flex-col gap-2.5 flex-1">
                   <div className="[font-family:'Bricolage_Grotesque',Helvetica] font-semibold text-black text-xl tracking-[0] leading-[normal]">
