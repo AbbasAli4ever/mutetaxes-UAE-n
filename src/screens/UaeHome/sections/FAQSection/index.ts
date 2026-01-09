@@ -1,1 +1,1 @@
-export { PricingPlansSection } from "./PricingPlansSection";
+export { FAQSection } from "./FAQSection";

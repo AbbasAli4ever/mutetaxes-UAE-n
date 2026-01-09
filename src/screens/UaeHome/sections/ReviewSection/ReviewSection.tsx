@@ -81,8 +81,6 @@ export const ReviewSection = ()=> {
             We take pride when our clients become our friends
           </p>
         </header>
-
-        {/* <div className="flex gap-8 w-full"> */}
         <div className="w-full overflow-hidden">
           <div className="flex gap-8 transition-transform duration-500 ease-out" style={{transform: `translateX(-${index * (100 / visibleCards)}%)`,}}>
             {testimonials.map((testimonial, index) => (
@@ -119,10 +117,6 @@ export const ReviewSection = ()=> {
               </Card>
             ))}
           </div>
-
-          {/* <div className="flex gap-4">
-            <Image className="flex-[0_0_auto]" alt="Arrow" src="/arrow.svg" width={48} height={48} />
-          </div> */}
           <div className="flex items-center gap-8 justify-center pt-[64px]">
             {/* LEFT */}
             <button

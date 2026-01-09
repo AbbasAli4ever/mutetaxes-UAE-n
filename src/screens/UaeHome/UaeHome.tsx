@@ -9,6 +9,7 @@ import { FAQSection } from "./sections/FAQSection/FAQSection";
 import { SmartTaxAutomationSection } from "./sections/SmartTaxAutomationSection";
 import { TrustedBySection } from "./sections/TrustedBySection";
 import { WhyChooseUsSection } from "./sections/WhyChooseUsSection";
+import { FooterSection } from "./sections/FooterSection";
 
 export const UaeHome = (): JSX.Element => {
   return (
@@ -24,6 +25,7 @@ export const UaeHome = (): JSX.Element => {
       <ChooseYourTaxSection />
       <ReviewSection />
       <FAQSection />
+      <FooterSection />
     </div>
   );
 };

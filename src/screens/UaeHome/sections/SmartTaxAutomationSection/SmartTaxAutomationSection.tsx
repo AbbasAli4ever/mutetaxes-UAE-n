@@ -113,13 +113,17 @@ export const SmartTaxAutomationSection = ()=> {
 
               <Button className="px-[11px] py-[25px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
                 <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
-                <Image
-                  className="relative z-10"
-                  alt="Meeting icon"
-                  src="/rectangle-5-2.png"
-                  width={37}
-                  height={37}
-                />
+
+                <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+                  <Image
+                      src="/Calender_gif.gif"
+                      alt="Calender"
+                      width={37}
+                      height={37}
+                      className="w-full h-full object-cover"
+                  />
+                </div>
+                
                 <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
                   Book a Meeting
                 </span>

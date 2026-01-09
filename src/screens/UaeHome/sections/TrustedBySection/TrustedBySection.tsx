@@ -111,47 +111,18 @@ export const TrustedBySection = (): JSX.Element => {
           ))}
         </div>
       </div>
-
-      {/* <div className="flex items-center gap-4">
-        <Button className="relative overflow-hidden rounded-lg border border-[#ffffff47] bg-[linear-gradient(148deg,rgba(151,183,255,1)_0%,rgba(22,53,255,1)_100%),linear-gradient(139deg,rgba(69,125,255,1)_0%,rgba(10,34,190,1)_100%)] px-[11px] py-2 gap-2.5">
-          <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]" />
-          <Image
-            className="relative"
-            alt="Book meeting icon"
-            src="/rectangle-5-7.png"
-            width={37}
-            height={37}
-          />
-          <span className="relative [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal]">
-            Book a Meeting
-          </span>
-        </Button>
-
-        <Button
-          variant="outline"
-          className="border-[#1635ff] bg-[linear-gradient(150deg,rgba(151,183,255,0.3)_0%,rgba(22,53,255,0.3)_100%)] px-[11px] py-2 gap-2.5 rounded-lg"
-        >
-          <Image
-            alt="Chat icon"
-            src="/rectangle-5-8.png"
-            width={37}
-            height={37}
-          />
-          <span className="[font-family:'Poppins',Helvetica] font-semibold text-[#1635ff] text-xl tracking-[0] leading-[normal]">
-            Chat with Expert
-          </span>
-        </Button>
-      </div> */}
       <div className="flex flex-col md:flex-row items-center gap-4  w-full md:w-auto">
         <Button className="px-[11px] py-[25px] shadow-[0px_7px_14px_#0000005e] rounded-[8px] border border-[rgba(255,255,255,0.28)] bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
         <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
-          <Image
-          className="relative z-10"
-          alt="Meeting icon"
-          src="/rectangle-5-2.png"
-          width={37}
-          height={37}
-        />
+          <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+            <Image
+                src="/Calender_gif.gif"
+                alt="Calender"
+                width={37}
+                height={37}
+                className="w-full h-full object-cover"
+            />
+          </div>
         <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
           Book a Meeting
         </span>
