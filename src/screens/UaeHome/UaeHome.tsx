@@ -1,8 +1,8 @@
-import { CallToActionSection } from "./sections/CallToActionSection";
+// import { CallToActionSection } from "./sections/CallToActionSection";
 import { ClientTestimonialsSection } from "./sections/ClientTestimonialsSection";
 import { FAQSection } from "./sections/FAQSection";
-import { FooterSection } from "./sections/FooterSection";
-import { HeaderSection } from "./sections/HeaderSection";
+import { ChooseYourTaxSection } from "./sections/ChooseYourTaxSection/ChooseYourTaxSection";
+// import { HeaderSection } from "./sections/HeaderSection";
 import { HeroSection } from "./sections/HeroSection/HeroSection";
 import { ImpactStatsSection } from "./sections/ImpactStatsSection";
 import { PricingPlansSection } from "./sections/PricingPlansSection";
@@ -21,7 +21,7 @@ export const UaeHome = (): JSX.Element => {
       <WhyChooseUsSection />
       <ClientTestimonialsSection />
       <TrustedBySection />
-      <FooterSection />
+      <ChooseYourTaxSection />
       <FAQSection />
       <PricingPlansSection />
     </div>

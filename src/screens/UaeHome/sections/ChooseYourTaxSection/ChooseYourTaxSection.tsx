@@ -33,7 +33,7 @@ const pricingTiers = [
     borderGradient:
       "before:[background:linear-gradient(49deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
     headerBg:
-      "[background:radial-gradient(50%_50%_at_100%_-18%,rgba(0,255,255,1)_11%,rgba(22,53,255,1)_25%,rgba(255,255,255,1)_49%)]",
+      "[background:radial-gradient(circle_at_top_right,#00FFFF_0%,#1635FF_10%,#FFFFFF_25%)]",
     featuresTextColor: "text-white",
     mostPopular: true,
     features: [
@@ -66,7 +66,7 @@ const pricingTiers = [
   },
 ];
 
-export const FooterSection = (): JSX.Element => {
+export const ChooseYourTaxSection = ()=> {
   return (
     <section className="relative w-full bg-[#004eff] overflow-hidden py-[75px]">
       <Image
@@ -112,30 +112,29 @@ export const FooterSection = (): JSX.Element => {
           {pricingTiers.map((tier) => (
             <div key={tier.id} className="flex flex-col gap-5 flex-1 relative">
               {tier.mostPopular && (
-                <div className="absolute top-[-13px] left-1/2 translate-x-[10%] z-20">
+                <div className="absolute top-[-16px] left-1/2 translate-x-[10%] z-20">
                   <div className="inline-flex items-center justify-center gap-1 px-3 py-1 rounded-[99px] overflow-hidden border-[3px] border-solid border-white rotate-[1.44deg] relative">
                     <div className="relative z-[1] [font-family:'Poppins',Helvetica] font-medium text-black text-base tracking-[0] leading-[normal]">
                       Most Popular
                     </div>
-                    <div className="absolute w-[calc(100%_-_6px)] h-[calc(100%_-_6px)] top-0 left-0 z-0 bg-[#00ffff]" />
+                    <div className="absolute w-[calc(100%)] h-[calc(100%)] top-0 left-0 z-0 bg-[#00ffff]" />
                   </div>
                 </div>
               )}
 
-              <div className={`flex items-start gap-2.5 p-4 rounded-[16px] bg-[radial-gradient(178.37%_57.49%_at_99.9%_-17.79%,#00FFFF_10.85%,#1635FF_25.21%,#FFFFFF_49.25%)] ${tier.headerBg}`}>
+              <div className={`flex p-4 items-start gap-2.5 self-stretch rounded-2xl  ${tier.headerBg}`}>
                 <Image className="flex-shrink-0" alt="Frame" src={tier.icon} width={48} height={48} />
                 <div className="flex flex-col gap-2.5 flex-1">
-                  <div className="[font-family:'Bricolage_Grotesque',Helvetica] font-semibold text-black text-xl tracking-[0] leading-[normal]">
+                  <div className="[font-family:'Bricolage_Grotesque',Helvetica] font-semibold text-black text-[20px] tracking-[0] leading-[normal]">
                     {tier.title}
                   </div>
-                  <div className="opacity-60 [font-family:'Poppins',Helvetica] font-normal text-black text-base tracking-[0] leading-[normal] whitespace-pre-line">
+                  <div className="opacity-60 [font-family:'Poppins',Helvetica] font-normal text-black text-[15px] tracking-[0] leading-[normal] whitespace-pre-line ">
                     {tier.subtitle}
                   </div>
                 </div>
               </div>
-
               <Card
-                className={`flex-1 bg-white rounded-2xl border-[none] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-2xl ${tier.borderGradient} before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none`}
+                className={`flex-1 bg-white rounded-2xl border-[none] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-2xl before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none`}
               >
                 <CardContent className="flex flex-col gap-[30px] p-5">
                   <div className="flex flex-col gap-2.5">
