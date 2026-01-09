@@ -29,7 +29,7 @@ export const SmartTaxAutomationSection = ()=> {
     <section className="flex flex-col w-full items-center gap-[37px] px-4 lg:mt-[130px]">
       <header className="flex flex-col items-center gap-[32px] w-full max-w-[1152px]">
         <Badge className="bg-[#ff3500] text-white border-[#ffffff80] rounded-full px-4 py-2 font-medium text-sm [font-family:'Poppins',Helvetica]">
-          ! Critical Business Risk
+          ⚠️ Critical Business Risk
         </Badge>
 
         <div className="flex flex-col items-center gap-[19px]">

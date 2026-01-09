@@ -50,6 +50,7 @@ module.exports = {
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
+        bdo: ['"BDO Grotesk"', 'sans-serif'],
         sans: [
           "ui-sans-serif",
           "system-ui",

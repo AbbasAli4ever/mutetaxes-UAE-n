@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge';
 export const FooterSection = () =>{
     return(
         <section className="inline-flex flex-col items-start gap-[80px] pt-[80px] px-[112px] bg-black w-full " >
-            <div className="flex flex-col  w-full max-w-[1032px] px-8 py-14 items-start gap-[10px] mx-auto rounded-[24px] bg-[#1635FF] relative mb-[80px]">
+            <div className="flex flex-col  w-full max-w-[1032px] mx-auto px-8 py-14 items-start gap-[10px]  rounded-[24px] bg-[#1635FF] relative">
                 <div className="absolute top-0 left-0 w-full h-full mix-blend-color-burn">
                     <Image
                         src="/turbine.svg"
@@ -99,6 +99,61 @@ export const FooterSection = () =>{
                 </div>
                 
             </div>
+            <div className="flex flex-col items-start gap-[56px] w-full max-w-[1032px] mx-auto">
+                <div className="flex flex-row w-full justify-between items-start">
+                    <div className="flex flex-col items-start gap-3">
+                        <div className="flex items-center">
+                            <Image
+                                src="/Path10.png"
+                                alt="Logo"
+                                width={36.754}
+                                height={29.431}
+                            />
+                            <div className="flex items-center px-1 text-[#FFFFFF] text-[16px] md:text-[20px] ">
+                                <span className="font-light">Mute </span>
+                                <span className="font-bold">Taxes</span>
+                            </div>
+                        </div>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Communities</p>
+                    </div>
+                    <div className="flex flex-col gap-[12px]">
+                        <p className="font-bdo text-white text-[18px] font-semibold leading-[27px]">
+                            Services
+                        </p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">VAT Registration & Filing</p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Corporate Tax Services</p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">FTA Audit Defense</p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Tax Planning</p>
+                    </div>
+                    <div className="flex flex-col gap-[12px]">
+                        <p className="font-bdo text-white text-[18px] font-semibold leading-[27px]">
+                            Company
+                        </p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">About Us</p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Pricing</p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Contact</p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Partners</p>
+                    </div>
+                    <div className="flex flex-col gap-[12px]">
+                        <p className="font-bdo text-white text-[18px] font-semibold leading-[27px]">
+                           Get In Touch
+                        </p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">hello@mutetaxes.ae</p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">+971 50 123 4567</p>
+                    </div>
+                </div>
+                
+                <div className="flex w-full max-w-[1216px] justify-between items-start mx-auto py-[32px] border-t border-[rgba(255,255,255,0.15)]">
+                    <div className="flex w-full max-w-[592px] justify-between items-start shrink-0">
+                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">Instagram</p>
+                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">Pricing</p>
+                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">Contact</p>
+                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">Partners</p>
+                    </div>
+                    <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">MuteTaxes 2026. all Rights Reserved</p>
+                </div>
+            </div>
+
         </section>
     );
 }
