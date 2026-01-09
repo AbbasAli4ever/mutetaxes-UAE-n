@@ -1,1 +1,0 @@
-export { PricingPlansSection } from "./PricingPlansSection";
