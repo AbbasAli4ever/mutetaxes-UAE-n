@@ -4,16 +4,55 @@ import { Button } from '@/components/ui/button';
 
 export const HeroSection = () => {
     return (
-        <section className="flex flex-col justify-between relative overflow-hidden bg-blue-700 ">
-            <div className="absolute inset-0 h-screen bg-[linear-gradient(to_right,#FFFFFFCC_0%,#004EFF_40%,#004EFF_60%,#FFFFFFCC_100%)]" />
-            <div className="absolute inset-0 h-screen bg-[linear-gradient(to_top,#110E3C_0%,#004EFF_60%,#FFFFFFCC_100%)]" />
+        <section className="relative flex items-center justify-center w-full min-h-screen bg-[#014FFF] overflow-hidden lg:pt-24 pt-0">
+            <img
+                className="absolute top-0 left-0 w-full h-full object-cover"
+                alt="Background"
+                src="/Bg.svg"
+            />
+            <img
+                className="absolute bottom-0 object-cover hidden md:block"
+                alt="Hong Kong Skyline"
+                src="/skyline.png"
+            />
+            <div className="absolute h-full w-full max-w-[1440px] hidden lg:block">
+                <Image
+                    className="absolute bottom-[60px] z-10 right-[131px]"
+                    src="/card3.svg"
+                    alt="card3"
+                    width={283.76}
+                    height={221.16}
+                />
+                <Image
+                    className="absolute bottom-[119px] z-0 right-[322px]"
+                    src="/card4.svg"
+                    alt="card4"
+                    width={183.76}
+                    height={221.16}
+                />
+                <Image
+                    className="absolute bottom-[124px] z-0 left-[328px]"
+                    src="/card2.svg"
+                    alt="card2"
+                    width={183.76}
+                    height={221.16}
+                />
+                <Image
+                    className="absolute bottom-[68px] z-10 left-[130px]"
+                    src="/card1.svg"
+                    alt="card1"
+                    width={283.76}
+                    height={221.16}
+                />
+            </div>
+
           
-            <NavBarSection/>
+            {/* <NavBarSection/> */}
 
             {/* Hero Content */}
-            <div  className="relative z-10 flex flex-col items-center pt-36 md:pt-50 px-4 sm:px-16 md:px-64 pb-30 lg:pb-72 ">
-                <div className="flex flex-wrap justify-center items-center px-3 py-2 gap-2 rounded-[40px] border border-[#FFFFFF2B] bg-[#FFFFFF3B]">
-                    <div className="w-10 h-10 sm:w-[34px] sm:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative">
+            <div  className="relative z-10 flex flex-col items-center lg:pt-36 pt-0 px-4 pb-30 lg:pb-72 ">
+                <div className="flex flex-wrap justify-center items-center px-3 py-[4px] lg:py-[8px] pb-[4px] gap-2 rounded-[40px] border border-[#FFFFFF2B] bg-[#FFFFFF3B]">
+                    <div className="w-[20px] h-[20px] lg:w-10 lg:h-10 rounded-full border border-white overflow-hidden bg-gray-200 relative ">
                         <Image
                         src="/Ellipse 3.svg"
                         alt="Avatar"
@@ -21,7 +60,7 @@ export const HeroSection = () => {
                         style={{ objectFit: 'cover', objectPosition: 'center' }}
                         />
                     </div>
-                    <div className="w-10 h-10 sm:w-[34px] sm:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[10px]">
+                    <div className="w-[20px] h-[20px] lg:w-10 lg:h-10 rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[22px]">
                         <Image
                         src="/Ellipse 4.svg"
                         alt="Avatar"
@@ -29,7 +68,7 @@ export const HeroSection = () => {
                         style={{ objectFit: 'cover', objectPosition: 'center' }}
                         />
                     </div>
-                    <div className="w-10 h-10 sm:w-[34px] sm:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[10px]">
+                    <div className="w-[20px] h-[20px] lg:w-10 lg:h-10 rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[22px]">
                         <Image
                         src="/Ellipse 5.svg"
                         alt="Avatar"
@@ -37,10 +76,10 @@ export const HeroSection = () => {
                         style={{ objectFit: 'cover', objectPosition: 'center' }}
                         />
                     </div>
-                    <div className="text-white font-poppins text-[14px] sm:text-[16px] font-semibold leading-snug mt-2 sm:mt-0">5,000+ Founders Trust Us</div>
+                    <div className="text-white font-poppins text-[14px] sm:text-[16px] font-semibold leading-snug mt-0">5,000+ Founders Trust Us</div>
                 </div>
-                <div className="mt-[32px] ">
-                    <h1 className="text-center text-[28px] sm:text-[36px] md:text-[48px] lg:text-[63px] leading-snug sm:leading-[36px] md:leading-[46px] lg:leading-[66.996px] font-extrabold font-bricolag">
+                <div className="lg:mt-[32px] mt-[10px]">
+                    <h1 className="text-center  [font-family:'Bricolage_Grotesque',Helvetica] text-4xl lg:text-6xl  font-extrabold font-bricolag">
                         <span className="text-[#FFFFFF]">Focus on Your </span>
                         <span className="text-[#5FF]">Company&apos;s<br className="hidden sm:block" /> Growth</span>
                         <span className="inline-block align-middle mx-2">
@@ -49,7 +88,7 @@ export const HeroSection = () => {
                                 alt="Icon and Flag"
                                 width= {108.745}
                                 height={61.469}
-                                className="sm:w-[108.745px] sm:h-[61.469px]"
+                                className="lg:w-[108.745px] lg:h-[61.469px] lg:block hidden"
                             />
                         </span>
                         <span className="text-[#FFFFFF]">Leave UAE Tax<br className="hidden sm:block" /> Compliance to the Experts</span>
@@ -95,7 +134,7 @@ export const HeroSection = () => {
                 </div>
             </div>
 
-            <div className="absolute bottom-0 left-0 w-full flex justify-center">
+            {/* <div className="absolute bottom-0 left-0 w-full flex justify-center">
                 <Image
                     src="/Group 691314579.png"
                     alt="Floating cards with services information"
@@ -104,7 +143,7 @@ export const HeroSection = () => {
                      className="object-contain sm:w-[1440px] sm:h-[635px]"
                     priority
                 />
-            </div>
+            </div> */}
 
         </section>
     );

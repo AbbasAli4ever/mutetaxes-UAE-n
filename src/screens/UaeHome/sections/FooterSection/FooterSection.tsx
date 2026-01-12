@@ -17,7 +17,7 @@ export const FooterSection = () =>{
                 
                 <div className="flex flex-col">
                     <div>
-                        <h1 className="text-white font-[Bricolage_Grotesque] text-[48px] font-bold leading-[50.88px]"> 
+                        <h1 className="text-white text-[48px] font-bold leading-[50.88px]"> 
                             Don't Let Tax Complexity<br></br>
                             <span className="text-[#5FF]">Destroy Your Business</span>
                         </h1>
@@ -26,7 +26,7 @@ export const FooterSection = () =>{
                         </p>
                     </div>
                     <div className="flex flex-row gap-[16px]">
-                        <Button className="px-[11px] py-[25px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
+                        <Button className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
                             <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#55FFFF] rounded-[124px/37px] blur-[17px]"/>
                             <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                             <Image

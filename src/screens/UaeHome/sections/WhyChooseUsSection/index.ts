@@ -1,1 +1,1 @@
-export { WhyChooseUsSection } from "./WhyChooseUsSection";
+export { WhyChooseUsSection } from "./WhyChooseUsSection"

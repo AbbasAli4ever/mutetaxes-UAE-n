@@ -1,32 +1,33 @@
 import Image from "next/image";
+import { Button } from "@/components/ui/button";
 
 export const NavBarSection = () => {
     return(
-        <nav className="fixed h-[56px] lg:h-[65px]
+        <nav className="fixed 
         rounded-[7px] border border-[#457DFF36] 
         flex items-center justify-between 
         shadow-[0_16px_44px_0_#00000017] backdrop-blur-2xl 
-        top-[16px] lg:top-[29px] 
-        left-[12px] right-[12px] lg:left-[44.5px] lg:right-[44.5px]
+        top-4 md:top-7.25 
+        left-3 right-3 md:left-[44.5px] md:right-[44.5px]
         z-20 
-        pt-[8px] px-[12px] lg:pl-[20px] lg:pr-[10px] pb-[8px]
+        pt-2 px-3 md:pl-5 md:pr-2.5 pb-2 
         bg-[linear-gradient(to_right,#FFFFFFCC_0%,#457DFF36_13%,#457DFF36_90%,#FFFFFFCC_100%)]">
 
-            <div className="flex items-center w-auto lg:w-[162.046px] h-[29.431px]">
+            <div className="flex items-center w-auto md:w-[162.046px] h-[29.431px]">
                 <Image
                     src="/Path10.png"
                     alt="Logo"
                     width={36.754}
                     height={29.431}
                 />
-                <div className="flex items-center px-1 text-[#1E1E1E] text-[16px] md:text-[20px] ">
+                <div className="flex items-center px-1 text-[#1E1E1E] text-[16px] lg:text-[20px] [font-family:'Poppins',Helvetica]">
                     <span className="font-light">Mute </span>
                     <span className="font-bold">Taxes</span>
                 </div>
             </div>
-
-            <div className="flex items-center gap-1 md:gap-2 p-[0px] lg:px-[16px] lg:py-[8px] rounded-lg md:bg-gradient-to-r md:from-[#457DFF] md:via-[#457DFF] md:to-[#1635FF] bg-transparent cursor-pointer">
-                <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+            
+            <div className="flex items-center gap-1 md:gap-2 p-0 md:px-4 md:py-2 rounded-lg bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] bg-transparent cursor-pointer">
+                <div className="w-10 h-10 md:w-9.25 md:h-9.25 rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                     <Image
                         src="/Calender_gif.gif"
                         alt="Calender"

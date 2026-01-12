@@ -61,7 +61,7 @@ export const SmartTaxAutomationSection = ()=> {
                   <h4 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-lg tracking-[0] leading-[27px]">
                     {card.title}
                   </h4>
-                  <p className="[font-family:'Poppins',Helvetica] font-normal text-[#100d3cb2] text-sm tracking-[0] leading-[22.8px]">
+                  <p className="[font-family:'Poppins',Helvetica] font-normal text-[#100d3cb2] text-sm tracking-[0] leading-[22.8px] pb-[30px]">
                     {card.description}
                   </p>
                 </div>

@@ -1,27 +1,25 @@
-// import { CallToActionSection } from "./sections/CallToActionSection";
 import { ClientTestimonialsSection } from "./sections/ClientTestimonialsSection";
 import { ReviewSection } from "./sections/ReviewSection/ReviewSection";
 import { ChooseYourTaxSection } from "./sections/ChooseYourTaxSection/ChooseYourTaxSection";
-// import { HeaderSection } from "./sections/HeaderSection";
 import { HeroSection } from "./sections/HeroSection/HeroSection";
-import { ImpactStatsSection } from "./sections/ImpactStatsSection";
 import { FAQSection } from "./sections/FAQSection/FAQSection";
 import { SmartTaxAutomationSection } from "./sections/SmartTaxAutomationSection";
 import { TrustedBySection } from "./sections/TrustedBySection";
-import { WhyChooseUsSection } from "./sections/WhyChooseUsSection";
 import { FooterSection } from "./sections/FooterSection";
+import { ImpactStatsSection } from "./sections/ImpactStatsSection";
+import { WhyChooseUsSection } from "./sections/WhyChooseUsSection";
+import { NavBarSection } from "./sections/NavBarSection";
 
-export const UaeHome = (): JSX.Element => {
+export const UaeHome = ()=> {
   return (
     <div className="bg-[#d5daff] w-full min-h-screen relative">
+      <NavBarSection/>
       <HeroSection />
-      {/* <CallToActionSection /> */}
-      {/* <HeaderSection /> */}
-      <ImpactStatsSection />
-      <SmartTaxAutomationSection />
-      <WhyChooseUsSection />
-      <ClientTestimonialsSection />
       <TrustedBySection />
+      <SmartTaxAutomationSection />
+      <ImpactStatsSection/>
+      <ClientTestimonialsSection />
+      <WhyChooseUsSection/>
       <ChooseYourTaxSection />
       <ReviewSection />
       <FAQSection />
