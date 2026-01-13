@@ -94,7 +94,7 @@ export const HeroSection = () => {
                     </p>
                 </div>
                 <div className="flex flex-col md:flex-row items-center gap-4 lg:mt-10 mt-4 w-auto">
-                    <Button className="lg:px-[11px] lg:py-[25px] px-[10px] py-[19px] shadow-[0px_7px_14px_#0000005e] rounded-[8px] border border-[rgba(255,255,255,0.28)] bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
+                    <Button className="lg:px-[11px] lg:py-[25px] px-[12px] py-[22px] shadow-[0px_7px_14px_#0000005e] rounded-[8px] border border-[rgba(255,255,255,0.28)] bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
                         <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                             <Image
                                 src="/Calender_gif.gif"

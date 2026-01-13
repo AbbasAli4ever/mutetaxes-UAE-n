@@ -111,7 +111,7 @@ export const SmartTaxAutomationSection = ()=> {
                 </p>
               </div>
 
-              <Button className="lg:px-[11px] lg:py-[25px] px-[10px] py-[19px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
+              <Button className="lg:px-[11px] lg:py-[25px] px-[12px] py-[22px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
                 <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
 
                 <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">

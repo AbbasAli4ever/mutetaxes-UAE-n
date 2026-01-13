@@ -52,19 +52,19 @@ export const WhyChooseUsSection = ()=> {
           WHAT YOU&#39;RE GETTING
         </Badge>
 
-        <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-5xl text-center tracking-[0] leading-9">
+        <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-4xl lg:text-5xl text-center tracking-[0] leading-9 lg:px-0 px-[24px]">
           Why Choose MuteTaxes UAE?
         </h2>
       </header>
 
-      <div className="flex items-start gap-[15px] w-full max-w-[1152px]">
-        <div className="flex flex-col w-[305px] gap-3">
+      <div className="flex items-center lg:flex-row flex-col lg:gap-[15px] w-full max-w-[1152px] mx-auto">
+        <div className="flex flex-col w-[306px] gap-3">
           {featureCardsLeft.map((card, index) => (
             <Card
               key={`left-card-${index}`}
-              className="bg-[#ffffff99] border-[#6e6eff33] rounded-2xl"
+              className="bg-[#ffffff99] border-[#6e6eff33] rounded-2xl h-[191px]"
             >
-              <CardContent className="flex flex-col gap-4 pt-[25px] pb-px px-[25px]">
+              <CardContent className="flex flex-col gap-4 pt-[25px]  px-[20px]">
                 <div className="relative w-full h-10">
                   <Image className="object-contain" alt={card.title} src={card.icon} fill style={{ objectFit: 'contain', objectPosition: 'left' }} />
                 </div>
@@ -86,15 +86,26 @@ export const WhyChooseUsSection = ()=> {
           src="/rectangle-40028.png"
           width={452}
           height={606}
+          className="lg:block hidden"
         />
 
+        <Image
+          alt="Tax professional working"
+          src="/Rectangle 40028.svg"
+          width={306}
+          height={192}
+          className="lg:hidden block py-[15px]"
+        />
+
+
+        {/* w-[306px] h-[192px] */}
         <div className="flex flex-col w-[306px] gap-3">
           {featureCardsRight.map((card, index) => (
             <Card
               key={`right-card-${index}`}
-              className="bg-[#ffffff99] border-[#6e6eff33] rounded-2xl"
+              className="bg-[#ffffff99] border-[#6e6eff33] rounded-2xl h-[191px]"
             >
-              <CardContent className="flex flex-col gap-4 pt-[25px] pb-px px-[25px]">
+              <CardContent className="flex flex-col gap-4 pt-[25px]  px-[20px] ">
                 <div className="relative w-full h-10">
                   <Image className="object-contain" alt={card.title} src={card.icon} fill style={{ objectFit: 'contain', objectPosition: 'left' }} />
                 </div>
@@ -112,24 +123,24 @@ export const WhyChooseUsSection = ()=> {
         </div>
       </div>
       <div className="flex flex-col md:flex-row items-center gap-4  w-full md:w-auto">
-        <Button className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
-        <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
-         <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#FFFFFF47] rounded-[124px/37px] blur-[17px]"/>
-          <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
-            <Image
-                src="/Calender_gif.gif"
-                alt="Calender"
-                width={37}
-                height={37}
-                className="w-full h-full object-cover"
-            />
-          </div>
-        <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
-          Book a Meeting
-        </span>
+        <Button className="lg:px-[11px] lg:py-[25px] px-[12px] py-[22px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
+          <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
+          <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#FFFFFF47] rounded-[124px/37px] blur-[17px]"/>
+            <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+              <Image
+                  src="/Calender_gif.gif"
+                  alt="Calender"
+                  width={37}
+                  height={37}
+                  className="w-full h-full object-cover"
+              />
+            </div>
+          <span className="[font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">
+            Book a Meeting
+          </span>
         </Button>
         <div className="z-10 flex items-center gap-2 p-2 md:px-4 md:py-2 rounded-lg border border-[#1635FF] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-max">
-          <div className="w-[37px] h-[37px] rounded-lg overflow-hidden bg-white">
+          <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
             <Image
                 src="/Chat_gif.gif"
                 alt="Chat icon"
@@ -138,7 +149,7 @@ export const WhyChooseUsSection = ()=> {
                 className="w-full h-full object-cover"
             />
           </div>
-          <div className=" [font-family:'Poppins',Helvetica] font-semibold text-[#1635FF] text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
+          <div className=" [font-family:'Poppins',Helvetica] font-semibold text-[#1635FF] lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
         </div>
       </div>
     </section>

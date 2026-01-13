@@ -63,18 +63,18 @@ export const ClientTestimonialsSection = ()=> {
         style={{ objectFit: 'cover' }}
       />
       
-      <div className="relative flex flex-col items-center gap-6 sm:gap-8 md:gap-10 w-full max-w-[1343px] px-4 sm:px-6 md:px-8">
+      <div className="relative flex flex-col items-center gap-6 lg:gap-10 w-full max-w-[1343px] px-4 lg:px-8 lg:pb-0 pb-[30px]">
         <header className="w-full">
           <div className="flex flex-col items-center gap-[5px]">
-            <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-5xl text-center tracking-[0] leading-9">
+            <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-4xl lg:text-5xl text-center tracking-[0] leading-9">
               We Take You From Tax Chaos to
             </h2>
-            <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#2affff] text-5xl text-center tracking-[0] leading-9">
+            <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#2affff] text-4xl lg:text-5xl text-center tracking-[0] leading-9">
               Complete UAE Compliance
             </h2>
           </div>
 
-          <p className="mt-[18px] [font-family:'Poppins',Helvetica] font-normal text-[#110E3CB2] text-lg text-center tracking-[0] leading-6">
+          <p className="mt-[18px] [font-family:'Poppins',Helvetica] font-normal text-[#110E3CB2] text-[16px] lg:text-lg text-center tracking-[0] leading-6">
             Comprehensive UAE VAT &amp; Corporate Tax services in one expert
             team
           </p>
@@ -84,22 +84,22 @@ export const ClientTestimonialsSection = ()=> {
         <div className="flex lg:hidden flex-col w-full gap-6">
           {processSteps.map((step) => (
             <Card key={step.number} className="w-full bg-[#1d1c20] rounded-2xl border-0">
-              <CardContent className="flex flex-col items-center gap-1 lg:gap-4 p-4 sm:p-6">
+              <CardContent className="flex flex-col items-center gap-1 lg:gap-4 p-4 lg:p-6">
 
-                <div className="flex flex-col sm:flex-row items-center sm:items-center gap-0 sm:gap-4">
+                <div className="flex flex-col lg:flex-row items-center sm:items-center gap-0 lg:gap-4">
                   {/* STEP NUMBER CIRCLE */}
-                  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-solid border-[#33234d]
-                   
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-solid border-[#FFFFFF57]
+                   bg-gradient-to-b from-[#00E0E0] to-[#0FF] bg-clip-padding
                     flex items-center justify-center flex-shrink-0
                   ">
-                    <span className="[font-family:'Inter',Helvetica] font-bold text-white text-sm sm:text-base">
+                    <span className="[font-family:'Inter',Helvetica] font-bold text-[#110E3C] text-sm sm:text-base">
                       {step.number}
                     </span>
                   </div>
 
                   {/* DURATION BADGE */}
-                  <div className="relative order-2 sm:order-none">
-                    <Image className="w-[78px] h-[30px] sm:w-20 sm:h-9"
+                  <div className="relative order-2 lg:order-none lg:mt-0 mt-[10px]">
+                    <Image className="lg:w-[78px] lg:h-[30px] w-[66px] h-[28px] "
                       alt="Duration badge"
                       src="/union.svg"
                       width={78} height={30} 
@@ -107,12 +107,12 @@ export const ClientTestimonialsSection = ()=> {
 
                     <span className="
                       absolute
-                      top-1 sm:top-1.5
-                      left-2 sm:left-3
+                      top-1 lg:top-1.5
+                      left-2 lg:left-3
                       [font-family:'Inter',Helvetica]
                       font-semibold
                       text-white
-                      text-xs sm:text-sm
+                      text-xs lg:text-sm
                       whitespace-nowrap">
                       {step.duration}
                     </span>
@@ -278,11 +278,11 @@ export const ClientTestimonialsSection = ()=> {
         </div>
       </div>
 
-      <div className="flex flex-col md:flex-row items-center gap-4  w-full md:w-auto">
-          <Button className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
+      <div className="flex flex-col md:flex-row items-center gap-4 w-full md:w-auto">
+          <Button className="lg:px-[11px] lg:py-[25px] px-[12px] py-[22px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
             <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
             <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#FFFFFF47] rounded-[124px/37px] blur-[17px]"/>
-              <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+              <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                 <Image
                     src="/Calender_gif.gif"
                     alt="Calender"
@@ -291,12 +291,12 @@ export const ClientTestimonialsSection = ()=> {
                     className="w-full h-full object-cover"
                 />
               </div>
-            <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
+            <span className="[font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">
               Book a Meeting
             </span>
           </Button>
           <div className="z-10 flex items-center gap-2 p-2 md:px-4 md:py-2 rounded-lg border border-[#FFFFFF47] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-max">
-            <div className="w-[37px] h-[37px] rounded-lg overflow-hidden bg-white">
+            <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
               <Image
                   src="/Chat_gif.gif"
                   alt="Chat icon"
@@ -305,20 +305,20 @@ export const ClientTestimonialsSection = ()=> {
                   className="w-full h-full object-cover"
               />
             </div>
-            <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
+            <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
           </div>
       </div>
       <div className="flex items-center gap-2 mt-[50px] z-10">
         <Badge
           variant="secondary"
-          className="bg-transparent border-0 [font-family:'Inter',Helvetica] font-medium text-[#54ffff] text-[13px] text-center tracking-[0] leading-[15px]"
+          className="bg-transparent border-0 [font-family:'Inter',Helvetica] font-medium text-[#54ffff] text-[12px] lg:text-[13px] text-center tracking-[0] leading-[15px]"
         >
           ⚡ 100% Money-Back Guarantee
         </Badge>
         <div className="w-px h-4 bg-[#00bc7d] rounded-[30px]" />
         <Badge
           variant="secondary"
-          className="bg-transparent border-0 [font-family:'Inter',Helvetica] font-medium text-[#54ffff] text-[13px] text-center tracking-[0] leading-[15px]"
+          className="bg-transparent border-0 [font-family:'Inter',Helvetica] font-medium text-[#54ffff] text-[12px] lg:text-[13px] text-center tracking-[0] leading-[15px]"
         >
           ⚡ Fast Processing
         </Badge>
