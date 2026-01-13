@@ -22,8 +22,8 @@ export const UaeHome = ()=> {
       <WhyChooseUsSection/>
       <ChooseYourTaxSection />
       <ReviewSection />
-      <FAQSection />
-      <FooterSection />
+      {/* <FAQSection /> */}
+      {/* <FooterSection /> */}
     </div>
   );
 };

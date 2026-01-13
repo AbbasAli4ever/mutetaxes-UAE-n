@@ -85,19 +85,19 @@ export const ChooseYourTaxSection = ()=> {
         style={{ objectFit: 'cover' }}
       />
 
-      <div className="relative z-10 flex flex-col items-center gap-[18px] max-w-[1152px] mx-auto px-4">
+      <div className="relative z-10 flex flex-col items-center  max-w-[1152px] lg:mx-auto mx-[30px] px-[25px]">
         <div className="flex justify-center mb-[39px]">
-          <div className="flex justify-center items-center h-[38px] bg-[#ffc2c2] rounded-[33554400px] border border-solid border-[#ff000080] px-4">
-            <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ff2d2d] text-sm text-center tracking-[0] leading-5 whitespace-nowrap">
+          <div className="flex justify-center items-center bg-[#ffc2c2] rounded-[33554400px] border border-solid border-[#ff000080] lg:px-4 px-[76px] py-[7px]">
+            <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ff2d2d] text-[12px] lg:leading-[20px] leading-[16px] lg:text-sm text-center tracking-[0] lg:whitespace-nowrap">
               🔥 Prices Increase January 15 • Lock in current pricing
             </div>
           </div>
         </div>
 
-        <div className="flex flex-col items-center gap-[18px] w-full">
+        <div className="flex flex-col items-center lg:gap-[18px] gap-[12px] w-full">
           <div className="w-full">
             <div className="flex justify-center">
-              <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-5xl text-center tracking-[0] leading-9 whitespace-nowrap">
+              <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-4xl lg:text-5xl text-center tracking-[0] leading-9 lg:whitespace-nowrap">
                 Choose Your Tax Service Level
               </h2>
             </div>
@@ -108,9 +108,9 @@ export const ChooseYourTaxSection = ()=> {
           </p>
         </div>
 
-        <div className="flex gap-6 w-full max-w-[1016px] mt-[93px]">
+        <div className="flex lg:flex-row flex-col gap-6 w-full max-w-[1016px] mt-[93px]">
           {pricingTiers.map((tier) => (
-            <div key={tier.id} className="flex flex-col gap-5 flex-1 relative">
+            <div key={tier.id} className="flex flex-col lg:gap-[20px] gap-[8px] flex-1 relative">
               {tier.mostPopular && (
                 <div className="absolute top-[-16px] left-1/2 translate-x-[10%] z-20">
                   <div className="inline-flex items-center justify-center gap-1 px-3 py-1 rounded-[99px] overflow-hidden border-[3px] border-solid border-white rotate-[1.44deg] relative">
@@ -198,8 +198,8 @@ export const ChooseYourTaxSection = ()=> {
         </div>
 
         <div className="flex justify-center mt-[15px]">
-          <div className="flex justify-center items-center h-[38px] bg-[#ffefd7] rounded-[33554400px] border border-solid border-[#ffa827] px-4">
-            <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ffa827] text-sm text-center tracking-[0] leading-5 whitespace-nowrap">
+          <div className="flex justify-center items-center h-[38px] bg-[#ffefd7] rounded-[33554400px]  border border-solid border-[#ffa827] px-4 ">
+            <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ffa827] text-[12px] lg:leading-[20px] leading-[16px] lg:text-sm text-center tracking-[0] lg:whitespace-nowrap py-[9px]">
               🎁 BONUS: Book Today, Get Free Tax Health Assessment (AED 1,500
               Value)
             </div>
