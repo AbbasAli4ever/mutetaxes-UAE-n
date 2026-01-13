@@ -1,9 +1,8 @@
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
 
 export const NavBarSection = () => {
     return(
-        <nav className="fixed 
+        <header className="fixed 
         rounded-[7px] border border-[#457DFF36] 
         flex items-center justify-between 
         shadow-[0_16px_44px_0_#00000017] backdrop-blur-2xl 
@@ -38,6 +37,6 @@ export const NavBarSection = () => {
                 </div>
                 <div className="text-white font-semibold text-[20px] leading-normal font-poppins hidden md:block">Book a Meeting</div>
             </div>
-        </nav>
+        </header>
     );
 }

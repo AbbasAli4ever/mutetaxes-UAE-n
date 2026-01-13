@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import { NavBarSection} from '../NavBarSection/NavbarSection';
 import { Button } from '@/components/ui/button';
 
 export const HeroSection = () => {
@@ -46,9 +45,6 @@ export const HeroSection = () => {
                 />
             </div>
 
-          
-            {/* <NavBarSection/> */}
-
             {/* Hero Content */}
             <div  className="relative z-10 flex flex-col items-center lg:pt-36 pt-0 px-4 pb-30 lg:pb-72 ">
                 <div className="flex flex-wrap justify-center items-center px-3 py-[4px] lg:py-[8px] pb-[4px] gap-2 rounded-[40px] border border-[#FFFFFF2B] bg-[#FFFFFF3B]">
@@ -93,13 +89,13 @@ export const HeroSection = () => {
                         </span>
                         <span className="text-[#FFFFFF]">Leave UAE Tax<br className="hidden sm:block" /> Compliance to the Experts</span>
                     </h1>
-                    <p className="text-[#EBF2FF] text-center font-poppins text-[16px] sm:text-[20px] md:text-[22.77px] font-medium leading-snug sm:leading-normal mt-4 sm:mt-6">
+                    <p className="text-[#EBF2FF] text-center font-poppins text-[16px] lg:text-[22.77px] font-medium leading-snug sm:leading-normal mt-4 sm:mt-6">
                         UAE&apos;s Premier Tax Compliance Service - Expert VAT, Corporate<br className="hidden sm:block" /> Tax filing, and strategic tax planning for businesses
                     </p>
                 </div>
-                <div className="flex flex-col md:flex-row items-center gap-4 mt-6 sm:mt-10 w-full md:w-auto">
-                    <Button className="px-[11px] py-[25px] shadow-[0px_7px_14px_#0000005e] rounded-[8px] border border-[rgba(255,255,255,0.28)] bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
-                        <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+                <div className="flex flex-col md:flex-row items-center gap-4 lg:mt-10 mt-4 w-auto">
+                    <Button className="lg:px-[11px] lg:py-[25px] px-[10px] py-[19px] shadow-[0px_7px_14px_#0000005e] rounded-[8px] border border-[rgba(255,255,255,0.28)] bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
+                        <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                             <Image
                                 src="/Calender_gif.gif"
                                 alt="Calender"
@@ -108,12 +104,12 @@ export const HeroSection = () => {
                                 className="w-full h-full object-cover"
                             />
                         </div>
-                        <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
+                        <span className="[font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">
                             Book a Meeting
                         </span>
                     </Button>
-                    <div className="flex items-center gap-2 p-2 md:px-4 md:py-2 rounded-lg  bg-[linear-gradient(148deg,rgba(151,183,255,0.30)_4.55%,rgba(22,53,255,0.30)_136.08%)] cursor-pointer w-max">
-                        <div className="w-[37px] h-[37px] rounded-lg overflow-hidden bg-lightgray">
+                    <div className="flex items-center gap-2 lg:p-2 p-2 rounded-lg  bg-[linear-gradient(148deg,rgba(151,183,255,0.30)_4.55%,rgba(22,53,255,0.30)_136.08%)] cursor-pointer w-max">
+                        <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-lightgray">
                             <Image
                                 src="/Chat_gif.gif"
                                 alt="Chat icon"
@@ -122,7 +118,7 @@ export const HeroSection = () => {
                                 className="w-full h-full object-cover"
                             />
                         </div>
-                        <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
+                        <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
                     </div>
                 </div>
                 <div className="mt-[22px]">
