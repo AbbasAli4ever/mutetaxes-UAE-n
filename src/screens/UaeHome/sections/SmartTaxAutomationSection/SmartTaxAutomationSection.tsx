@@ -33,10 +33,10 @@ export const SmartTaxAutomationSection = ()=> {
         </Badge>
 
         <div className="flex flex-col items-center gap-[19px]">
-          <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-5xl text-center tracking-[0] leading-9">
+          <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-4xl lg:text-5xl text-center tracking-[0] leading-9">
             Why DIY Tax Filing Keeps
           </h2>
-          <h3 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#fa2b36] text-5xl text-center tracking-[0] leading-9">
+          <h3 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#fa2b36] text-4xl lg:text-5xl text-center tracking-[0] leading-9">
             Destroying UAE Businesses
           </h3>
         </div>
@@ -98,7 +98,7 @@ export const SmartTaxAutomationSection = ()=> {
                     </span>
                   </Badge>
 
-                  <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-[44px] text-center tracking-[0] leading-[42px] max-w-[725px]">
+                  <h2 className="[font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#100d3c] text-4xl lg:text-[44px] text-center tracking-[0] leading-[42px] max-w-[725px]">
                     Smart Business Owners Don't
                     <br />
                     DIY Taxes. They Partner with MuteTaxes UAE.
@@ -111,10 +111,10 @@ export const SmartTaxAutomationSection = ()=> {
                 </p>
               </div>
 
-              <Button className="px-[11px] py-[25px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
+              <Button className="lg:px-[11px] lg:py-[25px] px-[10px] py-[19px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
                 <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
 
-                <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+                <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                   <Image
                       src="/Calender_gif.gif"
                       alt="Calender"
@@ -124,7 +124,7 @@ export const SmartTaxAutomationSection = ()=> {
                   />
                 </div>
                 
-                <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
+                <span className="[font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">
                   Book a Meeting
                 </span>
               </Button>

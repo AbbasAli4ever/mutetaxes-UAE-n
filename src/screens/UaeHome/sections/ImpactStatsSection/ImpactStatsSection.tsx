@@ -17,8 +17,8 @@ const impactStats = [
 
 export const ImpactStatsSection = ()=> {
   return (
-    <section className="flex gap-[24px] relative lg:mt-[136px] lg:max-w-[1152px] mx-auto lg:mb-[147px]">
-      <div className="flex flex-col gap-3 flex-shrink-0">
+    <section className="flex lg:flex-row flex-col gap-[24px] relative mt-[65px] lg:mt-[136px] lg:max-w-[1152px] mx-auto lg:mb-[147px] mb-[70px] items-center">
+      <div className="flex flex-col gap-3 flex-shrink-0 ">
         <h2 className=" lg:mt-[33.5px] text-[#100d3c] text-[44px] lg:pr-[99px] leading-[36px] [font-family:'Bricolage_Grotesque',Helvetica] font-extrabold tracking-[0] whitespace-nowrap">
           Our Impacts
         </h2>
@@ -35,17 +35,17 @@ export const ImpactStatsSection = ()=> {
         </p>
       </div>
 
-      <div className="flex justify-center gap-6 flex-wrap">
+      <div className="flex lg:flex-row flex-col justify-center gap-6 flex-wrap">
         {impactStats.map((stat, index) => (
           <Card
             key={index}
-            className="lg:w-[241px] shrink-0 bg-[#ffffff66] rounded-[14px] border border-solid border-[#ffffff4c] shadow-[0px_14px_14px_#7588ff1a] overflow-hidden"
+            className=" w-auto bg-[#ffffff66] rounded-[14px] border border-solid border-[#ffffff4c] shadow-[0px_14px_14px_#7588ff1a] overflow-hidden"
           >
-            <CardContent className="relative flex flex-col items-start gap-2 pt-[50px] px-[33px]">
+            <CardContent className="relative flex flex-col gap-2 lg:pt-[50px] py-[25px] px-[33px] lg:w-[214px]">
               <div className="absolute top-[82px] left-[93px] w-[168px] h-[168px] bg-[#1635ff] rounded-[84px] blur-[82px]" />
-              <div className="absolute top-[117px] left-32 w-[98px] h-[98px] bg-white rounded-[49px] blur-[82px]" />
+              <div className="absolute top-[117px] left-32 w-[98px] mx-auto bg-white rounded-[49px] blur-[82px]" />
 
-              <div className="relative z-10 [font-family:'Bricolage_Grotesque',Helvetica] font-extrabold text-[#1635ff] text-[40px] tracking-[0] leading-6 whitespace-nowrap">
+              <div className="relative z-10 [font-family:'Bricolage_Grotesque',Helvetica] font-extrabold text-[#1635ff] lg:text-[40px] text-3xl tracking-[0] leading-6 ">
                 {stat.value}
               </div>
 

@@ -122,24 +122,13 @@ export const HeroSection = () => {
                     </div>
                 </div>
                 <div className="mt-[22px]">
-                    <div className="mt-4 sm:mt-6 text-center text-[#5FF] font-inter text-[12px] sm:text-[13px] font-medium leading-[14px] sm:leading-[15px]">
+                    <div className="mt-4 lg:mt-6 text-center text-[#5FF] font-inter text-[12px] lg:text-[13px] font-medium leading-[14px] lg:leading-[15px]">
                         <span>💳 Flexible Payment Options</span>
                         <span>⚡ Fast Processing</span><br className="hidden sm:block"/>
                         <span className="block mt-1 sm:mt-2">🔒 UAE&apos;s Most Trusted Tax Compliance Service</span>
                     </div>
                 </div>
             </div>
-
-            {/* <div className="absolute bottom-0 left-0 w-full flex justify-center">
-                <Image
-                    src="/Group 691314579.png"
-                    alt="Floating cards with services information"
-                    width={1440}
-                    height={635}
-                     className="object-contain sm:w-[1440px] sm:h-[635px]"
-                    priority
-                />
-            </div> */}
 
         </section>
     );

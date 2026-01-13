@@ -28,8 +28,8 @@ export const TrustedBySection = () => {
 
 
   return (
-    <section className="flex flex-col w-full items-center gap-[18px] relative lg:mt-[120px]">
-      <div className="flex flex-col w-[338px] items-center gap-[9px] relative">
+    <section className="flex flex-col w-full items-center gap-[18px] relative lg:mt-[120px] my-[60px]">
+      <div className="flex flex-col max-w-[338px] mx-auto items-center gap-[9px] relative">
         <Badge
           variant="outline"
           className="inline-flex items-center justify-center gap-2.5 px-4 py-[10px] rounded-[40px] border border-solid border-[#1635ff52] bg-[linear-gradient(0deg,rgba(22,53,255,0.1)_0%,rgba(22,53,255,0.1)_100%)] hover:bg-[linear-gradient(0deg,rgba(22,53,255,0.1)_0%,rgba(22,53,255,0.1)_100%)]">
@@ -54,7 +54,7 @@ export const TrustedBySection = () => {
         {[...logos, ...logos].map((src, index) => (
           <div
             key={index}
-            className="relative w-[129.596px] h-[52.648px] flex-shrink-0"
+            className="relative lg:w-[129.596px] lg:h-[52.648px] w-[60px] h-[25px] flex-shrink-0"
           >
             <Image
               src={src}
