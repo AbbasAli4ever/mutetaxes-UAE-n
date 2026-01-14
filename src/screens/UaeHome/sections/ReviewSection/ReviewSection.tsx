@@ -7,41 +7,42 @@ import { Card, CardContent } from "../../../../components/ui/card";
 
 const testimonials = [
   {
-    name: "Mikaela Anasya",
-    title: "Founder MarketSavy",
+    name: "Ahmed Al-Mazrouei",
+    title: "CEO, TechVenture UAE",
     quote:
-      '"At Lume Studio, we craft innovative design solutions that elevate brands. \nWith a passion for creativity and a focus on excellence."',
+      '"MuteTaxes saved us from a potential FTA audit disaster. \nTheir VAT expertise and responsiveness were exceptional!"',
   },
   {
-    name: "Nicholas Jono",
-    title: "Founder TeamTalk",
+    name: "Sarah Al-Hashimi",
+    title: "Founder, RetailPlus Dubai",
     quote:
-      '"At Lume Studio, we craft innovative design solutions that elevate brands. \nWith a passion for creativity and a focus on excellence."',
+      '"Their tax planning strategies saved us AED 120K last year. \nBest investment we made for our business!',
   },
   {
-    name: "Niana Joana",
-    title: "Founder Selfast",
+    name: "Mohammed Rashid",
+    title: "Director, Global Trade LLC",
     quote:
-      '"At Lume Studio, we craft innovative design solutions that elevate brands. \nWith a passion for creativity and a focus on excellence."',
+      '"Professional, knowledgeable, and always available. \nThey make UAE tax compliance stress-free!"',
   },
   {
-    name: "Mikaela Anasya",
-    title: "Founder MarketSavy",
+    name: "Ahmed Al-Mazrouei",
+    title: "CEO, TechVenture UAE",
     quote:
-      '"At Lume Studio, we craft innovative design solutions that elevate brands. \nWith a passion for creativity and a focus on excellence."',
+      '"MuteTaxes saved us from a potential FTA audit disaster. \nTheir VAT expertise and responsiveness were exceptional!"',
   },
   {
-    name: "Nicholas Jono",
-    title: "Founder TeamTalk",
+    name: "Sarah Al-Hashimi",
+    title: "Founder, RetailPlus Dubai",
     quote:
-      '"At Lume Studio, we craft innovative design solutions that elevate brands. \nWith a passion for creativity and a focus on excellence."',
+      '"Their tax planning strategies saved us AED 120K last year. \nBest investment we made for our business!',
   },
   {
-    name: "Niana Joana",
-    title: "Founder Selfast",
+    name: "Mohammed Rashid",
+    title: "Director, Global Trade LLC",
     quote:
-      '"At Lume Studio, we craft innovative design solutions that elevate brands. \nWith a passion for creativity and a focus on excellence."',
+      '"Professional, knowledgeable, and always available. \nThey make UAE tax compliance stress-free!"',
   },
+  
 ];
 
 export const ReviewSection = ()=> {

@@ -40,6 +40,7 @@ export const NavBarSection = () => {
                             width={37}
                             height={37}
                             className="w-full h-full object-cover"
+                            unoptimized
                         />
                     </div>
                     

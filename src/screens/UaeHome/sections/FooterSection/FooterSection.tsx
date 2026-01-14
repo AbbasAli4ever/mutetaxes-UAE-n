@@ -34,13 +34,14 @@ export const FooterSection = () =>{
                     <div className="flex lg:flex-row flex-col gap-[16px]">
                         <Button onClick={() => setIsOpen(true)} className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
                             <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#55FFFF] rounded-[124px/37px] blur-[17px]"/>
-                            <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+                            <div className="inline-flex w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                             <Image
                                 src="/Calender_gif.gif"
                                 alt="Calender"
                                 width={37}
                                 height={37}
                                 className="w-full h-full object-cover"
+                                unoptimized
                             />
                             </div>
                             
@@ -55,6 +56,7 @@ export const FooterSection = () =>{
                             primaryColor="004eff"
                             textColor="1a1a1a"
                             backgroundColor="ffffff"
+                            
                         />
                         <div 
                             onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")}
@@ -66,6 +68,7 @@ export const FooterSection = () =>{
                                 width={37}
                                 height={37}
                                 className="w-full h-full object-cover"
+                                unoptimized
                             />
                             </div>
                             <div className=" [font-family:'Poppins',Helvetica] font-semibold text-[#FFFFFF] text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
@@ -155,7 +158,8 @@ export const FooterSection = () =>{
                            Get In Touch
                         </p>
                         <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">hello@mutetaxes.ae</p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">+971 50 123 4567</p>
+                        <p  onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")} 
+                            className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">+971 50 123 4567</p>
                     </div>
                 </div>
                 

@@ -15,27 +15,27 @@ const faqData = [
   {
     id: "item-2",
     question: "How long does VAT registration take?",
-    answer: "",
+    answer: "VAT registration in the UAE typically takes 5 to 20 working days, depending on the accuracy of documents submitted and FTA approval timelines. Delays can occur if additional information is requested by the authority.",
   },
   {
     id: "item-3",
     question: "What's included in monthly VAT filing?",
-    answer: "",
+    answer: "Our monthly VAT filing service includes, Review of sales and purchase records, VAT calculation (output & input tax), Preparation and submission of VAT returns, Error checking and compliance review and Guidance on VAT payments and deadlines",
   },
   {
     id: "item-4",
     question: "When did Corporate Tax start in the UAE?",
-    answer: "",
+    answer: "UAE Corporate Tax became effective for financial years starting on or after 1 June 2023, with a standard rate of 9% applicable to taxable profits exceeding AED 375,000.",
   },
   {
     id: "item-5",
     question: "How often do I need to file Corporate Tax returns?",
-    answer: "",
+    answer: "Corporate Tax returns must be filed annually. Businesses are required to submit the return within 9 months from the end of the relevant financial year.",
   },
   {
     id: "item-6",
     question: "Do you provide audit support for past years?",
-    answer: "",
+    answer: "Yes, we provide FTA audit support for past years, including documentation review, reconciliation, response preparation, and representation during audits to help resolve issues efficiently and minimize penalties.",
   },
 ];
 

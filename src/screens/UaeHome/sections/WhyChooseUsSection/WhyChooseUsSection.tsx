@@ -140,6 +140,7 @@ export const WhyChooseUsSection = ()=> {
                   width={37}
                   height={37}
                   className="w-full h-full object-cover"
+                  unoptimized
               />
             </div>
           <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
@@ -165,6 +166,7 @@ export const WhyChooseUsSection = ()=> {
                 width={37}
                 height={37}
                 className="w-full h-full object-cover"
+                unoptimized
             />
           </div>
           <div className=" [font-family:'Poppins',Helvetica] font-semibold text-[#1635FF] text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>

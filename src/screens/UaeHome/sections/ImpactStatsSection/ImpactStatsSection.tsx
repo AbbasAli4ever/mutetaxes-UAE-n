@@ -1,21 +1,36 @@
+"use client";
 import { Card, CardContent } from "../../../../components/ui/card";
+import NumberFlow from '@number-flow/react';
+import { useState, useEffect } from "react";
+
 
 const impactStats = [
-  {
-    value: "2,000+",
-    label: "UAE Businesses Served",
-  },
-  {
-    value: "80M+",
-    label: "AED Tax Savings",
-  },
-  {
-    value: "100%",
-    label: "Compliance Rate",
-  },
+  { value: 2000, suffix: "+", label: "UAE Businesses Served" },
+  { value: 80, suffix: "M+", label: "AED Tax Savings" },
+  { value: 100, suffix: "%", label: "Compliance Rate" },
 ];
 
+
 export const ImpactStatsSection = ()=> {
+
+   const [animateNumbers, setAnimateNumbers] = useState(false);
+
+
+  useEffect(() => {
+  
+    setAnimateNumbers(true);
+
+    const interval = setInterval(() => {
+      setAnimateNumbers(false);
+      setTimeout(() => {
+        setAnimateNumbers(true);
+      }, 1000);
+    }, 5000);
+
+    return () => clearInterval(interval);
+  }, []);
+
+
   return (
     <section className="flex lg:flex-row flex-col gap-[24px] relative mt-[65px] lg:mt-[136px] lg:max-w-[1152px] mx-auto lg:mb-[147px] mb-[70px] items-center">
       <div className="flex flex-col gap-3 flex-shrink-0 ">
@@ -46,7 +61,16 @@ export const ImpactStatsSection = ()=> {
               <div className="absolute top-[117px] left-32 w-[98px] mx-auto bg-white rounded-[49px] blur-[82px]" />
 
               <div className="relative  [font-family:'Bricolage_Grotesque',Helvetica] font-extrabold text-[#1635ff] lg:text-[40px] text-3xl tracking-[0] leading-6 ">
-                {stat.value}
+                <NumberFlow
+                   value={animateNumbers ? stat.value : 0}
+                  format={{ notation: "standard" }}
+                  willChange={true}
+                  transformTiming={{ duration: 1000 }}
+                  spinTiming={{ duration: 1100 }}
+                  opacityTiming={{ duration: 350 }}
+                />
+                <span>{stat.suffix}</span>
+                
               </div>
 
               <div className="relative  [font-family:'Poppins',Helvetica] font-normal text-[#100d3c] text-[17px] tracking-[0] leading-5">

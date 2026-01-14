@@ -125,6 +125,7 @@ export const SmartTaxAutomationSection = ()=> {
                       width={37}
                       height={37}
                       className="w-full h-full object-cover"
+                      unoptimized
                   />
                   </div>
                   

@@ -1,6 +1,10 @@
+"use client";
 import Image from "next/image";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
+import { useState, useEffect } from "react";
+import NumberFlow from "@number-flow/react";
+
 
 const pricingTiers = [
   {
@@ -8,7 +12,7 @@ const pricingTiers = [
     icon: "/frame-121-2.svg",
     title: "Basic Compliance",
     subtitle: "Perfect for small\nbusinesses",
-    price: "2,999",
+    price: 2999,
     buttonText: "Get Started",
     buttonVariant: "disabled" as const,
     borderGradient:
@@ -27,7 +31,7 @@ const pricingTiers = [
     icon: "/frame-121-1.svg",
     title: "Full Protection",
     subtitle: "Complete tax compliance for growing businesses",
-    price: "6,999",
+    price: 6999,
     buttonText: "Add To Cart",
     buttonVariant: "primary" as const,
     borderGradient:
@@ -49,7 +53,7 @@ const pricingTiers = [
     icon: "/frame-121.svg",
     title: "Premium Advisory",
     subtitle: "Maximum support for complex businesses Starting at",
-    price: "14,999",
+    price: 14999,
     buttonText: "For AED 10M+ Revenue",
     buttonVariant: "disabled-alt" as const,
     borderGradient:
@@ -67,6 +71,25 @@ const pricingTiers = [
 ];
 
 export const ChooseYourTaxSection = ()=> {
+
+  const [animateNumbers, setAnimateNumbers] = useState(false);
+  
+  
+    useEffect(() => {
+    
+      setAnimateNumbers(true);
+  
+      const interval = setInterval(() => {
+        setAnimateNumbers(false);
+        setTimeout(() => {
+          setAnimateNumbers(true);
+        }, 1000);
+      }, 5000);
+  
+      return () => clearInterval(interval);
+    }, []);
+  
+
   return (
     <section className="relative w-full bg-[#004eff] overflow-hidden py-[75px]">
       <Image
@@ -148,7 +171,15 @@ export const ChooseYourTaxSection = ()=> {
                         /Year
                       </div>
                       <div className="absolute top-0 left-[35px] [font-family:'Poppins',Helvetica] font-bold text-[#100d3c] text-4xl tracking-[0] leading-[normal]">
-                        {tier.price}
+                        
+                        <NumberFlow
+                   value={animateNumbers ? tier.price : 0}
+                  format={{ notation: "standard" }}
+                  willChange={true}
+                  transformTiming={{ duration: 1000 }}
+                  spinTiming={{ duration: 1100 }}
+                  opacityTiming={{ duration: 350 }}
+                />
                       </div>
                     </div>
                   </div>
@@ -198,7 +229,7 @@ export const ChooseYourTaxSection = ()=> {
         </div>
 
         <div className="flex justify-center mt-[15px]">
-          <div className="flex justify-center items-center h-[38px] bg-[#ffefd7] rounded-[33554400px]  border border-solid border-[#ffa827] px-4 ">
+          <div className="flex justify-center items-center bg-[#ffefd7] rounded-[33554400px]  border border-solid border-[#ffa827] px-4 ">
             <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ffa827] text-[12px] lg:leading-[20px] leading-[16px] lg:text-sm text-center tracking-[0] lg:whitespace-nowrap py-[9px]">
               🎁 BONUS: Book Today, Get Free Tax Health Assessment (AED 1,500
               Value)

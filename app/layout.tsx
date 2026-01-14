@@ -2,8 +2,11 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'MuteTaxes UAE - Smart Tax Automation for Businesses',
+  title: 'MuteTaxes',
   description: 'Streamline your tax compliance with automated solutions for UAE businesses',
+  icons:{
+    icon:"/Path10.png"
+  }
 }
 
 export default function RootLayout({
