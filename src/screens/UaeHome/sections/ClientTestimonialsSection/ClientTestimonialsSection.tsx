@@ -316,7 +316,7 @@ export const ClientTestimonialsSection = ()=> {
             className="z-10 flex items-center gap-2 py-[8px] px-[12px] lg:px-4 lg:py-2 rounded-lg border border-[#FFFFFF47] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-max">
             <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
               <Image
-                  src="/Chat_gif.gif"
+                  src="/chat_gif.gif"
                   alt="Chat icon"
                   width={37}
                   height={37}

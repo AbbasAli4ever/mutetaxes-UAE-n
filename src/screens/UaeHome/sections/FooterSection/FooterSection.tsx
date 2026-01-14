@@ -31,10 +31,11 @@ export const FooterSection = () =>{
                             One partnership with MuteTaxes prevents all tax headaches.<br></br> Join 2,000+ successful UAE businesses who chose expertise.
                         </p>
                     </div>
-                    <div className="flex lg:flex-row flex-col gap-[16px]">
-                        <Button onClick={() => setIsOpen(true)} className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
-                            <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#55FFFF] rounded-[124px/37px] blur-[17px]"/>
-                            <div className="inline-flex w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+                    <div className="flex flex-col md:flex-row items-center gap-4 w-full md:w-auto">
+                        <Button onClick={() => setIsOpen(true)} className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] relative overflow-hidden hover:opacity-90">
+                        <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#55FFFF] rounded-[124px/37px] blur-[17px]"/>
+                        <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#FFFFFF47] rounded-[124px/37px] blur-[17px]"/>
+                            <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                             <Image
                                 src="/Calender_gif.gif"
                                 alt="Calender"
@@ -44,10 +45,9 @@ export const FooterSection = () =>{
                                 unoptimized
                             />
                             </div>
-                            
-                            <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
+                        <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
                             Book a Meeting
-                            </span>
+                        </span>
                         </Button>
                         <CalendlyPopup
                             url="https://calendly.com/alihamid-swiftnine/mutetaxes-discovery-call"
@@ -56,22 +56,21 @@ export const FooterSection = () =>{
                             primaryColor="004eff"
                             textColor="1a1a1a"
                             backgroundColor="ffffff"
-                            
                         />
                         <div 
-                            onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")}
-                            className="z-10 flex items-center gap-2 py-[8px] lg:px-4 px-[30px]  pr-[35px] lg:py-2 rounded-[8px] border border-white/50 bg-black/10 shadow-[0_4px_4px_0_rgba(0,0,0,0.25)] cursor-pointer w-max">
-                            <div className="w-[37px] h-[37px] rounded-lg overflow-hidden bg-white">
+                        onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")}
+                        className="z-10 flex items-center gap-2 py-[8px] px-[12px] lg:px-4 lg:py-2 rounded-lg border border-white/50 bg-black/10 shadow-[0_4px_4px_0_rgba(0,0,0,0.25)] cursor-pointer w-max">
+                        <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
                             <Image
-                                src="/Chat_gif.gif"
+                                src="/chat_gif.gif"
                                 alt="Chat icon"
                                 width={37}
                                 height={37}
                                 className="w-full h-full object-cover"
                                 unoptimized
                             />
-                            </div>
-                            <div className=" [font-family:'Poppins',Helvetica] font-semibold text-[#FFFFFF] text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
+                        </div>
+                        <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
                         </div>
                     </div>
                     <div className="flex lg:flex-row flex-col items-center mt-[16px] z-10 lg:gap-0 gap-[4px]">
@@ -159,7 +158,7 @@ export const FooterSection = () =>{
                         </p>
                         <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">hello@mutetaxes.ae</p>
                         <p  onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")} 
-                            className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">+971 50 123 4567</p>
+                            className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%] cursor-pointer">+971 50 123 4567</p>
                     </div>
                 </div>
                 
