@@ -9,6 +9,7 @@ import { FooterSection } from "./sections/FooterSection";
 import { ImpactStatsSection } from "./sections/ImpactStatsSection";
 import { WhyChooseUsSection } from "./sections/WhyChooseUsSection";
 import { NavBarSection } from "./sections/NavBarSection";
+import Image from "next/image";
 
 export const UaeHome = ()=> {
   return (
@@ -22,8 +23,21 @@ export const UaeHome = ()=> {
       <WhyChooseUsSection/>
       <ChooseYourTaxSection />
       <ReviewSection />
-      {/* <FAQSection /> */}
-      {/* <FooterSection /> */}
+      <FAQSection />
+      <FooterSection />
+      <div className="fixed bottom-6 right-8 z-50 animate-whatsappGlow rounded-full cursor-pointer">
+        <a  
+          href="https://wa.me/message/MMOEESSXPQVZE1"
+          target="_blank"
+          rel="noopener noreferrer">
+            <Image 
+              src="/whatsapp.png" 
+              height={70} 
+              width={70} 
+              alt="whatsapp" 
+            />
+        </a>
+      </div>
     </div>
   );
 };

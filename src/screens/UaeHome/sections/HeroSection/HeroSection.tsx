@@ -1,7 +1,13 @@
+"use client";
+import { useState } from "react";
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
+import { CalendlyPopup } from "@/components/ui/CalendlyPopup";
 
 export const HeroSection = () => {
+    
+    const [isOpen, setIsOpen] = useState(false);
+
     return (
         <section className="relative flex items-center justify-center w-full min-h-screen bg-[#014FFF] overflow-hidden lg:pt-24 pt-0">
             <img
@@ -94,8 +100,10 @@ export const HeroSection = () => {
                     </p>
                 </div>
                 <div className="flex flex-col md:flex-row items-center gap-4 lg:mt-10 mt-4 w-auto">
-                    <Button className="lg:px-[11px] lg:py-[25px] px-[12px] py-[22px] shadow-[0px_7px_14px_#0000005e] rounded-[8px] border border-[rgba(255,255,255,0.28)] bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
-                        <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+                    <Button onClick={() => setIsOpen(true)} className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
+                        <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
+                        <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#FFFFFF47] rounded-[124px/37px] blur-[17px]"/>
+                            <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                             <Image
                                 src="/Calender_gif.gif"
                                 alt="Calender"
@@ -103,13 +111,24 @@ export const HeroSection = () => {
                                 height={37}
                                 className="w-full h-full object-cover"
                             />
-                        </div>
-                        <span className="[font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">
+                            </div>
+                        <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
                             Book a Meeting
                         </span>
                     </Button>
-                    <div className="flex items-center gap-2 lg:p-2 p-2 rounded-lg  bg-[linear-gradient(148deg,rgba(151,183,255,0.30)_4.55%,rgba(22,53,255,0.30)_136.08%)] cursor-pointer w-max">
-                        <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-lightgray">
+                    {/* Calendly Popup */}
+                    <CalendlyPopup
+                        url="https://calendly.com/alihamid-swiftnine/mutetaxes-discovery-call"
+                        isOpen={isOpen}
+                        onClose={() => setIsOpen(false)}
+                        primaryColor="004eff"
+                        textColor="1a1a1a"
+                        backgroundColor="ffffff"
+                    />
+                    <div 
+                        onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")}
+                        className="z-10 flex items-center gap-2 py-[8px] px-[12px] lg:px-4 lg:py-2 rounded-lg border border-[#FFFFFF47] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-max">
+                        <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
                             <Image
                                 src="/Chat_gif.gif"
                                 alt="Chat icon"
@@ -118,7 +137,7 @@ export const HeroSection = () => {
                                 className="w-full h-full object-cover"
                             />
                         </div>
-                        <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
+                        <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
                     </div>
                 </div>
                 <div className="mt-[22px]">

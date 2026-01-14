@@ -87,7 +87,7 @@ export const ChooseYourTaxSection = ()=> {
 
       <div className="relative z-10 flex flex-col items-center  max-w-[1152px] lg:mx-auto mx-[30px] px-[25px]">
         <div className="flex justify-center mb-[39px]">
-          <div className="flex justify-center items-center bg-[#ffc2c2] rounded-[33554400px] border border-solid border-[#ff000080] lg:px-4 px-[76px] py-[7px]">
+          <div className="flex justify-center items-center bg-[#ffc2c2] rounded-[33554400px] border border-solid border-[#ff000080] lg:px-4 px-[40px] py-[7px]">
             <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ff2d2d] text-[12px] lg:leading-[20px] leading-[16px] lg:text-sm text-center tracking-[0] lg:whitespace-nowrap">
               🔥 Prices Increase January 15 • Lock in current pricing
             </div>
@@ -108,13 +108,13 @@ export const ChooseYourTaxSection = ()=> {
           </p>
         </div>
 
-        <div className="flex lg:flex-row flex-col gap-6 w-full max-w-[1016px] mt-[93px]">
+        <div className="flex lg:flex-row flex-col gap-6 w-full max-w-[1016px] lg:mt-[93px] mt-[40px]">
           {pricingTiers.map((tier) => (
             <div key={tier.id} className="flex flex-col lg:gap-[20px] gap-[8px] flex-1 relative">
               {tier.mostPopular && (
                 <div className="absolute top-[-16px] left-1/2 translate-x-[10%] z-20">
                   <div className="inline-flex items-center justify-center gap-1 px-3 py-1 rounded-[99px] overflow-hidden border-[3px] border-solid border-white rotate-[1.44deg] relative">
-                    <div className="relative z-[1] [font-family:'Poppins',Helvetica] font-medium text-black text-base tracking-[0] leading-[normal]">
+                    <div className="relative z-[1] [font-family:'Poppins',Helvetica] font-medium text-black lg:text-[16px] text-[14px] tracking-[0] leading-[normal]">
                       Most Popular
                     </div>
                     <div className="absolute w-[calc(100%)] h-[calc(100%)] top-0 left-0 z-0 bg-[#00ffff]" />

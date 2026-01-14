@@ -1,3 +1,7 @@
+
+"use client";
+import { useState } from "react";
+import { CalendlyPopup } from "@/components/ui/CalendlyPopup";
 import Image from "next/image";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
@@ -42,6 +46,9 @@ const featureCardsRight = [
 ];
 
 export const WhyChooseUsSection = ()=> {
+
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
     <section className="flex flex-col w-full items-center gap-[42px] py-12">
       <header className="flex flex-col items-center gap-6 w-full max-w-[1152px]">
@@ -123,10 +130,10 @@ export const WhyChooseUsSection = ()=> {
         </div>
       </div>
       <div className="flex flex-col md:flex-row items-center gap-4  w-full md:w-auto">
-        <Button className="lg:px-[11px] lg:py-[25px] px-[12px] py-[22px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
+        <Button onClick={() => setIsOpen(true)} className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
           <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
           <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#FFFFFF47] rounded-[124px/37px] blur-[17px]"/>
-            <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+            <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
               <Image
                   src="/Calender_gif.gif"
                   alt="Calender"
@@ -135,12 +142,23 @@ export const WhyChooseUsSection = ()=> {
                   className="w-full h-full object-cover"
               />
             </div>
-          <span className="[font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">
+          <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
             Book a Meeting
           </span>
         </Button>
-        <div className="z-10 flex items-center gap-2 p-2 md:px-4 md:py-2 rounded-lg border border-[#1635FF] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-max">
-          <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
+        <CalendlyPopup
+            url="https://calendly.com/alihamid-swiftnine/mutetaxes-discovery-call"
+            isOpen={isOpen}
+            onClose={() => setIsOpen(false)}
+            primaryColor="004eff"
+            textColor="1a1a1a"
+            backgroundColor="ffffff"
+        />
+        
+        <div 
+          onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")}
+          className="z-10 flex items-center gap-2 py-[6px] px-[12px] lg:px-4 lg:py-2 rounded-lg border border-[#1635FF] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-max">
+          <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
             <Image
                 src="/Chat_gif.gif"
                 alt="Chat icon"
@@ -149,7 +167,7 @@ export const WhyChooseUsSection = ()=> {
                 className="w-full h-full object-cover"
             />
           </div>
-          <div className=" [font-family:'Poppins',Helvetica] font-semibold text-[#1635FF] lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
+          <div className=" [font-family:'Poppins',Helvetica] font-semibold text-[#1635FF] text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
         </div>
       </div>
     </section>

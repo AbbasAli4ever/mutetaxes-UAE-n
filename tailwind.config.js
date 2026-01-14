@@ -75,6 +75,11 @@ module.exports = {
           "0%": { transform: "translateX(0)" },
           "100%": { transform: "translateX(-50%)" },
         },
+        whatsappGlow: {
+          "0%": { boxShadow: "0 0 0 0 rgba(37,211,102,0.7)" },
+          "70%": { boxShadow: "0 0 0 15px rgba(37,211,102,0)" },
+          "100%": { boxShadow: "0 0 0 15px rgba(37,211,102,0)" },
+        },
         
       },
       animation: {
@@ -82,6 +87,7 @@ module.exports = {
         "accordion-up": "accordion-up 0.2s ease-out",
          scroll: 'scroll 40s linear infinite',
          scrollSlow: "scroll 100s linear infinite",
+         whatsappGlow: "whatsappGlow 2s ease-out infinite"
       },
     },
     container: { center: true, padding: "2rem", screens: { "2xl": "1400px" } },

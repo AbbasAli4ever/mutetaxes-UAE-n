@@ -1,3 +1,6 @@
+"use client";
+import { useState } from "react";
+import { CalendlyPopup } from "@/components/ui/CalendlyPopup";
 import Image from "next/image";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
@@ -25,6 +28,9 @@ const riskCards = [
 ];
 
 export const SmartTaxAutomationSection = ()=> {
+
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
     <section className="flex flex-col w-full items-center gap-[37px] px-4 lg:mt-[130px]">
       <header className="flex flex-col items-center gap-[32px] w-full max-w-[1152px]">
@@ -110,11 +116,9 @@ export const SmartTaxAutomationSection = ()=> {
                   Tax compliance, and strategic tax optimization
                 </p>
               </div>
-
-              <Button className="lg:px-[11px] lg:py-[25px] px-[12px] py-[22px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
-                <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
-
-                <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+              <Button onClick={() => setIsOpen(true)} className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] bg-[linear-gradient(0deg,rgba(26,19,8,1)_0%,rgba(26,19,8,1)_100%)] rounded-lg relative overflow-hidden">
+                  <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
+                  <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                   <Image
                       src="/Calender_gif.gif"
                       alt="Calender"
@@ -122,12 +126,21 @@ export const SmartTaxAutomationSection = ()=> {
                       height={37}
                       className="w-full h-full object-cover"
                   />
-                </div>
-                
-                <span className="[font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">
+                  </div>
+                  
+                  <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
                   Book a Meeting
-                </span>
+                  </span>
               </Button>
+              {/* Calendly Popup */}
+              <CalendlyPopup
+                  url="https://calendly.com/alihamid-swiftnine/mutetaxes-discovery-call"
+                  isOpen={isOpen}
+                  onClose={() => setIsOpen(false)}
+                  primaryColor="004eff"
+                  textColor="1a1a1a"
+                  backgroundColor="ffffff"
+              />
             </div>
 
             <p className="[font-family:'Poppins',Helvetica] font-medium text-sm text-center tracking-[0] leading-6 max-w-[607px]">

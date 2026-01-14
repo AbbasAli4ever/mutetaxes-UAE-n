@@ -71,7 +71,7 @@ export const ReviewSection = ()=> {
 
 
   return (
-    <section className="w-full flex items-center justify-center py-20">
+    <section className="w-full flex items-center justify-center py-10">
       <div className="flex flex-col items-center justify-center gap-16 w-full max-w-[1280px] lg:px-20 px-[30px]">
         <header className="relative w-full flex flex-col lg:flex-row gap-6">
 

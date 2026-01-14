@@ -1,7 +1,11 @@
+"use client";
+import { useState } from "react";
+import { CalendlyPopup } from "@/components/ui/CalendlyPopup";
 import Image from "next/image";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
+
 
 const processSteps = [
   {
@@ -46,10 +50,13 @@ const benefits = [
 ];
 
 export const ClientTestimonialsSection = ()=> {
+    
+    const [isOpen, setIsOpen] = useState(false);
+
   return (
     <section className="flex flex-col w-full items-center py-8 sm:py-12 md:py-16 relative bg-[#004eff] overflow-hidden">
       <Image
-        className="absolute top-0 left-0"
+        className="absolute top-0 left-0 lg:block hidden"
         alt="Group"
         src="/group-691314581.png"
         fill
@@ -83,7 +90,7 @@ export const ClientTestimonialsSection = ()=> {
         {/* Mobile/Tablet Timeline - Vertical Layout */}
         <div className="flex lg:hidden flex-col w-full gap-6">
           {processSteps.map((step) => (
-            <Card key={step.number} className="w-full bg-[#1d1c20] rounded-2xl border-0">
+            <Card key={step.number} className="w-full border border-[#00EDED]  rounded-2xl ">
               <CardContent className="flex flex-col items-center gap-1 lg:gap-4 p-4 lg:p-6">
 
                 <div className="flex flex-col lg:flex-row items-center sm:items-center gap-0 lg:gap-4">
@@ -279,10 +286,10 @@ export const ClientTestimonialsSection = ()=> {
       </div>
 
       <div className="flex flex-col md:flex-row items-center gap-4 w-full md:w-auto">
-          <Button className="lg:px-[11px] lg:py-[25px] px-[12px] py-[22px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
+          <Button onClick={() => setIsOpen(true)} className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90">
             <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]"/>
             <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#FFFFFF47] rounded-[124px/37px] blur-[17px]"/>
-              <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
+              <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
                 <Image
                     src="/Calender_gif.gif"
                     alt="Calender"
@@ -291,12 +298,22 @@ export const ClientTestimonialsSection = ()=> {
                     className="w-full h-full object-cover"
                 />
               </div>
-            <span className="[font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">
+            <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
               Book a Meeting
             </span>
           </Button>
-          <div className="z-10 flex items-center gap-2 p-2 md:px-4 md:py-2 rounded-lg border border-[#FFFFFF47] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-max">
-            <div className="w-[26px] h-[26px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
+          <CalendlyPopup
+              url="https://calendly.com/alihamid-swiftnine/mutetaxes-discovery-call"
+              isOpen={isOpen}
+              onClose={() => setIsOpen(false)}
+              primaryColor="004eff"
+              textColor="1a1a1a"
+              backgroundColor="ffffff"
+          />
+          <div 
+            onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")}
+            className="z-10 flex items-center gap-2 py-[8px] px-[12px] lg:px-4 lg:py-2 rounded-lg border border-[#FFFFFF47] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-max">
+            <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
               <Image
                   src="/Chat_gif.gif"
                   alt="Chat icon"
@@ -305,7 +322,7 @@ export const ClientTestimonialsSection = ()=> {
                   className="w-full h-full object-cover"
               />
             </div>
-            <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white lg:text-xl text-[16px] tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
+            <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
           </div>
       </div>
       <div className="flex items-center gap-2 mt-[50px] z-10">

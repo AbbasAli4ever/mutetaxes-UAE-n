@@ -41,15 +41,15 @@ const faqData = [
 
 export const FAQSection = ()=> {
   return (
-    <section className="flex flex-col w-full items-center gap-2 p-[72px]">
+    <section className="flex flex-col w-full items-center gap-2 lg:p-[72px] px-[24px] lg:mb-0 mb-[50px]">
       <div className="flex flex-col w-full max-w-[1032px] items-center gap-8">
         <header className="inline-flex flex-col items-center">
           <div className="inline-flex flex-col items-center gap-5">
-            <h2 className="w-fit mt-[-1.00px] [font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#0c0e12] text-5xl text-center tracking-[-1.44px] leading-[52.8px] whitespace-nowrap">
+            <h2 className="w-fit mt-[-1.00px] [font-family:'Bricolage_Grotesque',Helvetica] font-bold text-[#0c0e12] text-4xl lg:text-5xl text-center tracking-[-1.44px] lg:leading-[52.8px] leading-[38.4px] lg:whitespace-nowrap">
               Frequently Asked Questions
             </h2>
 
-            <p className="w-fit opacity-[0.64] [font-family:'Poppins',Helvetica] font-normal text-[#0c0e12] text-base text-center tracking-[-0.16px] leading-[22.4px] whitespace-nowrap">
+            <p className="w-fit opacity-[0.64] [font-family:'Poppins',Helvetica] font-normal text-[#0c0e12] text-[14px] lg:text-[16px] text-center tracking-[-0.16px] leading-[22.4px] lg:whitespace-nowrap">
               If you have questions or need help, just ask! We're here for you.
             </p>
           </div>
@@ -70,13 +70,13 @@ export const FAQSection = ()=> {
                   className="border-0 bg-white rounded-2xl data-[state=open]:bg-[#1635ff]"
                 >
                   <AccordionTrigger className="flex items-center justify-between p-5 hover:no-underline [&[data-state=open]]:text-white [&[data-state=closed]]:text-[#0c0e12]">
-                    <span className="[font-family:'Poppins',Helvetica] font-normal text-xl tracking-[-0.20px] leading-[24.0px] text-left">
+                    <span className="[font-family:'Poppins',Helvetica] font-normal text-[14px] lg:text-xl tracking-[-0.20px] lg:leading-[24.0px] leading-[22.0px] text-left">
                       {faq.question}
                     </span>
                   </AccordionTrigger>
                   {faq.answer && (
                     <AccordionContent className="px-5 pb-5 pt-0">
-                      <p className="opacity-[0.84] [font-family:'Poppins',Helvetica] font-normal text-white text-base tracking-[0] leading-6">
+                      <p className="opacity-[0.84] [font-family:'Poppins',Helvetica] font-normal text-white text-[12px] lg:text-[16px] tracking-[0] lg:leading-6 leading-5">
                         {faq.answer}
                       </p>
                     </AccordionContent>

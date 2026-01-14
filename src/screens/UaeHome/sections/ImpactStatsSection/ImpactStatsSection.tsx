@@ -45,11 +45,11 @@ export const ImpactStatsSection = ()=> {
               <div className="absolute top-[82px] left-[93px] w-[168px] h-[168px] bg-[#1635ff] rounded-[84px] blur-[82px]" />
               <div className="absolute top-[117px] left-32 w-[98px] mx-auto bg-white rounded-[49px] blur-[82px]" />
 
-              <div className="relative z-10 [font-family:'Bricolage_Grotesque',Helvetica] font-extrabold text-[#1635ff] lg:text-[40px] text-3xl tracking-[0] leading-6 ">
+              <div className="relative  [font-family:'Bricolage_Grotesque',Helvetica] font-extrabold text-[#1635ff] lg:text-[40px] text-3xl tracking-[0] leading-6 ">
                 {stat.value}
               </div>
 
-              <div className="relative z-10 [font-family:'Poppins',Helvetica] font-normal text-[#100d3c] text-[17px] tracking-[0] leading-5">
+              <div className="relative  [font-family:'Poppins',Helvetica] font-normal text-[#100d3c] text-[17px] tracking-[0] leading-5">
                 {stat.label}
               </div>
             </CardContent>
