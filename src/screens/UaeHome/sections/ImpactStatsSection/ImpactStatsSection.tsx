@@ -60,7 +60,8 @@ export const ImpactStatsSection = ()=> {
               <div className="absolute top-[82px] left-[93px] w-[168px] h-[168px] bg-[#1635ff] rounded-[84px] blur-[82px]" />
               <div className="absolute top-[117px] left-32 w-[98px] mx-auto bg-white rounded-[49px] blur-[82px]" />
 
-              <div className="relative  [font-family:'Bricolage_Grotesque',Helvetica] font-extrabold text-[#1635ff] lg:text-[40px] text-3xl tracking-[0] leading-6 ">
+              <div className="relative flex items-baseline text-[#1635ff] lg:text-[40px] text-3xl font-extrabold [font-family:'Bricolage_Grotesque',Helvetica] leading-6">
+                <span className="inline-block w-[5ch] text-right tabular-nums [backface-visibility:hidden]">
                 <NumberFlow
                    value={animateNumbers ? stat.value : 0}
                   format={{ notation: "standard" }}
@@ -68,7 +69,7 @@ export const ImpactStatsSection = ()=> {
                   transformTiming={{ duration: 1000 }}
                   spinTiming={{ duration: 1100 }}
                   opacityTiming={{ duration: 350 }}
-                />
+                /></span>
                 <span>{stat.suffix}</span>
                 
               </div>
