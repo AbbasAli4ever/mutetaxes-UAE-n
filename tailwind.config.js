@@ -51,6 +51,7 @@ module.exports = {
       },
       fontFamily: {
         bdo: ['"BDO Grotesk"', 'sans-serif'],
+        poppins: ['Poppins', 'sans-serif'],
         sans: [
           "ui-sans-serif",
           "system-ui",
@@ -60,12 +61,21 @@ module.exports = {
           '"Segoe UI Symbol"',
           '"Noto Color Emoji"',
         ],
+        inter: ["Inter", "sans-serif"],
       },
       keyframes: {
         "accordion-down": {
           from: { height: "0" },
           to: { height: "var(--radix-accordion-content-height)" },
           
+        },
+        float: {
+          "0%, 100%": { transform: "translateY(0px)" },
+          "50%": { transform: "translateY(-8px)" },
+        },
+        bounceOnce: {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-20px)" },
         },
         "accordion-up": {
           from: { height: "var(--radix-accordion-content-height)" },
@@ -87,7 +97,9 @@ module.exports = {
         "accordion-up": "accordion-up 0.2s ease-out",
          scroll: 'scroll 40s linear infinite',
          scrollSlow: "scroll 100s linear infinite",
-         whatsappGlow: "whatsappGlow 2s ease-out infinite"
+         whatsappGlow: "whatsappGlow 2s ease-out infinite",
+         bounceOnce: "bounceOnce 1s ease-out 1",
+        float: "float 2s ease-in-out infinite",
       },
     },
     container: { center: true, padding: "2rem", screens: { "2xl": "1400px" } },

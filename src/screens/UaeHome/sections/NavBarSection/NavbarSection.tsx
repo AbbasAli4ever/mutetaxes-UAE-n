@@ -14,6 +14,7 @@ export const NavBarSection = () => {
             flex items-center justify-between 
             shadow-[0_16px_44px_0_#00000017] backdrop-blur-2xl 
             top-4 md:top-7.25 
+            lg:max-w-[1152px] mx-auto
             left-3 right-3 md:left-[44.5px] md:right-[44.5px]
             z-10 
             pt-2 px-3 md:pl-5 md:pr-2.5 pb-2 

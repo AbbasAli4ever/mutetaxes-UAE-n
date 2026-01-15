@@ -22,8 +22,8 @@ export const FooterSection = () =>{
                 </div>
                 
                 <div className="flex flex-col">
-                    <div>
-                        <h1 className="text-white text-[32px] lg:text-[48px] font-bold leading-[38.4px] lg:leading-[50.88px]"> 
+                    <div className="[font-family:'Bricolage_Grotesque',Helvetica]">
+                        <h1 className="text-white text-[32px] lg:text-[48px]  font-bold leading-[38.4px] lg:leading-[50.88px]"> 
                             Don't Let Tax Complexity<br></br>
                             <span className="text-[#5FF]">Destroy Your Business</span>
                         </h1>
@@ -45,7 +45,7 @@ export const FooterSection = () =>{
                                 unoptimized
                             />
                             </div>
-                        <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
+                        <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative ">
                             Book a Meeting
                         </span>
                         </Button>
@@ -59,7 +59,7 @@ export const FooterSection = () =>{
                         />
                         <div 
                         onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")}
-                        className="z-10 flex items-center gap-2 py-[8px] px-[12px] lg:px-4 lg:py-2 rounded-lg border border-white/50 bg-black/10 shadow-[0_4px_4px_0_rgba(0,0,0,0.25)] cursor-pointer w-max">
+                        className=" flex items-center gap-2 py-[8px] px-[12px] lg:px-4 lg:py-2 rounded-lg border border-white/50 bg-black/10 shadow-[0_4px_4px_0_rgba(0,0,0,0.25)] cursor-pointer w-max">
                         <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
                             <Image
                                 src="/chat_gif.gif"
@@ -70,10 +70,10 @@ export const FooterSection = () =>{
                                 unoptimized
                             />
                         </div>
-                        <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
+                        <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative ">Chat with Expert</div>
                         </div>
                     </div>
-                    <div className="flex lg:flex-row flex-col items-center mt-[16px] z-10 lg:gap-0 gap-[4px]">
+                    <div className="flex lg:flex-row flex-col items-center mt-[16px] lg:gap-0 gap-[4px]">
                         <Badge
                         variant="secondary"
                         className="bg-transparent border-0 [font-family:'Inter',Helvetica] font-medium text-[#54ffff] text-[13px] text-center tracking-[0] leading-[15px]"
@@ -149,14 +149,13 @@ export const FooterSection = () =>{
                         </p>
                         <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">About Us</p>
                         <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Pricing</p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Contact</p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Partners</p>
+                        
                     </div>
                     <div className="flex flex-col gap-[12px]">
                         <p className="font-bdo text-white text-[18px] font-semibold leading-[27px]">
                            Get In Touch
                         </p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">hello@mutetaxes.ae</p>
+                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">contact@mutetaxes.com</p>
                         <p  onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")} 
                             className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%] cursor-pointer">+971 50 123 4567</p>
                     </div>
@@ -164,10 +163,13 @@ export const FooterSection = () =>{
                 
                 <div className="flex lg:flex-row flex-col w-full max-w-[1216px] justify-between items-start mx-auto py-[32px] border-t border-[rgba(255,255,255,0.15)]">
                     <div className="flex w-full max-w-[592px] justify-between items-start shrink-0">
-                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">Instagram</p>
-                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">Twitter</p>
-                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">Facebook</p>
-                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">LinkeInd</p>
+                        <p onClick={() => window.open("https://www.instagram.com/suitsnine/", "_blank", "noopener,noreferrer")} 
+                            className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Instagram</p>
+                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Twitter</p>
+                        <p onClick={() => window.open("https://www.facebook.com/profile.php?id=61585233526767", "_blank", "noopener,noreferrer")}   
+                            className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Facebook</p>
+                        <p onClick={() => window.open("https://www.linkedin.com/company/suitsnine/", "_blank", "noopener,noreferrer")}  
+                            className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">LinkeInd</p>
                     </div>
                     <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">MuteTaxes 2026. all Rights Reserved</p>
                 </div>

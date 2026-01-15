@@ -20,30 +20,30 @@ export const HeroSection = () => {
                 alt="Hong Kong Skyline"
                 src="/skyline.png"
             />
-            <div className="absolute h-full w-full max-w-[1440px] hidden lg:block">
+            <div className="absolute h-full w-full max-w-[1440px] hidden lg:block ">
                 <Image
-                    className="absolute bottom-[60px] z-10 right-[131px]"
+                    className="absolute bottom-[60px]  right-[131px] animate-float"
                     src="/card3.svg"
                     alt="card3"
                     width={283.76}
                     height={221.16}
                 />
                 <Image
-                    className="absolute bottom-[119px] z-0 right-[322px]"
+                    className="absolute bottom-[119px] z-0 right-[322px] animate-float"
                     src="/card4.svg"
                     alt="card4"
                     width={183.76}
                     height={221.16}
                 />
                 <Image
-                    className="absolute bottom-[124px] z-0 left-[328px]"
+                    className="absolute bottom-[124px] z-0 left-[328px] animate-float"
                     src="/card2.svg"
                     alt="card2"
                     width={183.76}
                     height={221.16}
                 />
                 <Image
-                    className="absolute bottom-[68px] z-10 left-[130px]"
+                    className="absolute bottom-[68px]  left-[130px] animate-float"
                     src="/card1.svg"
                     alt="card1"
                     width={283.76}
@@ -52,9 +52,9 @@ export const HeroSection = () => {
             </div>
 
             {/* Hero Content */}
-            <div  className="relative z-10 flex flex-col items-center lg:pt-36 pt-0 px-4 pb-30 lg:pb-72 ">
-                <div className="flex flex-wrap justify-center items-center px-3 py-[4px] lg:py-[8px] pb-[4px] gap-2 rounded-[40px] border border-[#FFFFFF2B] bg-[#FFFFFF3B]">
-                    <div className="w-[20px] h-[20px] lg:w-10 lg:h-10 rounded-full border border-white overflow-hidden bg-gray-200 relative ">
+            <div  className="relative flex flex-col items-center lg:pt-[95px] pt-0 px-4 pb-30 lg:pb-72 ">
+                <div className="flex flex-wrap justify-center items-center px-3 py-[4px] lg:py-[8px] pb-[4px] gap-2 rounded-[40px] border border-[#FFFFFF2B] [border-image:radial-gradient(circle,#FFFFFF_0%,#FFFFFF2B_40%,#FFFFFF00_100%)_1] bg-[#FFFFFF3B] ">
+                    <div className="w-[20px] h-[20px] lg:w-[34px] lg:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative ">
                         <Image
                         src="/Ellipse 3.svg"
                         alt="Avatar"
@@ -62,7 +62,7 @@ export const HeroSection = () => {
                         style={{ objectFit: 'cover', objectPosition: 'center' }}
                         />
                     </div>
-                    <div className="w-[20px] h-[20px] lg:w-10 lg:h-10 rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[22px]">
+                    <div className="w-[20px] h-[20px] lg:w-[34px] lg:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[22px]">
                         <Image
                         src="/Ellipse 4.svg"
                         alt="Avatar"
@@ -70,7 +70,7 @@ export const HeroSection = () => {
                         style={{ objectFit: 'cover', objectPosition: 'center' }}
                         />
                     </div>
-                    <div className="w-[20px] h-[20px] lg:w-10 lg:h-10 rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[22px]">
+                    <div className="w-[20px] h-[20px] lg:w-[34px] lg:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[22px]">
                         <Image
                         src="/Ellipse 5.svg"
                         alt="Avatar"
@@ -81,7 +81,7 @@ export const HeroSection = () => {
                     <div className="text-white font-poppins text-[14px] sm:text-[16px] font-semibold leading-snug mt-0">5,000+ Founders Trust Us</div>
                 </div>
                 <div className="lg:mt-[32px] mt-[10px]">
-                    <h1 className="text-center  [font-family:'Bricolage_Grotesque',Helvetica] text-4xl lg:text-6xl  font-extrabold font-bricolag">
+                    <h1 className="text-center  [font-family:'Bricolage_Grotesque',Helvetica] text-4xl lg:text-[69.158px] lg:leading-[66.996px] font-extrabold font-bricolag">
                         <span className="text-[#FFFFFF]">Focus on Your </span>
                         <span className="text-[#5FF]">Company&apos;s<br className="hidden sm:block" /> Growth</span>
                         <span className="inline-block align-middle mx-2">
@@ -93,7 +93,7 @@ export const HeroSection = () => {
                                 className="lg:w-[108.745px] lg:h-[61.469px] lg:block hidden"
                             />
                         </span>
-                        <span className="text-[#FFFFFF]">Leave UAE Tax<br className="hidden sm:block" /> Compliance to the Experts</span>
+                        <span className="text-[#FFFFFF] font-poppins">Leave UAE Tax<br className="hidden sm:block font-poppins" /> Compliance to the Experts</span>
                     </h1>
                     <p className="text-[#EBF2FF] text-center font-poppins text-[16px] lg:text-[22.77px] font-medium leading-snug sm:leading-normal mt-4 sm:mt-6">
                         UAE&apos;s Premier Tax Compliance Service - Expert VAT, Corporate<br className="hidden sm:block" /> Tax filing, and strategic tax planning for businesses
@@ -142,13 +142,17 @@ export const HeroSection = () => {
                         <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">Chat with Expert</div>
                     </div>
                 </div>
-                <div className="mt-[22px]">
-                    <div className="mt-4 lg:mt-6 text-center text-[#5FF] font-inter text-[12px] lg:text-[13px] font-medium leading-[14px] lg:leading-[15px]">
+                <div className="mt-[22px] flex flex-col items-center text-[#5FF] font-inter text-[12px] lg:text-[13px] font-medium leading-[14px] lg:leading-[15px]">
+                    <div className="flex lg:flex-row flex-col items-center justify-center gap-3">
                         <span>💳 Flexible Payment Options</span>
-                        <span>⚡ Fast Processing</span><br className="hidden sm:block"/>
-                        <span className="block mt-1 sm:mt-2">🔒 UAE&apos;s Most Trusted Tax Compliance Service</span>
+                        <div className="w-px h-4 bg-[#00bc7d] rounded-[30px] lg:block hidden" />
+                        <span>⚡ Fast Processing</span>
+                    </div>
+                    <div className="lg:mt-2 text-center mt-[12px]">
+                        <span>🔒 UAE&apos;s Most Trusted Tax Compliance Service</span>
                     </div>
                 </div>
+
             </div>
 
         </section>

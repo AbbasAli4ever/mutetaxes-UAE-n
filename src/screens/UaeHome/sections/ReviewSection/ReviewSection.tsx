@@ -47,11 +47,11 @@ const testimonials = [
 
 export const ReviewSection = ()=> {
 
-  const [visibleCards, setVisibleCards] = useState(3);
+  const [visibleCards, setVisibleCards] = useState(4);
 
   useEffect(() => {
     const update = () => {
-      setVisibleCards(window.innerWidth < 1024 ? 1 : 3);
+      setVisibleCards(window.innerWidth < 1024 ? 1 : 4);
     };
 
     update();
@@ -73,10 +73,9 @@ export const ReviewSection = ()=> {
 
   return (
     <section className="w-full flex items-center justify-center py-10">
-      <div className="flex flex-col items-center justify-center gap-16 w-full max-w-[1280px] lg:px-20 px-[30px]">
-        <header className="relative w-full flex flex-col lg:flex-row gap-6">
-
-          <div className="flex flex-col lg:items-start items-center gap-6 ">
+      <div className="flex flex-col items-center justify-center gap-16 w-full ">
+        <header className="relative w-full flex flex-col lg:flex-row gap-6 lg:px-20 px-[30px] max-w-[1347px]">
+          <div className="flex flex-col lg:items-start items-center gap-6 lg:mt-[91.5px]">
             <Badge
               variant="outline"
               className="bg-[#1635ff33] border-[#1635ff] text-[#1635ff] rounded-[50px] px-4 py-2 h-[38px] w-[137px] flex items-center justify-center">
@@ -93,15 +92,13 @@ export const ReviewSection = ()=> {
           <p className="lg:ml-auto lg:w-[359px] lg:mt-[120px] [font-family:'Poppins',Helvetica] font-normal text-[#100d3c] text-[16px] lg:text-lg lg:leading-[27px]">
               We take pride when our clients become<br className="lg:block hidden"></br> our friends
           </p>
-
-    
         </header>
-        <div className="w-full overflow-hidden">
+        <div className="w-full overflow-hidden px-0">
         <div className="flex flex-row lg:gap-8 transition-transform duration-500 ease-out" style={{transform: `translateX(-${index * (100 / visibleCards)}%)`,}}>
             {testimonials.map((testimonial, index) => (
               <Card
                 key={index}
-                className="min-w-full lg:min-w-[calc(100%/3)] bg-white rounded-[20px] border border-[#edeef7]"
+                className="min-w-full lg:min-w-[calc(100%/4)] bg-white rounded-[20px] border border-[#edeef7]"
               >
                 <CardContent className="flex flex-col items-start justify-center gap-6 p-8">
                   <div className="flex flex-col gap-4 w-full">

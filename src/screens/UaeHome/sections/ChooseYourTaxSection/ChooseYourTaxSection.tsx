@@ -91,7 +91,7 @@ export const ChooseYourTaxSection = ()=> {
   
 
   return (
-    <section className="relative w-full bg-[#004eff] overflow-hidden py-[75px]">
+    <section className="relative w-full bg-[#004eff] overflow-hidden py-[75px] pb-[60px]">
       <Image
         className="absolute right-[-120px] bottom-[-152px]"
         alt="Ellipse"
@@ -108,7 +108,7 @@ export const ChooseYourTaxSection = ()=> {
         style={{ objectFit: 'cover' }}
       />
 
-      <div className="relative z-10 flex flex-col items-center  max-w-[1152px] lg:mx-auto mx-[30px] px-[25px]">
+      <div className="relative flex flex-col items-center  max-w-[1152px] lg:mx-auto mx-[30px] px-[25px]">
         <div className="flex justify-center mb-[39px]">
           <div className="flex justify-center items-center bg-[#ffc2c2] rounded-[33554400px] border border-solid border-[#ff000080] lg:px-4 px-[40px] py-[7px]">
             <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ff2d2d] text-[12px] lg:leading-[20px] leading-[16px] lg:text-sm text-center tracking-[0] lg:whitespace-nowrap">
@@ -228,7 +228,7 @@ export const ChooseYourTaxSection = ()=> {
           ))}
         </div>
 
-        <div className="flex justify-center mt-[15px]">
+        <div className="flex justify-center mt-[20px]">
           <div className="flex justify-center items-center bg-[#ffefd7] rounded-[33554400px]  border border-solid border-[#ffa827] px-4 ">
             <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ffa827] text-[12px] lg:leading-[20px] leading-[16px] lg:text-sm text-center tracking-[0] lg:whitespace-nowrap py-[9px]">
               🎁 BONUS: Book Today, Get Free Tax Health Assessment (AED 1,500
