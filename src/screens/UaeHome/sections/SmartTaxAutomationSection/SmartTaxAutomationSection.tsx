@@ -58,7 +58,7 @@ export const SmartTaxAutomationSection = ()=> {
               <div className="absolute top-[202px] left-[233px] w-[168px] h-[168px] bg-[#ff2d2d] rounded-[84px] blur-[82px]" />
               <div className="absolute top-[237px] left-[268px] w-[98px] h-[98px] bg-white rounded-[49px] blur-[82px]" />
 
-              <CardContent className="flex flex-col items-start gap-6 pt-[33px] pb-px px-[33px] relative z-10">
+              <CardContent className="flex flex-col items-start gap-6 pt-[33px] pb-px px-[33px] relative">
                 <div className="h-12 relative w-full">
                   <Image className="object-contain" alt={card.title} src={card.icon} fill style={{ objectFit: 'contain', objectPosition: 'left' }} />
                 </div>
@@ -92,14 +92,14 @@ export const SmartTaxAutomationSection = ()=> {
             height={881}
           />
 
-          <CardContent className="flex flex-col items-center gap-4 py-11 px-4 relative z-10">
+          <CardContent className="flex flex-col items-center gap-4 py-11 px-4 relative">
             <div className="flex flex-col items-center gap-8 w-full max-w-[668px]">
               <div className="flex flex-col items-center gap-4 w-full">
                 <div className="flex flex-col items-center gap-3 w-full">
                   <Badge className="bg-[#00c7c7] border-[#ffffffa1] rounded-full px-6 py-2 shadow-[0px_4px_14px_#00000040] relative overflow-hidden">
                     <div className="absolute top-[26px] left-[51px] w-[147px] h-[43px] bg-white rounded-[73.5px/21.5px] blur-[17px]" />
                     <div className="absolute top-[-33px] left-[-52px] w-[147px] h-[43px] bg-white rounded-[73.5px/21.5px] blur-[17px]" />
-                    <span className="[font-family:'Poppins',Helvetica] font-medium text-[#100d3c] text-sm text-center tracking-[0] leading-5 relative z-10">
+                    <span className="[font-family:'Poppins',Helvetica] font-medium text-[#100d3c] text-sm text-center tracking-[0] leading-5 relative">
                       ✨ Smart Strategy
                     </span>
                   </Badge>
@@ -129,7 +129,7 @@ export const SmartTaxAutomationSection = ()=> {
                   />
                   </div>
                   
-                  <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
+                  <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative">
                   Book a Meeting
                   </span>
               </Button>

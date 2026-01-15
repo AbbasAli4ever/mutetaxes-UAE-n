@@ -1,12 +1,32 @@
 "use client";
-import { useState } from "react";
+import { useState,useEffect } from "react";
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { CalendlyPopup } from "@/components/ui/CalendlyPopup";
+import NumberFlow from "@number-flow/react";
 
 export const HeroSection = () => {
     
     const [isOpen, setIsOpen] = useState(false);
+
+    const [animateNumbers, setAnimateNumbers] = useState(false);
+  
+  
+    useEffect(() => {
+    
+      setAnimateNumbers(true);
+  
+      const interval = setInterval(() => {
+        setAnimateNumbers(false);
+        setTimeout(() => {
+          setAnimateNumbers(true);
+        }, 1000);
+      }, 5000);
+  
+      return () => clearInterval(interval);
+    }, []);
+  
+
 
     return (
         <section className="relative flex items-center justify-center w-full min-h-screen bg-[#014FFF] overflow-hidden lg:pt-24 pt-0">
@@ -78,7 +98,19 @@ export const HeroSection = () => {
                         style={{ objectFit: 'cover', objectPosition: 'center' }}
                         />
                     </div>
-                    <div className="text-white font-poppins text-[14px] sm:text-[16px] font-semibold leading-snug mt-0">5,000+ Founders Trust Us</div>
+                    <div className="text-white font-poppins text-[14px] sm:text-[16px] font-semibold leading-snug mt-0 tabular-nums">
+                        <span className="inline-block min-w-[5ch] text-right tabular-nums">
+                        <NumberFlow
+                            value={animateNumbers ? 5000 : 0}
+                            format={{ notation: "standard" }}
+                            willChange
+                            transformTiming={{ duration: 1000 }}
+                            spinTiming={{ duration: 1600 }}
+                            opacityTiming={{ duration: 350 }}
+                        />
+                        </span>
+                        <span> + Founders Trust Us</span>
+                        </div>
                 </div>
                 <div className="lg:mt-[32px] mt-[10px]">
                     <h1 className="text-center  [font-family:'Bricolage_Grotesque',Helvetica] text-4xl lg:text-[69.158px] lg:leading-[66.996px] font-extrabold font-bricolag">
