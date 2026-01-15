@@ -163,12 +163,13 @@ export const FooterSection = () =>{
                 
                 <div className="flex lg:flex-row flex-col w-full max-w-[1216px] justify-between items-start mx-auto py-[32px] border-t border-[rgba(255,255,255,0.15)]">
                     <div className="flex w-full max-w-[592px] justify-between items-start shrink-0">
-                        <p onClick={() => window.open("https://www.instagram.com/suitsnine/", "_blank", "noopener,noreferrer")} 
+                        <p onClick={() => window.open("https://www.instagram.com/mutetaxes/", "_blank", "noopener,noreferrer")} 
                             className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Instagram</p>
-                        <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Twitter</p>
-                        <p onClick={() => window.open("https://www.facebook.com/profile.php?id=61585233526767", "_blank", "noopener,noreferrer")}   
+                        <p onClick={() => window.open("https://x.com/mutetaxes", "_blank", "noopener,noreferrer")} 
+                           className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Twitter</p>
+                        <p onClick={() => window.open("https://www.facebook.com/people/MuteTaxes/61580890892503/", "_blank", "noopener,noreferrer")}   
                             className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Facebook</p>
-                        <p onClick={() => window.open("https://www.linkedin.com/company/suitsnine/", "_blank", "noopener,noreferrer")}  
+                        <p onClick={() => window.open("https://www.linkedin.com/company/mute-taxes/", "_blank", "noopener,noreferrer")}  
                             className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">LinkeInd</p>
                     </div>
                     <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">MuteTaxes 2026. all Rights Reserved</p>
