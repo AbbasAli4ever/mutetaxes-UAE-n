@@ -109,7 +109,7 @@ export const HeroSection = () => {
                             opacityTiming={{ duration: 350 }}
                         />
                         </span>
-                        <span> + Founders Trust Us</span>
+                        <span>+ Founders Trust Us</span>
                         </div>
                 </div>
                 <div className="lg:mt-[32px] mt-[10px]">
