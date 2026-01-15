@@ -67,7 +67,7 @@ export const FAQSection = ()=> {
                 <AccordionItem
                   key={faq.id}
                   value={faq.id}
-                  className="border-0 bg-white rounded-2xl data-[state=open]:bg-[#1635ff]"
+                  className="border-0 bg-[#FFFFFF] rounded-2xl data-[state=open]:bg-[#1635ff]"
                 >
                   <AccordionTrigger className="[&[data-state=open]_svg]:text-white flex items-center justify-between p-5 hover:no-underline [&[data-state=open]]:text-white [&[data-state=closed]]:text-[#0c0e12]">
                     <span className="[font-family:'Poppins',Helvetica] font-normal text-[14px] lg:text-xl tracking-[-0.20px] lg:leading-[24.0px] leading-[22.0px] text-left">
