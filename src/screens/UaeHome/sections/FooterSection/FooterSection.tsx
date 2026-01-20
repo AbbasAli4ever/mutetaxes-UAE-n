@@ -132,45 +132,51 @@ export const FooterSection = () =>{
                                 <span className="font-bold">Taxes</span>
                             </div>
                         </div>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Communities</p>
+                        <a className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Communities</a>
                     </div>
                     <div className="flex flex-col gap-[12px]">
                         <p className="font-bdo text-white text-[18px] font-semibold leading-[27px]">
                             Services
                         </p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">VAT Registration & Filing</p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Corporate Tax Services</p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">FTA Audit Defense</p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Tax Planning</p>
+                        <a className="text-[#878787] cursor-pointer font-bdo text-[16px] font-normal leading-[150%]">VAT Registration & Filing</a>
+                        <a className="text-[#878787] cursor-pointer font-bdo text-[16px] font-normal leading-[150%]">Corporate Tax Services</a>
+                        <a className="text-[#878787] cursor-pointer font-bdo text-[16px] font-normal leading-[150%]">FTA Audit Defense</a>
+                        <a className="text-[#878787] cursor-pointer font-bdo text-[16px] font-normal leading-[150%]">Tax Planning</a>
                     </div>
                     <div className="flex flex-col gap-[12px]">
                         <p className="font-bdo text-white text-[18px] font-semibold leading-[27px]">
                             Company
                         </p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">About Us</p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Pricing</p>
+                        <a className="cursor-pointer text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">About Us</a>
+                        <a className="cursor-pointer text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">Pricing</a>
                         
                     </div>
                     <div className="flex flex-col gap-[12px]">
                         <p className="font-bdo text-white text-[18px] font-semibold leading-[27px]">
                            Get In Touch
                         </p>
-                        <p className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%]">contact@mutetaxes.com</p>
-                        <p  onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")} 
-                            className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%] cursor-pointer">+971 50 123 4567</p>
+                        <a
+  href="mailto:contact@mutetaxes.com"
+  className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%] cursor-pointer"
+>
+  contact@mutetaxes.com
+</a>
+
+                        <a  onClick={() => window.open("https://wa.me/message/MMOEESSXPQVZE1", "_blank", "noopener,noreferrer")} 
+                            className="text-[#878787] font-bdo text-[16px] font-normal leading-[150%] cursor-pointer">+971 50 123 4567</a>
                     </div>
                 </div>
                 
                 <div className="flex lg:flex-row flex-col w-full max-w-[1216px] justify-between items-start mx-auto py-[32px] border-t border-[rgba(255,255,255,0.15)]">
                     <div className="flex w-full max-w-[592px] justify-between items-start shrink-0">
-                        <p onClick={() => window.open("https://www.instagram.com/mutetaxes/", "_blank", "noopener,noreferrer")} 
-                            className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Instagram</p>
-                        <p onClick={() => window.open("https://x.com/mutetaxes", "_blank", "noopener,noreferrer")} 
-                           className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Twitter</p>
-                        <p onClick={() => window.open("https://www.facebook.com/people/MuteTaxes/61580890892503/", "_blank", "noopener,noreferrer")}   
-                            className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Facebook</p>
-                        <p onClick={() => window.open("https://www.linkedin.com/company/mute-taxes/", "_blank", "noopener,noreferrer")}  
-                            className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">LinkeInd</p>
+                        <a onClick={() => window.open("https://www.instagram.com/mutetaxes/", "_blank", "noopener,noreferrer")} 
+                            className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Instagram</a>
+                        <a onClick={() => window.open("https://x.com/mutetaxes", "_blank", "noopener,noreferrer")} 
+                           className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Twitter</a>
+                        <a onClick={() => window.open("https://www.facebook.com/people/MuteTaxes/61580890892503/", "_blank", "noopener,noreferrer")}   
+                            className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">Facebook</a>
+                        <a onClick={() => window.open("https://www.linkedin.com/company/mute-taxes/", "_blank", "noopener,noreferrer")}  
+                            className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%] cursor-pointer">LinkeInd</a>
                     </div>
                     <p className="text-[#878787] font-bdo text-[18px] font-normal leading-[150%]">MuteTaxes 2026. all Rights Reserved</p>
                 </div>
