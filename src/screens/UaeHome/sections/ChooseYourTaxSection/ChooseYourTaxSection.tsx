@@ -69,6 +69,14 @@ const pricingTiers = [
     ],
   },
 ];
+const features = [
+  "Monthly Bookkeeping",
+  "Annual Bookkeeping",
+  "VAT Filing",
+  "Annual Corporate Tax Filing",
+  "Monthly Management Report",
+  "Annual Management Report",
+];
 
 export const ChooseYourTaxSection = ()=> {
 
@@ -108,14 +116,14 @@ export const ChooseYourTaxSection = ()=> {
         style={{ objectFit: 'cover' }}
       />
 
-      <div className="relative flex flex-col items-center  max-w-[1152px] lg:mx-auto mx-[30px] px-[25px]">
-        <div className="flex justify-center mb-[39px]">
+      <div className="relative flex flex-col gap-6 sm:gap-12 items-center  max-w-[1152px] lg:mx-auto mx-0 sm:mx-[30px] px-4 sm:px-[25px]">
+        {/* <div className="flex justify-center mb-[39px]">
           <div className="flex justify-center items-center bg-[#ffc2c2] rounded-[33554400px] border border-solid border-[#ff000080] lg:px-4 px-[40px] py-[7px]">
             <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ff2d2d] text-[12px] lg:leading-[20px] leading-[16px] lg:text-sm text-center tracking-[0] lg:whitespace-nowrap">
               🔥 Prices Increase January 15 • Lock in current pricing
             </div>
           </div>
-        </div>
+        </div> */}
 
         <div className="flex flex-col items-center lg:gap-[18px] gap-[12px] w-full">
           <div className="w-full">
@@ -131,7 +139,7 @@ export const ChooseYourTaxSection = ()=> {
           </p>
         </div>
 
-        <div className="flex lg:flex-row flex-col gap-6 w-full max-w-[1016px] lg:mt-[93px] mt-[40px]">
+        {/* <div className="flex lg:flex-row flex-col gap-6 w-full max-w-[1016px] lg:mt-[93px] mt-[40px]">
           {pricingTiers.map((tier) => (
             <div key={tier.id} className="flex flex-col lg:gap-[20px] gap-[8px] flex-1 relative">
               {tier.mostPopular && (
@@ -226,16 +234,67 @@ export const ChooseYourTaxSection = ()=> {
               </Card>
             </div>
           ))}
+        </div> */}
+        <div className="bg-[#f6fbff]  py-8 md:py-10 rounded-2xl p-4 md:p-6 flex flex-col md:flex-row items-start gap-6 md:gap-8 w-full max-w-[1040px] mx-auto shadow-lg">
+          {/* Left Side: Plan Details */}
+          <div className="flex-1 flex flex-col gap-3 md:gap-4 min-w-[0] md:min-w-[250px] font-inter w-full">
+            <div>
+              <h3 className="font-semibold text-lg text-black font-inter">
+                Expert Accounting
+              </h3>
+              <p className="text-sm text-[#6b7280] mt-1">
+                Perfect for new businesses
+                <br />
+                testing UAE market
+              </p>
+            </div>
+            <div className="flex items-end gap-1 mt-2">
+              <span className="font-semibold mb-3">AED</span>
+              <span className="text-2xl md:text-3xl font-bold text-black">
+                500
+              </span>
+              <span className="text-sm md:text-base text-[#6b7280]">
+                /Month
+              </span>
+            </div>
+            <div>
+              <button
+                className="w-full h-9 md:h-10 rounded-xl bg-[#004EFF] text-white font-medium text-xs md:text-sm mt-2 cursor-pointer"
+                disabled
+              >
+                Get Started in 7 Days
+              </button>
+            </div>
+          </div>
+          {/* Right Side: What's Included */}
+          <div className="bg-white rounded-xl p-4 md:p-5 flex-1 min-w-[0] md:min-w-[220px] w-full md:w-auto shadow font-inter md:h-[280px]">
+            <h4 className="font-semibold text-xs md:text-sm text-black mb-3 md:mb-4 tracking-widest">
+              WHAT'S INCLUDED:
+            </h4>
+            <ul className="flex flex-col gap-2 md:gap-3 text-xs md:text-sm text-black list-none">
+              {features.map((feature, idx) => (
+                <li key={idx} className="flex items-center gap-2">
+                  <Image
+                    src="./frame-107-1.svg"
+                    height={10}
+                    width={10}
+                    alt="check"
+                  />
+                  {feature}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
-        <div className="flex justify-center mt-[20px]">
+        {/* <div className="flex justify-center mt-[20px]">
           <div className="flex justify-center items-center bg-[#ffefd7] rounded-[33554400px]  border border-solid border-[#ffa827] px-4 ">
             <div className="[font-family:'Poppins',Helvetica] font-medium text-[#ffa827] text-[12px] lg:leading-[20px] leading-[16px] lg:text-sm text-center tracking-[0] lg:whitespace-nowrap py-[9px]">
               🎁 BONUS: Book Today, Get Free Tax Health Assessment (AED 1,500
               Value)
             </div>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );
