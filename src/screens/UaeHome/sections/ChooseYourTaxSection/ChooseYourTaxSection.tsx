@@ -1,74 +1,71 @@
 "use client";
 import Image from "next/image";
-import { Button } from "../../../../components/ui/button";
-import { Card, CardContent } from "../../../../components/ui/card";
-import { useState, useEffect } from "react";
-import NumberFlow from "@number-flow/react";
+// import { useState, useEffect } from "react";
 
 
-const pricingTiers = [
-  {
-    id: "basic",
-    icon: "/frame-121-2.svg",
-    title: "Basic Compliance",
-    subtitle: "Perfect for small\nbusinesses",
-    price: 2999,
-    buttonText: "Get Started",
-    buttonVariant: "disabled" as const,
-    borderGradient:
-      "before:[background:linear-gradient(221deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
-    headerBg: "bg-white",
-    featuresTextColor: "text-black",
-    features: [
-      { icon: "/frame-107-4.svg", text: "VAT Registration" },
-      { icon: "/frame-107-9.svg", text: "Quarterly VAT Filing" },
-      { icon: "/frame-107-5.svg", text: "Basic Tax Consultation" },
-      { icon: "/frame-107-11.svg", text: "Email Support" },
-    ],
-  },
-  {
-    id: "full",
-    icon: "/frame-121-1.svg",
-    title: "Full Protection",
-    subtitle: "Complete tax compliance for growing businesses",
-    price: 6999,
-    buttonText: "Add To Cart",
-    buttonVariant: "primary" as const,
-    borderGradient:
-      "before:[background:linear-gradient(49deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
-    headerBg:
-      "[background:radial-gradient(circle_at_top_right,#00FFFF_0%,#1635FF_10%,#FFFFFF_25%)]",
-    featuresTextColor: "text-white",
-    mostPopular: true,
-    features: [
-      { icon: "/frame-107-13.svg", text: "Everything in Basic" },
-      { icon: "/frame-107-7.svg", text: "Corporate Tax Registration & Filing" },
-      { icon: "/frame-107-1.svg", text: "Monthly VAT Filing" },
-      { icon: "/frame-107.svg", text: "FTA Audit Support (up to 10 hours)" },
-      { icon: "/frame-107-3.svg", text: "Dedicated Tax Advisor" },
-    ],
-  },
-  {
-    id: "premium",
-    icon: "/frame-121.svg",
-    title: "Premium Advisory",
-    subtitle: "Maximum support for complex businesses Starting at",
-    price: 14999,
-    buttonText: "For AED 10M+ Revenue",
-    buttonVariant: "disabled-alt" as const,
-    borderGradient:
-      "before:[background:linear-gradient(235deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
-    headerBg: "bg-white",
-    featuresTextColor: "text-[#100d3c]",
-    features: [
-      { icon: "/frame-107-10.svg", text: "Everything in Full Protection" },
-      { icon: "/frame-107-2.svg", text: "Unlimited FTA Audit Defense" },
-      { icon: "/frame-107-6.svg", text: "Advanced Tax Optimization" },
-      { icon: "/frame-107-12.svg", text: "Freezone Tax Structuring" },
-      { icon: "/frame-107-8.svg", text: "Senior Tax Partner Access" },
-    ],
-  },
-];
+// const pricingTiers = [
+//   {
+//     id: "basic",
+//     icon: "/frame-121-2.svg",
+//     title: "Basic Compliance",
+//     subtitle: "Perfect for small\nbusinesses",
+//     price: 2999,
+//     buttonText: "Get Started",
+//     buttonVariant: "disabled" as const,
+//     borderGradient:
+//       "before:[background:linear-gradient(221deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
+//     headerBg: "bg-white",
+//     featuresTextColor: "text-black",
+//     features: [
+//       { icon: "/frame-107-4.svg", text: "VAT Registration" },
+//       { icon: "/frame-107-9.svg", text: "Quarterly VAT Filing" },
+//       { icon: "/frame-107-5.svg", text: "Basic Tax Consultation" },
+//       { icon: "/frame-107-11.svg", text: "Email Support" },
+//     ],
+//   },
+//   {
+//     id: "full",
+//     icon: "/frame-121-1.svg",
+//     title: "Full Protection",
+//     subtitle: "Complete tax compliance for growing businesses",
+//     price: 6999,
+//     buttonText: "Add To Cart",
+//     buttonVariant: "primary" as const,
+//     borderGradient:
+//       "before:[background:linear-gradient(49deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
+//     headerBg:
+//       "[background:radial-gradient(circle_at_top_right,#00FFFF_0%,#1635FF_10%,#FFFFFF_25%)]",
+//     featuresTextColor: "text-white",
+//     mostPopular: true,
+//     features: [
+//       { icon: "/frame-107-13.svg", text: "Everything in Basic" },
+//       { icon: "/frame-107-7.svg", text: "Corporate Tax Registration & Filing" },
+//       { icon: "/frame-107-1.svg", text: "Monthly VAT Filing" },
+//       { icon: "/frame-107.svg", text: "FTA Audit Support (up to 10 hours)" },
+//       { icon: "/frame-107-3.svg", text: "Dedicated Tax Advisor" },
+//     ],
+//   },
+//   {
+//     id: "premium",
+//     icon: "/frame-121.svg",
+//     title: "Premium Advisory",
+//     subtitle: "Maximum support for complex businesses Starting at",
+//     price: 14999,
+//     buttonText: "For AED 10M+ Revenue",
+//     buttonVariant: "disabled-alt" as const,
+//     borderGradient:
+//       "before:[background:linear-gradient(235deg,rgba(178,248,194,1)_0%,rgba(178,248,194,0)_100%)]",
+//     headerBg: "bg-white",
+//     featuresTextColor: "text-[#100d3c]",
+//     features: [
+//       { icon: "/frame-107-10.svg", text: "Everything in Full Protection" },
+//       { icon: "/frame-107-2.svg", text: "Unlimited FTA Audit Defense" },
+//       { icon: "/frame-107-6.svg", text: "Advanced Tax Optimization" },
+//       { icon: "/frame-107-12.svg", text: "Freezone Tax Structuring" },
+//       { icon: "/frame-107-8.svg", text: "Senior Tax Partner Access" },
+//     ],
+//   },
+// ];
 const features = [
   "Monthly Bookkeeping",
   "Annual Bookkeeping",
@@ -80,22 +77,22 @@ const features = [
 
 export const ChooseYourTaxSection = ()=> {
 
-  const [animateNumbers, setAnimateNumbers] = useState(false);
+  // const [animateNumbers, setAnimateNumbers] = useState(false);
   
   
-    useEffect(() => {
+    // useEffect(() => {
     
-      setAnimateNumbers(true);
+    //   setAnimateNumbers(true);
   
-      const interval = setInterval(() => {
-        setAnimateNumbers(false);
-        setTimeout(() => {
-          setAnimateNumbers(true);
-        }, 1000);
-      }, 5000);
+    //   const interval = setInterval(() => {
+    //     setAnimateNumbers(false);
+    //     setTimeout(() => {
+    //       setAnimateNumbers(true);
+    //     }, 1000);
+    //   }, 5000);
   
-      return () => clearInterval(interval);
-    }, []);
+    //   return () => clearInterval(interval);
+    // }, []);
   
 
   return (
