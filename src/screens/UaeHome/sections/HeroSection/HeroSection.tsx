@@ -24,7 +24,7 @@ export const HeroSection = () => {
   }, []);
 
   return (
-    <section className="relative flex items-center justify-center w-full min-h-screen bg-[#014FFF] overflow-hidden lg:pt-24 pt-0">
+    <section className="relative flex items-center justify-center w-full min-h-screen max-sm:h-[110vh] bg-[#014FFF] overflow-hidden lg:pt-24 pt-0">
       <img
         className="absolute top-0 left-0 w-full h-full object-cover"
         alt="Background"
@@ -35,30 +35,34 @@ export const HeroSection = () => {
         alt="Hong Kong Skyline"
         src="/skyline.png"
       />
-      <div className="absolute h-full w-full max-w-[1440px] hidden lg:block ">
+      <div className="absolute h-full w-full max-w-[1440px]">
+        {/* Outer right card */}
         <Image
-          className="absolute bottom-[60px]  right-[131px] animate-float"
+          className="absolute bottom-0 right-[5px] sm:bottom-[40px] sm:right-[40px] md:bottom-[50px] md:right-[80px] lg:bottom-[60px] lg:right-[131px] animate-float w-[120px] sm:w-[160px] md:w-[200px] lg:w-[284px] h-auto"
           src="/card3.svg"
           alt="card3"
           width={283.76}
           height={221.16}
         />
+        {/* Inner right card */}
         <Image
-          className="absolute bottom-[119px] z-0 right-[322px] animate-float"
+          className="absolute bottom-[35px] z-0 right-[75px] sm:bottom-[80px] sm:right-[140px] md:bottom-[100px] md:right-[200px] lg:bottom-[119px] lg:right-[322px] animate-float w-[90px] sm:w-[110px] md:w-[140px] lg:w-[184px] h-auto"
           src="/card4.svg"
           alt="card4"
           width={183.76}
           height={221.16}
         />
+        {/* Inner left card */}
         <Image
-          className="absolute bottom-[124px] z-0 left-[328px] animate-float"
+          className="absolute bottom-[35px] z-0 left-[75px] sm:bottom-[80px] sm:left-[140px] md:bottom-[100px] md:left-[200px] lg:bottom-[124px] lg:left-[328px] animate-float w-[90px] sm:w-[110px] md:w-[140px] lg:w-[184px] h-auto"
           src="/card2.svg"
           alt="card2"
           width={183.76}
           height={221.16}
         />
+        {/* Outer left card */}
         <Image
-          className="absolute bottom-[68px]  left-[130px] animate-float"
+          className="absolute bottom-0 left-[5px] sm:bottom-[40px] sm:left-[40px] md:bottom-[50px] md:left-[80px] lg:bottom-[68px] lg:left-[130px] animate-float w-[120px] sm:w-[160px] md:w-[200px] lg:w-[284px] h-auto"
           src="/card1.svg"
           alt="card1"
           width={283.76}
