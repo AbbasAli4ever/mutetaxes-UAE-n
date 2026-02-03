@@ -2,7 +2,7 @@
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 import { CalendlyPopup } from "@/components/ui/CalendlyPopup";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 
 const regions = [
   {
@@ -35,6 +35,7 @@ export const NavBarSection = () => {
   const pathname =
     typeof window !== "undefined" ? window.location.pathname : "/";
   const [isOpen, setIsOpen] = useState(false);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isRegionDropdownOpen, setIsRegionDropdownOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
@@ -87,10 +88,10 @@ export const NavBarSection = () => {
         </div>
 
         <div className="flex items-center gap-2 md:gap-3">
-          {/* Book a Meeting Button */}
+          {/* Desktop: Book a Meeting Button */}
           <div
             onClick={() => setIsOpen(true)}
-            className="flex items-center gap-1 md:gap-2 p-0 md:px-4 md:py-2 rounded-lg bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] bg-transparent cursor-pointer"
+            className="hidden md:flex items-center gap-1 md:gap-2 p-0 md:px-4 md:py-2 rounded-lg bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] bg-transparent cursor-pointer"
           >
             <div className="w-10 h-10 md:w-9.25 md:h-9.25 rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
               <Image
@@ -108,8 +109,8 @@ export const NavBarSection = () => {
             </div>
           </div>
 
-          {/* Region Dropdown */}
-          <div className="relative" ref={dropdownRef}>
+          {/* Desktop: Region Dropdown */}
+          <div className="relative hidden md:block" ref={dropdownRef}>
             <button
               onClick={() => setIsRegionDropdownOpen(!isRegionDropdownOpen)}
               className="h-auto px-2 py-1.5 md:px-3 md:py-3.5 rounded-lg bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] hover:opacity-90 flex items-center gap-1.5 md:gap-2 cursor-pointer"
@@ -164,8 +165,85 @@ export const NavBarSection = () => {
               </div>
             )}
           </div>
+
+          {/* Mobile: Hamburger Menu Toggle */}
+          <button
+            className="flex items-center justify-center w-10 h-10 transition rounded-md md:hidden hover:bg-white/20"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+          >
+            {isMenuOpen ? (
+              <X size={26} className="text-[#1E1E1E]" />
+            ) : (
+              <Menu size={26} className="text-[#1E1E1E]" />
+            )}
+          </button>
         </div>
       </header>
+
+      {/* ===== Mobile Dropdown Menu ===== */}
+      {isMenuOpen && (
+        <div className="fixed left-3 right-3 top-[72px] flex flex-col gap-4 px-4 py-4 shadow-lg bg-white/90 backdrop-blur-xl md:hidden rounded-xl z-50 border border-[#457DFF36]">
+          {/* Book a Meeting Button */}
+          <div
+            onClick={() => {
+              setIsOpen(true);
+              setIsMenuOpen(false);
+            }}
+            className="flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] cursor-pointer"
+          >
+            <div className="w-8 h-8 rounded-md overflow-hidden bg-lightgray">
+              <Image
+                src="/Calender_gif.gif"
+                alt="Calender"
+                width={32}
+                height={32}
+                className="w-full h-full object-cover"
+                unoptimized
+              />
+            </div>
+            <span className="text-white font-semibold text-[16px] leading-normal font-poppins">
+              Book a Meeting
+            </span>
+          </div>
+
+          {/* Mobile Region Selector */}
+          <div className="pt-3 border-t border-gray-200">
+            <p className="font-poppins text-xs text-gray-500 text-center mb-2">
+              Select Region
+            </p>
+            <div className="grid grid-cols-2 gap-2">
+              {regions.map((region) => (
+                <a
+                  key={region.code}
+                  href={region.href}
+                  onClick={() => setIsMenuOpen(false)}
+                  className={`flex items-center gap-2 px-3 py-2.5 rounded-xl transition-colors ${
+                    currentRegion.code === region.code
+                      ? "bg-[#004eff] text-white shadow-md"
+                      : "bg-gray-100 text-[#212833] hover:bg-gray-200"
+                  }`}
+                >
+                  <Image
+                    src={region.flag}
+                    alt={`${region.name} flag`}
+                    width={24}
+                    height={18}
+                    className="rounded-sm object-cover"
+                  />
+                  <div className="flex flex-col">
+                    <span className="font-poppins font-medium text-sm">
+                      {region.code}
+                    </span>
+                  </div>
+                  {currentRegion.code === region.code && (
+                    <span className="ml-auto text-white text-sm">✓</span>
+                  )}
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
       {/* Calendly Popup */}
       <CalendlyPopup
         url="https://calendly.com/alihamid-swiftnine/mutetaxes-discovery-call"
