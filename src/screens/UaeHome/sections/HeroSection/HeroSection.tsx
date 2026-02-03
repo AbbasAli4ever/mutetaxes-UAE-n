@@ -24,14 +24,14 @@ export const HeroSection = () => {
   }, []);
 
   return (
-    <section className="relative flex items-center justify-center w-full min-h-screen bg-[#014FFF] overflow-hidden pt-20 sm:pt-24 lg:pt-24">
+    <section className="relative flex items-center justify-center w-full min-h-screen bg-[#014FFF] overflow-hidden lg:pt-24 pt-0">
       <img
         className="absolute top-0 left-0 w-full h-full object-cover"
         alt="Background"
         src="/Bg.svg"
       />
       <img
-        className="absolute bottom-0 object-cover w-full opacity-50 md:opacity-100"
+        className="absolute bottom-0 object-cover hidden md:block"
         alt="Hong Kong Skyline"
         src="/skyline.png"
       />
@@ -67,9 +67,9 @@ export const HeroSection = () => {
       </div>
 
       {/* Hero Content */}
-      <div className="relative flex flex-col items-center lg:pt-[95px] pt-4 px-4 sm:px-6 pb-24 sm:pb-30 lg:pb-72">
-        <div className="flex flex-wrap justify-center items-center px-2 sm:px-3 py-[4px] lg:py-[8px] pb-[4px] gap-1.5 sm:gap-2 rounded-[40px] border border-[#FFFFFF2B] [border-image:radial-gradient(circle,#FFFFFF_0%,#FFFFFF2B_40%,#FFFFFF00_100%)_1] bg-[#FFFFFF3B]">
-          <div className="w-[24px] h-[24px] sm:w-[28px] sm:h-[28px] lg:w-[34px] lg:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative">
+      <div className="relative flex flex-col items-center lg:pt-[95px] pt-0 px-4 pb-30 lg:pb-72 ">
+        <div className="flex flex-wrap justify-center items-center px-3 py-[4px] lg:py-[8px] pb-[4px] gap-2 rounded-[40px] border border-[#FFFFFF2B] [border-image:radial-gradient(circle,#FFFFFF_0%,#FFFFFF2B_40%,#FFFFFF00_100%)_1] bg-[#FFFFFF3B] ">
+          <div className="w-[20px] h-[20px] lg:w-[34px] lg:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative ">
             <Image
               src="/Ellipse 3.svg"
               alt="Avatar"
@@ -77,7 +77,7 @@ export const HeroSection = () => {
               style={{ objectFit: "cover", objectPosition: "center" }}
             />
           </div>
-          <div className="w-[24px] h-[24px] sm:w-[28px] sm:h-[28px] lg:w-[34px] lg:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[14px] sm:-ml-[18px] lg:-ml-[22px]">
+          <div className="w-[20px] h-[20px] lg:w-[34px] lg:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[22px]">
             <Image
               src="/Ellipse 4.svg"
               alt="Avatar"
@@ -85,7 +85,7 @@ export const HeroSection = () => {
               style={{ objectFit: "cover", objectPosition: "center" }}
             />
           </div>
-          <div className="w-[24px] h-[24px] sm:w-[28px] sm:h-[28px] lg:w-[34px] lg:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[14px] sm:-ml-[18px] lg:-ml-[22px]">
+          <div className="w-[20px] h-[20px] lg:w-[34px] lg:h-[34px] rounded-full border border-white overflow-hidden bg-gray-200 relative -ml-[22px]">
             <Image
               src="/Ellipse 5.svg"
               alt="Avatar"
@@ -93,7 +93,7 @@ export const HeroSection = () => {
               style={{ objectFit: "cover", objectPosition: "center" }}
             />
           </div>
-          <div className="text-white font-poppins text-[12px] sm:text-[14px] lg:text-[16px] font-semibold leading-snug mt-0 tabular-nums">
+          <div className="text-white font-poppins text-[14px] sm:text-[16px] font-semibold leading-snug mt-0 tabular-nums">
             <span className="inline-block min-w-[5ch] text-right tabular-nums">
               <NumberFlow
                 value={animateNumbers ? 5000 : 0}
@@ -107,10 +107,13 @@ export const HeroSection = () => {
             <span>+ Founders Trust Us</span>
           </div>
         </div>
-        <div className="lg:mt-[32px] mt-[16px] sm:mt-[20px]">
-          <h1 className="text-center [font-family:'Bricolage_Grotesque',Helvetica] text-[28px] sm:text-4xl md:text-5xl lg:text-[69.158px] leading-[32px] sm:leading-[40px] md:leading-[52px] lg:leading-[66.996px] font-extrabold font-bricolag">
+        <div className="lg:mt-[32px] mt-[10px]">
+          <h1 className="text-center  [font-family:'Bricolage_Grotesque',Helvetica] max-sm:text-3xl text-4xl lg:text-[69.158px] lg:leading-[66.996px] font-extrabold font-bricolag">
             <span className="text-[#FFFFFF]">Focus on Your </span>
-            <span className="text-[#5FF]">Company&apos;s Growth</span>
+            <span className="text-[#5FF]">
+              Company&apos;s
+              <br className="hidden sm:block" /> Growth
+            </span>
             <span className="inline-block align-middle mx-2">
               <Image
                 src="/Group 691314585.png"
@@ -121,23 +124,25 @@ export const HeroSection = () => {
               />
             </span>
             <span className="text-[#FFFFFF] font-poppins">
-              {" "}
-              Leave UAE Tax Compliance to the Experts
+              Leave UAE Tax
+              <br className="hidden sm:block font-poppins" /> Compliance to the
+              Experts
             </span>
           </h1>
-          <p className="text-[#EBF2FF] text-center font-poppins text-[14px] sm:text-[16px] lg:text-[22.77px] font-medium leading-[22px] sm:leading-snug lg:leading-normal mt-3 sm:mt-4 lg:mt-6 px-2 sm:px-4 max-w-[90%] sm:max-w-none mx-auto">
+          <p className="text-[#EBF2FF] text-center font-poppins text-[16px] lg:text-[22.77px] font-medium leading-snug sm:leading-normal mt-4 sm:mt-6">
             UAE&apos;s Premier Tax Compliance Service - Expert VAT, Corporate
-            Tax filing, and strategic tax planning for businesses
+            <br className="hidden sm:block" /> Tax filing, and strategic tax
+            planning for businesses
           </p>
         </div>
-        <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 lg:mt-10 mt-5 sm:mt-6 w-full sm:w-auto px-4 sm:px-0">
+        <div className="flex flex-col md:flex-row items-center gap-4 lg:mt-10 mt-4 w-auto">
           <Button
             onClick={() => setIsOpen(true)}
-            className="w-full sm:w-auto px-[14px] sm:px-[18px] py-[20px] sm:py-[27.5px] shadow-[0px_7px_14px_#0000005e] rounded-[8px] bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90"
+            className="px-[18px] py-[27.5px] shadow-[0px_7px_14px_#0000005e] rounded-[8px]  bg-[linear-gradient(142deg,#97B7FF_5.14%,#1635FF_100.3%),linear-gradient(130deg,#457DFF_6.47%,#0A22BE_100%)] relative overflow-hidden hover:opacity-90"
           >
             <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#e8ebff] rounded-[124px/37px] blur-[17px]" />
             <div className="absolute top-[-62px] left-[-13px] w-[248px] h-[74px] bg-[#FFFFFF47] rounded-[124px/37px] blur-[17px]" />
-            <div className="w-[32px] h-[32px] sm:w-[37px] sm:h-[37px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray">
+            <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-md md:rounded-lg overflow-hidden bg-lightgray ">
               <Image
                 src="/Calender_gif.gif"
                 alt="Calender"
@@ -147,7 +152,7 @@ export const HeroSection = () => {
                 unoptimized
               />
             </div>
-            <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-base sm:text-lg lg:text-xl tracking-[0] leading-[normal] relative z-10">
+            <span className="[font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
               Book a Meeting
             </span>
           </Button>
@@ -168,30 +173,30 @@ export const HeroSection = () => {
                 "noopener,noreferrer",
               )
             }
-            className="z-10 flex items-center justify-center gap-2 py-[6px] sm:py-[8px] px-[14px] sm:px-[12px] lg:px-4 lg:py-2 rounded-lg border border-[#FFFFFF47] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-full sm:w-max"
+            className="z-10 flex items-center gap-2 py-[8px] px-[12px] lg:px-4 lg:py-2 rounded-lg border border-[#FFFFFF47] bg-[linear-gradient(148deg,#97B7FF4D_4.55%,#1635FF4D_136.08%)] cursor-pointer w-max"
           >
-            <div className="w-[25px] h-[25px] sm:w-[37px] sm:h-[37px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
+            <div className="w-[40px] h-[40px] lg:w-[37px] lg:h-[37px] rounded-lg overflow-hidden bg-white">
               <Image
                 src="/chat_gif.gif"
                 alt="Chat icon"
-                width={27}
-                height={27}
+                width={37}
+                height={37}
                 className="w-full h-full object-cover"
                 unoptimized
               />
             </div>
-            <div className="[font-family:'Poppins',Helvetica] font-semibold text-white text-base sm:text-lg lg:text-xl tracking-[0] leading-[normal] relative z-10">
+            <div className=" [font-family:'Poppins',Helvetica] font-semibold text-white text-xl tracking-[0] leading-[normal] relative z-10">
               Chat with Expert
             </div>
           </div>
         </div>
-        <div className="mt-[16px] sm:mt-[22px] flex flex-col items-center text-[#5FF] font-inter text-[11px] sm:text-[12px] lg:text-[13px] font-medium leading-[16px] sm:leading-[14px] lg:leading-[15px]">
-          <div className="flex flex-row items-center justify-center gap-2 sm:gap-3 flex-wrap">
+        <div className="mt-[22px] flex flex-col items-center text-[#5FF] font-inter text-[12px] lg:text-[13px] font-medium leading-[14px] lg:leading-[15px]">
+          <div className="flex lg:flex-row flex-col items-center justify-center gap-3">
             <span>💳 Flexible Payment Options</span>
-            <div className="w-px h-4 bg-[#00bc7d] rounded-[30px] hidden sm:block" />
+            <div className="w-px h-4 bg-[#00bc7d] rounded-[30px] lg:block hidden" />
             <span>⚡ Fast Processing</span>
           </div>
-          <div className="mt-[8px] sm:mt-[12px] lg:mt-2 text-center">
+          <div className="lg:mt-2 text-center mt-[12px]">
             <span>🔒 UAE&apos;s Most Trusted Tax Compliance Service</span>
           </div>
         </div>
