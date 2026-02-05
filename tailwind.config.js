@@ -50,8 +50,8 @@ module.exports = {
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
-        bdo: ['"BDO Grotesk"', 'sans-serif'],
-        poppins: ['Poppins', 'sans-serif'],
+        bdo: ['"BDO Grotesk"', "sans-serif"],
+        poppins: ["Poppins", "sans-serif"],
         sans: [
           "ui-sans-serif",
           "system-ui",
@@ -67,11 +67,14 @@ module.exports = {
         "accordion-down": {
           from: { height: "0" },
           to: { height: "var(--radix-accordion-content-height)" },
-          
         },
-        float: {
-          "0%, 100%": { transform: "translateY(0px)" },
-          "50%": { transform: "translateY(-8px)" },
+        floatSlow: {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-15px)" },
+        },
+        floatSlowReverse: {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(15px)" },
         },
         bounceOnce: {
           "0%, 100%": { transform: "translateY(0)" },
@@ -90,16 +93,17 @@ module.exports = {
           "70%": { boxShadow: "0 0 0 15px rgba(37,211,102,0)" },
           "100%": { boxShadow: "0 0 0 15px rgba(37,211,102,0)" },
         },
-        
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
-         scroll: 'scroll 40s linear infinite',
-         scrollSlow: "scroll 100s linear infinite",
-         whatsappGlow: "whatsappGlow 2s ease-out infinite",
-         bounceOnce: "bounceOnce 1s ease-out 1",
-        float: "float 2s ease-in-out infinite",
+        scroll: "scroll 40s linear infinite",
+        scrollSlow: "scroll 100s linear infinite",
+        whatsappGlow: "whatsappGlow 2s ease-out infinite",
+        bounceOnce: "bounceOnce 1s ease-out 1",
+
+        "float-slow": "floatSlow 3s ease-in-out infinite",
+        "float-slow-reverse": "floatSlowReverse 3s ease-in-out infinite",
       },
     },
     container: { center: true, padding: "2rem", screens: { "2xl": "1400px" } },

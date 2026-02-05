@@ -38,7 +38,7 @@ export const HeroSection = () => {
       <div className="absolute h-full w-full max-w-[1440px]">
         {/* Outer right card */}
         <Image
-          className="absolute bottom-0 right-[5px] sm:bottom-[40px] sm:right-[40px] md:bottom-[50px] md:right-[80px] lg:bottom-[60px] lg:right-[131px] animate-float w-[120px] sm:w-[160px] md:w-[200px] lg:w-[284px] h-auto"
+          className="absolute bottom-0 right-[5px] sm:bottom-[40px] sm:right-[40px] md:bottom-[50px] md:right-[80px] lg:bottom-[60px] lg:right-[131px] animate-float-slow w-[120px] sm:w-[160px] md:w-[200px] lg:w-[284px] h-auto"
           src="/card3.svg"
           alt="card3"
           width={283.76}
@@ -46,7 +46,7 @@ export const HeroSection = () => {
         />
         {/* Inner right card */}
         <Image
-          className="absolute bottom-[35px] z-0 right-[75px] sm:bottom-[80px] sm:right-[140px] md:bottom-[100px] md:right-[200px] lg:bottom-[119px] lg:right-[322px] animate-float w-[90px] sm:w-[110px] md:w-[140px] lg:w-[184px] h-auto"
+          className="absolute bottom-[35px] z-0 right-[75px] sm:bottom-[80px] sm:right-[140px] md:bottom-[100px] md:right-[200px] lg:bottom-[119px] lg:right-[322px] animate-float-slow-reverse w-[90px] sm:w-[110px] md:w-[140px] lg:w-[184px] h-auto"
           src="/card4.svg"
           alt="card4"
           width={183.76}
@@ -54,7 +54,7 @@ export const HeroSection = () => {
         />
         {/* Inner left card */}
         <Image
-          className="absolute bottom-[35px] z-0 left-[75px] sm:bottom-[80px] sm:left-[140px] md:bottom-[100px] md:left-[200px] lg:bottom-[124px] lg:left-[328px] animate-float w-[90px] sm:w-[110px] md:w-[140px] lg:w-[184px] h-auto"
+          className="absolute bottom-[35px] z-0 left-[75px] sm:bottom-[80px] sm:left-[140px] md:bottom-[100px] md:left-[200px] lg:bottom-[124px] lg:left-[328px] animate-float-slow w-[90px] sm:w-[110px] md:w-[140px] lg:w-[184px] h-auto"
           src="/card2.svg"
           alt="card2"
           width={183.76}
@@ -62,7 +62,7 @@ export const HeroSection = () => {
         />
         {/* Outer left card */}
         <Image
-          className="absolute bottom-0 left-[5px] sm:bottom-[40px] sm:left-[40px] md:bottom-[50px] md:left-[80px] lg:bottom-[68px] lg:left-[130px] animate-float w-[120px] sm:w-[160px] md:w-[200px] lg:w-[284px] h-auto"
+          className="absolute bottom-0 left-[5px] sm:bottom-[40px] sm:left-[40px] md:bottom-[50px] md:left-[80px] lg:bottom-[68px] lg:left-[130px] animate-float-slow-reverse w-[120px] sm:w-[160px] md:w-[200px] lg:w-[284px] h-auto"
           src="/card1.svg"
           alt="card1"
           width={283.76}
@@ -120,7 +120,7 @@ export const HeroSection = () => {
             </span>
             <span className="inline-block align-middle mx-2">
               <Image
-                src="/Group 691314585.png"
+                src="/flagLogo.svg"
                 alt="Icon and Flag"
                 width={108.745}
                 height={61.469}

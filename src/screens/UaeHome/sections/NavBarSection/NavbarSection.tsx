@@ -6,6 +6,12 @@ import { ChevronDown, Menu, X } from "lucide-react";
 
 const regions = [
   {
+    code: "UAE",
+    name: "UAE",
+    flag: "/flags/uae.svg",
+    href: "https://uae.mutetaxes.com/",
+  },
+  {
     code: "HK",
     name: "Hong Kong",
     flag: "/flags/hk.svg",
@@ -22,12 +28,6 @@ const regions = [
     name: "United States",
     flag: "/flags/us.svg",
     href: "https://us.mutetaxes.com/",
-  },
-  {
-    code: "UAE",
-    name: "UAE",
-    flag: "/flags/uae.svg",
-    href: "https://uae.mutetaxes.com/",
   },
 ];
 
@@ -48,7 +48,7 @@ export const NavBarSection = () => {
     return regions.find((r) => r.code === "UAE"); // Default to UAE for this landing page
   };
 
-  const currentRegion = getCurrentRegion() || regions[3]; // Default to UAE
+  const currentRegion = getCurrentRegion() || regions[0]; // Default to UAE
 
   // Close dropdown when clicking outside
   useEffect(() => {
