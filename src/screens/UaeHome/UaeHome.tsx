@@ -9,7 +9,7 @@ import { TrustedBySection } from "./sections/TrustedBySection";
 import { FooterSection } from "./sections/FooterSection";
 import { ImpactStatsSection } from "./sections/ImpactStatsSection";
 import { WhyChooseUsSection } from "./sections/WhyChooseUsSection";
-import { NavBarSection } from "./sections/NavBarSection";
+
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import { useEffect, useState, useRef } from "react";
