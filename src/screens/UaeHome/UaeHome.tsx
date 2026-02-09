@@ -97,7 +97,7 @@ export const UaeHome = () => {
             {/* Desktop: Book a Meeting Button */}
             <Button
               onClick={() => setIsCalendlyOpen(true)}
-              className="hidden md:flex items-center h-[50px] justify-center gap-1 sm:gap-1.5 md:gap-2.5 xl:gap-2.5 px-2 md:px-[9px] xl:px-[9px] py-1.5 relative rounded-lg bg-[linear-gradient(139deg,rgba(69,125,255,1)_0%,rgba(22,53,255,1)_100%)] hover:opacity-90 flex-shrink-0"
+              className="border border-white hidden md:flex items-center h-[50px] justify-center gap-1 sm:gap-1.5 md:gap-2.5 xl:gap-2.5 px-2 md:px-[9px] xl:px-[9px] py-1.5 relative rounded-lg bg-[linear-gradient(139deg,rgba(69,125,255,1)_0%,rgba(22,53,255,1)_100%)] hover:opacity-90 flex-shrink-0"
             >
               <img
                 className="relative w-[24px] h-[24px] sm:w-[28px] sm:h-[28px] md:w-[32px] md:h-[32px] xl:w-[37px] xl:h-[37px] rounded-lg"
