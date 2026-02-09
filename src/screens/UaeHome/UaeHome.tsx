@@ -47,12 +47,24 @@ export const UaeHome = () => {
   const [isCalendlyOpen, setIsCalendlyOpen] = useState(false);
   const [isRegionDropdownOpen, setIsRegionDropdownOpen] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isPastHero, setIsPastHero] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
   const calendlyUrl =
     "https://calendly.com/alihamid-swiftnine/mutetaxes-discovery-call";
 
   // Current region is UAE for this page
   const currentRegion = regions.find((r) => r.code === "UAE") || regions[3];
+
+  // Detect scroll past hero section
+  useEffect(() => {
+    const handleScroll = () => {
+      const heroHeight = window.innerHeight * 0.85;
+      setIsPastHero(window.scrollY > heroHeight);
+    };
+    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   // Close dropdown when clicking outside
   useEffect(() => {
@@ -73,10 +85,12 @@ export const UaeHome = () => {
       {/* <NavBarSection/> */}
       <header className="fixed top-4 left-1/2 -translate-x-1/2 md:top-6 xl:top-[29px] w-[calc(100%-2rem)] sm:w-[calc(100%-4rem)] md:w-[calc(100%-6rem)] max-w-[1200px] bg-[#ffffff21] rounded-[7px] border border-solid border-[#447dff36] shadow-[0px_16px_44px_#00000017] backdrop-blur-[20px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(20px)_brightness(100%)] z-50">
         <div className="flex items-center justify-between gap-2 sm:gap-4 md:gap-8 px-3 sm:px-4 md:px-5 xl:pl-5 xl:pr-2.5 py-2">
-          <img
+          <Image
+            src={isPastHero ? "/logo-black.svg" : "/logo.svg"}
+            alt="Logo"
+            height={1}
+            width={1}
             className="relative w-[100px] sm:w-[120px] md:w-[140px] xl:w-[162.05px] h-auto flex-shrink-0"
-            alt="Group"
-            src="/logo.png"
           />
 
           <div className="flex gap-2">
@@ -91,7 +105,7 @@ export const UaeHome = () => {
                 src="/NCL.gif"
               />
 
-              <div className="relative [font-family:'Inter',Helvetica] font-normal text-white text-xs sm:text-sm md:text-lg xl:text-xl tracking-[0] leading-[normal] whitespace-nowrap">
+              <div className="relative font-inter font-normal text-white text-xs sm:text-sm md:text-lg xl:text-xl tracking-[0] leading-[normal] whitespace-nowrap">
                 Book a Meeting
               </div>
             </Button>
@@ -103,19 +117,21 @@ export const UaeHome = () => {
               <Button
                 variant="outline"
                 onClick={() => setIsRegionDropdownOpen(!isRegionDropdownOpen)}
-                className="h-[45px] border-[#21283327] lg:px-3 lg:py-1.5 xl:px-[12px] xl:py-2 rounded-[40px] bg-transparent hover:bg-transparent hover:opacity-90 flex items-center gap-2"
+                className="w-[110px] h-[45px] border-[#21283327] lg:px-3 lg:py-1.5 xl:px-[12px] xl:py-2 rounded-[40px] bg-transparent hover:bg-transparent hover:opacity-90 flex items-center gap-2"
               >
                 <img
                   src={currentRegion.flag}
                   alt={`${currentRegion.name} flag`}
                   className="rounded-full h-[25px] w-[25px] object-cover"
                 />
-                <span className="font-helvetica font-medium text-[#212833] lg:text-sm xl:text-base leading-6">
+                <span
+                  className={`font-inter font-medium lg:text-sm xl:text-base leading-6 transition-colors duration-300 ${isPastHero ? "text-[#212833]" : "text-white"}`}
+                >
                   {currentRegion.code}
                 </span>
                 <ChevronDown
                   size={16}
-                  className={`text-[#212833] transition-transform duration-200 ${isRegionDropdownOpen ? "rotate-180" : ""}`}
+                  className={`transition-all duration-300 ${isPastHero ? "text-[#212833]" : "text-white"} ${isRegionDropdownOpen ? "rotate-180" : ""}`}
                 />
               </Button>
 
