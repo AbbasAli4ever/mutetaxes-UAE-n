@@ -24,7 +24,7 @@ export const HeroSection = () => {
   }, []);
 
   return (
-    <section className="relative flex items-center justify-center w-full min-h-screen max-sm:h-[110vh] bg-[#014FFF] overflow-hidden lg:pt-24 pt-0">
+    <section className="relative flex items-center justify-center w-full min-h-screen bg-[#014FFF] overflow-hidden lg:pt-24 pt-0">
       <img
         className="absolute top-0 left-0 w-full h-full object-cover"
         alt="Background"
